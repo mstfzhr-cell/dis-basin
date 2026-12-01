@@ -29,13 +29,13 @@ import feedparser
 # ---------------------------------------------------------------------------
 
 # Her güncellemede bölüm başına gösterilecek en fazla haber sayısı
-LIMITS = {"turkiye": 10, "ekonomi": 6, "siyaset": 6, "teknoloji": 6}
+LIMITS = {"turkiye": 10, "ekonomi": 10, "siyaset": 10, "teknoloji": 10}
 
 # Kaç saatten eski haberler alınmasın
 MAX_AGE_HOURS = 24
 
 # Tek bir kaynaktan bir bölüme en fazla kaç haber girebilsin (çeşitlilik için)
-MAX_PER_SOURCE_PER_SECTION = 2
+MAX_PER_SOURCE_PER_SECTION = 3
 
 CATEGORY_NAMES = {
     "turkiye": "Türkiye",
@@ -79,11 +79,25 @@ FEEDS = [
     ("Euronews", "https://www.euronews.com/rss?format=mrss&level=theme&name=news", "siyaset", 2),
     ("Politico Europe", "https://www.politico.eu/feed/", "siyaset", 2),
     ("Foreign Policy", "https://foreignpolicy.com/feed/", "siyaset", 2),
-    # --- Teknoloji ---
-    ("The Verge", "https://www.theverge.com/rss/index.xml", "teknoloji", 2),
-    ("Ars Technica", "https://feeds.arstechnica.com/arstechnica/index", "teknoloji", 2),
-    ("TechCrunch", "https://techcrunch.com/feed/", "teknoloji", 2),
-    ("Wired", "https://www.wired.com/feed/rss", "teknoloji", 2),
+    # --- Teknoloji (ağırlıklı yapay zekâ) ---
+    ("Google News", gnews('"artificial intelligence" OR OpenAI OR Anthropic OR "Google Gemini" OR Nvidia'), "teknoloji", 2),
+    ("MIT Technology Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed", "teknoloji", 3),
+    ("The Verge", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "teknoloji", 2),
+    ("TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/", "teknoloji", 2),
+    ("Ars Technica", "https://arstechnica.com/ai/feed/", "teknoloji", 2),
+    ("Wired", "https://www.wired.com/feed/tag/ai/latest/rss", "teknoloji", 2),
+    ("Ars Technica", "https://feeds.arstechnica.com/arstechnica/index", "teknoloji", 1),  # genel teknoloji
+]
+
+# Teknoloji bölümünde yapay zekâ haberleri öne çıkarılır
+AI_BOOST = 4.0
+AI_PATTERNS_CS = [r"\bAI\b", r"\bA\.I\.", r"\bLLMs?\b", r"\bAGI\b", r"\bGPT", r"\bxAI\b"]
+AI_PATTERNS_CI = [
+    r"artificial intelligence", r"machine learning", r"deep learning", r"neural net", r"generative",
+    r"chatbot", r"\bOpenAI\b", r"ChatGPT", r"\bSora\b", r"\bAnthropic\b", r"\bClaude\b", r"\bGemini\b",
+    r"DeepMind", r"\bCopilot\b", r"\bLlama\b", r"\bMistral\b", r"\bGrok\b", r"\bDeepSeek\b",
+    r"\bNvidia\b", r"\bAltman\b", r"\bAmodei\b", r"\bHassabis\b", r"data cent(er|re)s?", r"\bagents?\b",
+    r"yapay zek[aâ]",
 ]
 
 # Türkiye ile ilgili haberleri yakalayan kelimeler (büyük/küçük harf duyarlı olanlar ayrı)
@@ -93,6 +107,10 @@ TURKEY_PATTERNS_CI = [
     r"\b[Iİ]stanbul\b", r"\bIzmir\b", r"\bİzmir\b", r"\blira\b", r"\bCHP\b",
     r"\bİmamo[gğ]lu\b", r"\bImamo[gğ]lu\b", r"\bFidan\b", r"\bŞimşek\b", r"\bSimsek\b",
 ]
+def is_about_ai(text: str) -> bool:
+    return any(re.search(p, text) for p in AI_PATTERNS_CS) or any(re.search(p, text, re.I) for p in AI_PATTERNS_CI)
+
+
 TURKEY_EXCLUDE = re.compile(r"thanksgiving|roast turkey|turkey recipe|wild turkey", re.I)
 
 USER_AGENT = "Mozilla/5.0 (DisBasin news reader; +https://github.com)"
@@ -206,7 +224,10 @@ def score(it: dict, now: datetime) -> float:
     age_h = (now - datetime.fromisoformat(it["published"])).total_seconds() / 3600
     freshness = max(0.0, 1 - age_h / MAX_AGE_HOURS)          # 0..1
     coverage = min(len(it["_sources"]), 4) - 1               # 0..3 (çok kaynakta geçiyorsa önemli)
-    return it["weight"] * 1.0 + coverage * 1.5 + freshness * 1.5
+    base = it["weight"] * 1.0 + coverage * 1.5 + freshness * 1.5
+    if it.get("category") == "teknoloji" and is_about_ai(f"{it['title']} {it['summary']}"):
+        base += AI_BOOST
+    return base
 
 
 def select(items: list[dict], now=None) -> dict[str, list[dict]]:
