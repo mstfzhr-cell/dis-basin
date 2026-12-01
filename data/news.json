@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:51:40.742375+00:00",
+ "updated": "2026-12-01T08:03:22.842737+00:00",
  "sections": [
   {
    "id": "turkiye",
@@ -81,7 +81,7 @@
      "source": "The Quantum Insider",
      "also_in": [],
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTltX3hLSkRpQ2Vjd25TREpsSnlOa3pXWWhpZXZPMnBXOHoxSEw4OTlueDJDZVB4b01tc3RjS3oxV2g1ZWIyc0J5V3hidlpWZXpob1dvNTVveDdBa2wtZ0FOcmRNd2xuMHd5R3dOeERITnQyWVloRDMtcERxMmhVTUVqeDhoRnBEenRBMUNWUUU?oc=5",
-     "published": "2026-12-01T07:42:06+00:00"
+     "published": "2026-12-01T07:41:40+00:00"
     },
     {
      "title": "Türkiye Ekonomisi Üçüncü Çeyrekte Tahminlerin Üstünde",
@@ -108,22 +108,33 @@
    "name": "Ekonomi",
    "items": [
     {
-     "title": "Birleşik Krallık Ev Fiyatları Yüksek Enerji Maliyetleri ve Faiz Oranlarından Etkileniyor",
-     "title_original": "UK House Prices Hit by High Energy Costs and Interest Rates",
-     "summary": "Artı, sterlin ve FTSE 250 zorlu bir Kasım ayı geçirdi",
-     "source": "Bloomberg",
-     "also_in": [],
-     "link": "https://www.bloomberg.com/news/newsletters/2026-12-01/uk-house-prices-hit-by-high-energy-costs-and-interest-rates",
-     "published": "2026-12-01T07:42:30+00:00"
+     "title": "Nationwide, İngiltere'de ev fiyatlarının üst üste üçüncü ayda da düştüğünü söylüyor",
+     "title_original": "UK house prices fall for third consecutive month, Nationwide says",
+     "summary": "Mortgage kredisi verenlerin rakamları konut piyasasındaki yavaşlamanın son işareti",
+     "source": "Financial Times",
+     "also_in": [
+      "Bloomberg"
+     ],
+     "link": "https://www.ft.com/content/1b412371-02e1-4f68-a216-9b327cb11b06?syn-25a6b1a6=1",
+     "published": "2026-12-01T07:54:05+00:00"
     },
     {
-     "title": "Horizons Orta Doğu ve Afrika 12/1/2026 (Video)",
-     "title_original": "Horizons Middle East & Africa 12/1/2026 (Video)",
+     "title": "Eisenkot Son Teslim Tarihinden Önce Hükümeti Kurmak İçin Yarışıyor (Video)",
+     "title_original": "Eisenkot Races to Form Government Before Deadline (Video)",
      "summary": "",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/videos/2026-12-01/horizons-middle-east-africa-12-1-2026-video",
-     "published": "2026-12-01T07:35:14+00:00"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-01/eisenkot-races-to-form-government-before-deadline-video",
+     "published": "2026-12-01T08:00:53+00:00"
+    },
+    {
+     "title": "Güney Afrika Hisse Senetleri Yapay Zeka Dramasının En Kötüsünü Atlayarak EM Benzerlerini Geride Bıraktı",
+     "title_original": "South Africa Stocks Beat EM Peers as They Skip Worst of AI Drama",
+     "summary": "Güney Afrika hisse senetleri Kasım ayında, Johannesburg piyasasının yapay zekâ ticaretindeki en kötü çalkantıdan kurtulmasıyla, gelişmekte olan emsallerini geride bırakarak kazanç elde etmeyi başardı.",
+     "source": "Bloomberg",
+     "also_in": [],
+     "link": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-stocks-beat-em-peers-as-they-skip-worst-of-ai-drama",
+     "published": "2026-12-01T07:53:20+00:00"
     },
     {
      "title": "Şanghay'ın parti patronunun gizemli çöküşü",
@@ -135,15 +146,6 @@
      "published": "2026-12-01T07:08:47+00:00"
     },
     {
-     "title": "Kevin Warsh ve geçmiş Noel'in hayaleti",
-     "title_original": "Kevin Warsh and the ghost of Christmas past",
-     "summary": "2018 yeniden düzenlemesi mi?",
-     "source": "Financial Times",
-     "also_in": [],
-     "link": "https://www.ft.com/content/2f6f5cea-7c08-493d-8760-a67393257974?syn-25a6b1a6=1",
-     "published": "2026-12-01T06:30:08+00:00"
-    },
-    {
      "title": "Nijerya'nın Dangote petrol rafinerisi, Afrika'nın şimdiye kadarki en büyük halka arzından sonra hisselerini listeleyecek",
      "title_original": "Nigeria's Dangote oil refinery to list shares after Africa's largest-ever IPO",
      "summary": "",
@@ -153,13 +155,13 @@
      "published": "2026-12-01T05:05:00+00:00"
     },
     {
-     "title": "Tata Sons'un listeye girmesiyle birlikte Tata Grubu hisseleri 834 milyon dolar arttı",
-     "title_original": "Tata Group stocks add $834 million as Tata Sons moves towards listing",
+     "title": "Altın piyasalar ABD istihdam verilerini beklerken sakin seyrediyor",
+     "title_original": "Gold steadies as markets await US jobs data",
      "summary": "",
      "source": "Reuters",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWkw0X0psanlHQTh2R0pDSlloT09FNGtGQ2ZWcDJxaVpfQ3RFRUwtT0tMQVZTd0cxbG9EcHdiZXI0MENBTUlvRXhRUHBuWnpDYlppcFd4UDY3anFNejdBUzhOTUFnemxuM2dWM1Y4emlfS3Y5a2pBSC10aDRkdG9iel9CSVZYLXEzYi1FcERUcmhMZEdQdGFMNk8tajFDZ2pqaXVGVkNVeVJPME1DS3lBZHlCYnlsNzVKSGZvMHYzRU5obFA2?oc=5",
-     "published": "2026-12-01T03:55:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5",
+     "published": "2026-12-01T04:51:00+00:00"
     }
    ]
   },
@@ -178,6 +180,18 @@
      ],
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFk4aXR3bVFaNkVMdF9MZVlWUk9UZkRZcVJBSnI4MGEwVVo1T2xkMzNLVlUtaUVud2FqVkg1U2txNnVUbG5ESUJUWFlsNnFNYkZQY3VkQ3NFM2xiQnNLQmhMTmRHbjJpaUpjNUhzazZIejR0RktlSFI1Y2RpbGY5MmVENFVFTkRWdi1XdkxwRDVRd3o3a1JF?oc=5",
      "published": "2026-12-01T07:02:00+00:00"
+    },
+    {
+     "title": "Estonya'nın Rusya ile sınırını kapatması nedeniyle aileler bölündü",
+     "title_original": "Families divided as Estonia shuts border with Russia",
+     "summary": "Estonya, Rusya ile olan beş sınır kapısını da kapatarak Ruslara kalan az sayıdaki kara yolundan birini kesti.",
+     "source": "Reuters",
+     "also_in": [
+      "Al Jazeera",
+      "Euronews"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHNZODFob2xmY2xLMXdZSHY5ZFF4MnpGRGYyLTV1YUhualZzbWl6OUM2Z0VpcTZ4clpkUXR2QjlhYXBiczBwQl9rUlRVVi1Ob05xaUM3UmNiUkR2MW92VTV3ckdnWk5SR3lGYUxseW5LRmFIMzNWdXVNa21nSDdva1laSGZuMldZdmw4bUUybFl6WnFKUGJWMXpOX0MxelU?oc=5",
+     "published": "2026-11-30T12:21:00+00:00"
     },
     {
      "title": "ABD'li yargıç, Fort Hood saldırganının idam mangası tarafından planlanan infazını durdurdu",
@@ -202,15 +216,15 @@
      "published": "2026-11-30T19:37:09+00:00"
     },
     {
-     "title": "Estonya'nın Rusya ile sınırını kapatması nedeniyle aileler bölündü",
-     "title_original": "Families divided as Estonia shuts border with Russia",
-     "summary": "Estonya, Rusya ile olan beş sınır kapısını da kapatarak Ruslara kalan az sayıdaki kara yolundan birini kesti.",
-     "source": "Reuters",
+     "title": "ABD'li yargıç, Fort Hood saldırganı Nidal Hasan'ın infazını geçici olarak durdurdu",
+     "title_original": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+     "summary": "Hasan, infazının onaylanmasında 'yasadışı komuta etkisi'ni öne sürerek habeas corpus dilekçesi sunmayı planlıyor.",
+     "source": "Al Jazeera",
      "also_in": [
-      "Al Jazeera"
+      "France 24"
      ],
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHNZODFob2xmY2xLMXdZSHY5ZFF4MnpGRGYyLTV1YUhualZzbWl6OUM2Z0VpcTZ4clpkUXR2QjlhYXBiczBwQl9rUlRVVi1Ob05xaUM3UmNiUkR2MW92VTV3ckdnWk5SR3lGYUxseW5LRmFIMzNWdXVNa21nSDdva1laSGZuMldZdmw4bUUybFl6WnFKUGJWMXpOX0MxelU?oc=5",
-     "published": "2026-11-30T12:21:00+00:00"
+     "link": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+     "published": "2026-11-30T23:59:43+00:00"
     },
     {
      "title": "Associated Press Haberleri: Son Dakika Haberleri | Bugünün Son Haberleri",
@@ -220,15 +234,6 @@
      "also_in": [],
      "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5",
      "published": "2026-12-01T06:50:28+00:00"
-    },
-    {
-     "title": "Kim Jong-un Neden Çin'e Gidiyor ve Bunda Xi'nin Neleri Var?",
-     "title_original": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
-     "summary": "Kuzey Kore lideri büyük ölçüde Pekin'e bağımlı olmaya devam ediyor. Çinli mevkidaşı Xi Jinping, Bay Kim ile Başkan Trump arasında bir kanal olma avantajını kullanabilir.",
-     "source": "New York Times",
-     "also_in": [],
-     "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-     "published": "2026-12-01T06:47:05+00:00"
     }
    ]
   },
@@ -236,6 +241,15 @@
    "id": "teknoloji",
    "name": "Teknoloji",
    "items": [
+    {
+     "title": "AI toplama girişimi Aries Global, General Catalyst'ten seyreltici olmayan finansmanla 500 milyon dolar kazandı",
+     "title_original": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+     "summary": "Yerleşik yazılım şirketlerini satın alan ve bunları yapay zeka ile elden geçiren Aries, yeni sermayeyi çok daha büyük anlaşmalar yapmak için kullanmayı planlıyor.",
+     "source": "TechCrunch",
+     "also_in": [],
+     "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+     "published": "2026-12-01T08:00:00+00:00"
+    },
     {
      "title": "Eight Sleep, güncellemenin bazı eski cihazlarını devre dışı bırakmasının ardından ücretsiz değiştirme olanağı sunuyor",
      "title_original": "Eight Sleep offers free replacements after update disables some of its older devices",
@@ -261,15 +275,6 @@
      "source": "The Verge",
      "also_in": [],
      "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-     "published": "2026-12-01T06:00:00+00:00"
-    },
-    {
-     "title": "Afrikalı Loftyinc Capital, erken aşamadaki girişimleri desteklemek için 60 milyon dolarlık fonu kapattı",
-     "title_original": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-     "summary": "Loftyinc Capital Salı günü \"Alpha\" adlı 60 milyon dolarlık fonun kapatıldığını duyurdu.",
-     "source": "TechCrunch",
-     "also_in": [],
-     "link": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
      "published": "2026-12-01T06:00:00+00:00"
     },
     {
