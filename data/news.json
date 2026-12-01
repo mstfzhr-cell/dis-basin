@@ -1,37 +1,14 @@
 {
- "updated": "2026-12-01T07:28:29.604827+00:00",
+ "updated": "2026-12-01T07:51:40.742375+00:00",
  "sections": [
   {
    "id": "turkiye",
    "name": "Türkiye",
    "items": [
     {
-     "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-     "title_original": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-     "summary": "Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.",
-     "source": "AP News",
-     "also_in": [
-      "Al Jazeera",
-      "France 24"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFk4aXR3bVFaNkVMdF9MZVlWUk9UZkRZcVJBSnI4MGEwVVo1T2xkMzNLVlUtaUVud2FqVkg1U2txNnVUbG5ESUJUWFlsNnFNYkZQY3VkQ3NFM2xiQnNLQmhMTmRHbjJpaUpjNUhzazZIejR0RktlSFI1Y2RpbGY5MmVENFVFTkRWdi1XdkxwRDVRd3o3a1JF?oc=5",
-     "published": "2026-12-01T07:02:00+00:00"
-    },
-    {
-     "title": "Families divided as Estonia shuts border with Russia",
-     "title_original": "Families divided as Estonia shuts border with Russia",
-     "summary": "Estonia has closed all five border crossings with Russia, cutting off one of the few remaining land routes for Russians",
-     "source": "Reuters",
-     "also_in": [
-      "Al Jazeera"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHNZODFob2xmY2xLMXdZSHY5ZFF4MnpGRGYyLTV1YUhualZzbWl6OUM2Z0VpcTZ4clpkUXR2QjlhYXBiczBwQl9rUlRVVi1Ob05xaUM3UmNiUkR2MW92VTV3ckdnWk5SR3lGYUxseW5LRmFIMzNWdXVNa21nSDdva1laSGZuMldZdmw4bUUybFl6WnFKUGJWMXpOX0MxelU?oc=5",
-     "published": "2026-11-30T22:02:45+00:00"
-    },
-    {
-     "title": "Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison",
+     "title": "Diploması elinden alınan bir Başkanlık umudu, hapishaneden bir tane daha kazanıyor",
      "title_original": "Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison",
-     "summary": "The Turkish government annulled the diploma of a former Istanbul mayor, barring him from challenging President Recep Tayyip Erdogan. So he got another.",
+     "summary": "Türk hükümeti eski bir İstanbul belediye başkanının diplomasını iptal ederek Cumhurbaşkanı Recep Tayyip Erdoğan'a meydan okumasını engelledi. Böylece bir tane daha aldı.",
      "source": "New York Times",
      "also_in": [
       "The New York Times"
@@ -40,7 +17,7 @@
      "published": "2026-11-30T17:29:07+00:00"
     },
     {
-     "title": "Jailed Istanbul mayor gets Belgian degree that could let him run for president; prosecutor opens probe",
+     "title": "Hapisteki İstanbul belediye başkanı, cumhurbaşkanlığına aday olmasına olanak sağlayacak Belçika diplomasını alıyor; Savcı soruşturma başlattı",
      "title_original": "Jailed Istanbul mayor gets Belgian degree that could let him run for president; prosecutor opens probe",
      "summary": "",
      "source": "Reuters",
@@ -51,7 +28,7 @@
      "published": "2026-11-30T15:05:25+00:00"
     },
     {
-     "title": "City of Turkey issues boil water notice",
+     "title": "Türkiye Belediyesi su kaynatma duyurusu yayınladı",
      "title_original": "City of Turkey issues boil water notice",
      "summary": "",
      "source": "KFDA | NewsChannel 10",
@@ -62,7 +39,16 @@
      "published": "2026-11-30T23:46:00+00:00"
     },
     {
-     "title": "Turkey Economy Grows 3% With Tight Policy Clouding Outlook",
+     "title": "Türkiye ekonomisi üçüncü çeyrekte yıllık bazda %3 büyüyerek tahminleri aştı",
+     "title_original": "Turkish economy grows 3% year-on-year in Q3, exceeds forecast",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdkJvV0d3dXliUEkzUnNwbzJXXzJEWC0yVkFiTnNIeHR0NFNqZjh0UFl5OW9lZjQ0by1NNWlkRGY2NElsaWdjT3dOWHFCWmRoZnlsdFY5b3NGNlVGazVxczZXNHVLTHViYlB2TGpxdEhPUmNNNWpOclJDR01Xc0ZxYWUtYzlfYjVhbHcwaUFPVXNTX09MY0xXNGdLM2hCblZpRlFadUNkMzVEY1ZsWjFV?oc=5",
+     "published": "2026-12-01T07:25:00+00:00"
+    },
+    {
+     "title": "Türkiye Ekonomisi Sıkı Politika Bulanıklaştırma Görünümüyle %3 Büyüdü",
      "title_original": "Turkey Economy Grows 3% With Tight Policy Clouding Outlook",
      "summary": "",
      "source": "Bloomberg.com",
@@ -71,40 +57,49 @@
      "published": "2026-12-01T07:02:52+00:00"
     },
     {
-     "title": "How Governments Can Make Polluters Pay for Climate Damage",
-     "title_original": "How Governments Can Make Polluters Pay for Climate Damage",
+     "title": "Türk Medya Kralı Hull City'nin Premier Lig Hayallerini Gerçeğe Dönüştürüyor",
+     "title_original": "The Turkish Media Mogul Making Hull City’s Premier League Dreams Reality",
      "summary": "",
      "source": "Bloomberg.com",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUHo4WHFCd1RXRXYtdHdlQ29YczNKc1ZwRVJoU1lOSmZXN0JTUHdPdHRpU2tMTldoNmpJakExTS1GcFp0SWg3SlFqQkpQUENCLWRoc1NZNHVyenUxOVZoQ3VXcnIwcTlsVnhla2JiS3QyS29UaFI5YU9zZnBkVV9VSGw4WTRWeWxkVmVvQXphaWxBR0MtMFhzZEk4QkVfSWRfenRZbkphd05leHdDNGllMw?oc=5",
-     "published": "2026-12-01T06:26:11+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeG9nOTBHMG9oYS1ZWE9TUXZDSXNfNmNJcjEyQjg2ZFBKVXotVFQ4TlQyT0F2a1RFMm54dW9Fb29SMjNteXJFUHYzdWpWTHBPQmhKckVZNU5ua2loRC1VcmxmZzFWUHh6MWJaRWlXdE9ELXpjcVlsYjJUVV9YX3ItaFlWeHp2UUItdXJnUVdJT013U3ZRd0ZUWG5ZRDVwSG1zOXZPcjF2a3pkSEEzT2pvemFnSGhLNHVhbVlER0dKZzhpdEFpMnduRFFn?oc=5",
+     "published": "2026-12-01T05:00:00+00:00"
     },
     {
-     "title": "Asian shares trade mixed after technology stocks led gains on Wall Street",
-     "title_original": "Asian shares trade mixed after technology stocks led gains on Wall Street",
+     "title": "Doğu Libya'nın Türkiye ile Anlaşması Hafter Hanedanını Koruma Amaçlıdır",
+     "title_original": "Eastern Libya’s Deal with Turkey Is a Bid to Preserve the Haftar Dynasty",
      "summary": "",
-     "source": "AP News",
+     "source": "globalpost.com",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkxoYnVCckxrU25XWW1GUnFTZC1ER1ZhY3M5OEVrX1FwRmJfRXN6Ql9fdktwdk1kZzcwZ011YXZfckFUaDk5eElPUGNFRmI3bC0tVjdNejdadl8xc1ZYeWpTTjgyUkx4RDF3aEs3N2RlcGxrMG1KUlBrOU5wZ042SnRQaXV0dUhyejFaY3ZGOFozUEU?oc=5",
-     "published": "2026-12-01T05:11:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZm5La05yVUh2ZjhLcDdLMG54aTNuX19XQXVCZmZfdzlxb3FYbWx6Qy1zZFVTTllqRURXbHRQd3RTMTBPOUlEcTlpZ2dWcW9sZUpoa1JULWtUWHNENzVHT0tDRFR2bm5iZ1VJbS1NYUJReUJPSEJ2U25VLU52aUNyanYyeFZRbnJ4czNkN21CQjNBMUZNZGEtU0ZKWlQ5U0d2R1NmMVM5cXN1Zw?oc=5",
+     "published": "2026-12-01T07:45:45+00:00"
     },
     {
-     "title": "102nd Turkey Day Game: Joseph Smith’s Five Touchdowns Cement Balboa Three-Peat",
-     "title_original": "102nd Turkey Day Game: Joseph Smith’s Five Touchdowns Cement Balboa Three-Peat",
+     "title": "IQM, Türkiye'de TÜBİTAK'a 54-Kbitlik Kuantum Bilgisayarı Teslim Edecek",
+     "title_original": "IQM to Deliver 54-Qubit Quantum Computer to TÜBİTAK in Türkiye",
      "summary": "",
-     "source": "Bay Preps Insider",
+     "source": "The Quantum Insider",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uWEdDNzJQWURPSmJ2ckNYamR3R1J3RXF4dk1aamFhLVI1a1dzbkpLSUJaRnBtOTVQVUh3aVI5d0tYTXF6QlNQQ3NFREtrdGt3QWdGZkx1Mm1mMmpudGE5Z2FKM0pxN2ZubnNaeUpPdC1IS1J1RGFSTGlxb1hmbkE?oc=5",
-     "published": "2026-12-01T06:55:18+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTltX3hLSkRpQ2Vjd25TREpsSnlOa3pXWWhpZXZPMnBXOHoxSEw4OTlueDJDZVB4b01tc3RjS3oxV2g1ZWIyc0J5V3hidlpWZXpob1dvNTVveDdBa2wtZ0FOcmRNd2xuMHd5R3dOeERITnQyWVloRDMtcERxMmhVTUVqeDhoRnBEenRBMUNWUUU?oc=5",
+     "published": "2026-12-01T07:42:06+00:00"
     },
     {
-     "title": "Israel's Eisenkot speaks with Trump as coalition talks gain steam",
-     "title_original": "Israel's Eisenkot speaks with Trump as coalition talks gain steam",
+     "title": "Türkiye Ekonomisi Üçüncü Çeyrekte Tahminlerin Üstünde",
+     "title_original": "Turkey’s Economy Beat Forecasts In The Third Quarter",
      "summary": "",
-     "source": "Al-Monitor",
+     "source": "Finimize",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ3pGbVJOcFh4Q016Z3FCSlNmRm1kZmZ0U2FhSnRGZkhnV2s5TUJJX2doYWRkaTdpejVxUXhFYXJxelNVWVN1bXpIa1ljOVRhQXhBbS02UF92SzRJc1hlX1M3OGxxVUpFdnVPS1JjY0lOREJNSGhuTmVfRnZoMkU5eGMzQnZnd2VMUE04WjdhVTJIcDNpOFBqWHQ5M0JXRWJjZmhv?oc=5",
-     "published": "2026-12-01T06:27:14+00:00"
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPelBMSU56RnlNTGFvNjlpOWQwV2xWR2lmNzlJdUVMTzNCVHFYbDFmT1p5bUF6V2w4dndRSTh4bDU0X0pRSno0cFZZT3Ryb0VTVlBWbkp1YXFTak1lRUl2QUtEeTFnRXFneUVISUNsbGphYzN3SnpRRGZlbnpnSjZLQkpZYk1kdUE?oc=5",
+     "published": "2026-12-01T07:04:43+00:00"
+    },
+    {
+     "title": "KCK Yetkilisinden Türkiye Barış Sürecinde 'Sabırın Sınırı Var' Uyardı",
+     "title_original": "KCK Official Warns 'Patience Has Limits' Over Türkiye Peace Process",
+     "summary": "",
+     "source": "Kurdistan24",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYmVodjhqVnhGNEdlb2hoT05sblU0bGt5ekl3TmRhaEVkOGR4a0NMd0dmSWtsOGFPVkxKcEJqMFRZZU5YTFZQOW5CT2RuVGNqNkw3VDhBWE5NcnU5VnVXTVB5VnpnWGlIbGloaTBCTWtRQ21nT1hGXzlsc2hvZkNZRWMzdUFkUERoNHJpOVBfRUdueXFXUUpoRmdMVjhFZ2RneVlONjNTNHoxSFJ5Nzh5Tm1hREo?oc=5",
+     "published": "2026-12-01T07:01:00+00:00"
     }
    ]
   },
@@ -113,43 +108,43 @@
    "name": "Ekonomi",
    "items": [
     {
-     "title": "Why This UK Bond Is Causing a Surge in Repo Markets",
-     "title_original": "Why This UK Bond Is Causing a Surge in Repo Markets",
-     "summary": "A single bond has become so coveted by London traders that it’s causing an unusual spike in short-term borrowing markets. Georgia Hall explains why. (Source: Bloomberg)",
+     "title": "Birleşik Krallık Ev Fiyatları Yüksek Enerji Maliyetleri ve Faiz Oranlarından Etkileniyor",
+     "title_original": "UK House Prices Hit by High Energy Costs and Interest Rates",
+     "summary": "Artı, sterlin ve FTSE 250 zorlu bir Kasım ayı geçirdi",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/videos/2026-12-01/why-this-uk-bond-is-causing-a-surge-in-repo-markets",
-     "published": "2026-12-01T07:15:23+00:00"
+     "link": "https://www.bloomberg.com/news/newsletters/2026-12-01/uk-house-prices-hit-by-high-energy-costs-and-interest-rates",
+     "published": "2026-12-01T07:42:30+00:00"
     },
     {
-     "title": "Hungary Wealth Tax Risks Denting Drive to Expand Stock Listings",
-     "title_original": "Hungary Wealth Tax Risks Denting Drive to Expand Stock Listings",
-     "summary": "A Hungarian drugmaker called a shareholder vote on potentially leaving the Budapest Stock Exchange over a new wealth tax, one of several companies considering such a move to mitigate their owners’ exposure to the new levy.",
+     "title": "Horizons Orta Doğu ve Afrika 12/1/2026 (Video)",
+     "title_original": "Horizons Middle East & Africa 12/1/2026 (Video)",
+     "summary": "",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/articles/2026-12-01/hungary-wealth-tax-risks-denting-drive-to-expand-stock-listings",
-     "published": "2026-12-01T07:15:00+00:00"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-01/horizons-middle-east-africa-12-1-2026-video",
+     "published": "2026-12-01T07:35:14+00:00"
     },
     {
-     "title": "The mysterious downfall of Shanghai’s party boss",
+     "title": "Şanghay'ın parti patronunun gizemli çöküşü",
      "title_original": "The mysterious downfall of Shanghai’s party boss",
-     "summary": "Chen Jining was a model technocrat on track for the highest echelons of China’s leadership",
+     "summary": "Chen Jining, Çin liderliğinin en yüksek kademelerine doğru ilerleyen örnek bir teknokrattı",
      "source": "Financial Times",
      "also_in": [],
      "link": "https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1",
      "published": "2026-12-01T07:08:47+00:00"
     },
     {
-     "title": "Kevin Warsh and the ghost of Christmas past",
+     "title": "Kevin Warsh ve geçmiş Noel'in hayaleti",
      "title_original": "Kevin Warsh and the ghost of Christmas past",
-     "summary": "2018 redux?",
+     "summary": "2018 yeniden düzenlemesi mi?",
      "source": "Financial Times",
      "also_in": [],
      "link": "https://www.ft.com/content/2f6f5cea-7c08-493d-8760-a67393257974?syn-25a6b1a6=1",
      "published": "2026-12-01T06:30:08+00:00"
     },
     {
-     "title": "Nigeria's Dangote oil refinery to list shares after Africa's largest-ever IPO",
+     "title": "Nijerya'nın Dangote petrol rafinerisi, Afrika'nın şimdiye kadarki en büyük halka arzından sonra hisselerini listeleyecek",
      "title_original": "Nigeria's Dangote oil refinery to list shares after Africa's largest-ever IPO",
      "summary": "",
      "source": "Reuters",
@@ -158,7 +153,7 @@
      "published": "2026-12-01T05:05:00+00:00"
     },
     {
-     "title": "Tata Group stocks add $834 million as Tata Sons moves towards listing",
+     "title": "Tata Sons'un listeye girmesiyle birlikte Tata Grubu hisseleri 834 milyon dolar arttı",
      "title_original": "Tata Group stocks add $834 million as Tata Sons moves towards listing",
      "summary": "",
      "source": "Reuters",
@@ -173,9 +168,21 @@
    "name": "Siyaset",
    "items": [
     {
-     "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+     "title": "Kuzey Kore lideri Kim Jong Un, Çin'e ilk resmi ziyareti için Pekin'e geldi",
+     "title_original": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+     "summary": "Kim ve Xi'nin Pekin'deki görüşmelerde ikili ilişkiler, bölgesel konular ve stratejik güven konusunu ele alması bekleniyor.",
+     "source": "AP News",
+     "also_in": [
+      "Al Jazeera",
+      "France 24"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFk4aXR3bVFaNkVMdF9MZVlWUk9UZkRZcVJBSnI4MGEwVVo1T2xkMzNLVlUtaUVud2FqVkg1U2txNnVUbG5ESUJUWFlsNnFNYkZQY3VkQ3NFM2xiQnNLQmhMTmRHbjJpaUpjNUhzazZIejR0RktlSFI1Y2RpbGY5MmVENFVFTkRWdi1XdkxwRDVRd3o3a1JF?oc=5",
+     "published": "2026-12-01T07:02:00+00:00"
+    },
+    {
+     "title": "ABD'li yargıç, Fort Hood saldırganının idam mangası tarafından planlanan infazını durdurdu",
      "title_original": "US judge pauses planned firing squad execution of Fort Hood attacker",
-     "summary": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
+     "summary": "Nidal Hasan'ın 13 silahsız askeri vurarak öldürdüğü ve onlarca kişiyi de yaraladığı 2009 saldırısı nedeniyle 3 Aralık'ta idam edilmesi planlanıyordu.",
      "source": "BBC",
      "also_in": [
       "Euronews"
@@ -184,9 +191,9 @@
      "published": "2026-12-01T00:21:48+00:00"
     },
     {
-     "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+     "title": "Lübnan, kimyasal silah saldırılarıyla bağlantılı olarak aranan Suriyeli eski generali tutukladı",
      "title_original": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-     "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+     "summary": "Bassam el-Hassan, Suriye'nin kimyasal silah programını denetledi ve devrik Cumhurbaşkanı Beşar Esad'ın kıdemli danışmanlarından biriydi.",
      "source": "BBC",
      "also_in": [
       "New York Times"
@@ -195,40 +202,33 @@
      "published": "2026-11-30T19:37:09+00:00"
     },
     {
-     "title": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
+     "title": "Estonya'nın Rusya ile sınırını kapatması nedeniyle aileler bölündü",
+     "title_original": "Families divided as Estonia shuts border with Russia",
+     "summary": "Estonya, Rusya ile olan beş sınır kapısını da kapatarak Ruslara kalan az sayıdaki kara yolundan birini kesti.",
+     "source": "Reuters",
+     "also_in": [
+      "Al Jazeera"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHNZODFob2xmY2xLMXdZSHY5ZFF4MnpGRGYyLTV1YUhualZzbWl6OUM2Z0VpcTZ4clpkUXR2QjlhYXBiczBwQl9rUlRVVi1Ob05xaUM3UmNiUkR2MW92VTV3ckdnWk5SR3lGYUxseW5LRmFIMzNWdXVNa21nSDdva1laSGZuMldZdmw4bUUybFl6WnFKUGJWMXpOX0MxelU?oc=5",
+     "published": "2026-11-30T12:21:00+00:00"
+    },
+    {
+     "title": "Associated Press Haberleri: Son Dakika Haberleri | Bugünün Son Haberleri",
+     "title_original": "Associated Press News: Breaking News | Latest News Today",
+     "summary": "",
+     "source": "AP News",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5",
+     "published": "2026-12-01T06:50:28+00:00"
+    },
+    {
+     "title": "Kim Jong-un Neden Çin'e Gidiyor ve Bunda Xi'nin Neleri Var?",
      "title_original": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
-     "summary": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.",
+     "summary": "Kuzey Kore lideri büyük ölçüde Pekin'e bağımlı olmaya devam ediyor. Çinli mevkidaşı Xi Jinping, Bay Kim ile Başkan Trump arasında bir kanal olma avantajını kullanabilir.",
      "source": "New York Times",
      "also_in": [],
      "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
      "published": "2026-12-01T06:47:05+00:00"
-    },
-    {
-     "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-     "title_original": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-     "summary": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
-     "source": "New York Times",
-     "also_in": [],
-     "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-     "published": "2026-12-01T06:07:08+00:00"
-    },
-    {
-     "title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
-     "title_original": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
-     "summary": "",
-     "source": "AP News",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1GRWl2NkZZbDJoUzNodTNoSnFXLUtSTkJueUJqbE4xdmFPdkFZa0FVYjJOd3NQSlJoZ3pYQzVVTm16c2V1RWxTMFd3VTlLTHB6cTRYdFJDTi14U19melAwQkp2ZFlqaUFaQ3psRnRPMEwwMmtvMVY4d1gzV2hyNnI2T25reUph?oc=5",
-     "published": "2026-12-01T04:39:00+00:00"
-    },
-    {
-     "title": "MLB heads toward second lockout in 5 years as players and teams rush to complete deals",
-     "title_original": "MLB heads toward second lockout in 5 years as players and teams rush to complete deals",
-     "summary": "",
-     "source": "AP News",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1teFk3aXg0ZzFhTlBzOE4tYVU0b1ZlMnAybEszNzJJaWdjU1Q1STh0YXZLM1hTT285LU14VlFsQ2VIM05nT3JRQWxFMXlPT0pCd0ZOVXBRdTBEV0hCaVpjTFhOMldTSF9yTUdnRm5uaU81N25NR2g3ZzBRNA?oc=5",
-     "published": "2026-12-01T04:00:00+00:00"
     }
    ]
   },
@@ -237,54 +237,54 @@
    "name": "Teknoloji",
    "items": [
     {
-     "title": "Eight Sleep offers free replacements after update disables some of its older devices",
+     "title": "Eight Sleep, güncellemenin bazı eski cihazlarını devre dışı bırakmasının ardından ücretsiz değiştirme olanağı sunuyor",
      "title_original": "Eight Sleep offers free replacements after update disables some of its older devices",
-     "summary": "Multiple Eight Sleep users reported this month that their devices have been bricked.",
+     "summary": "Birden fazla Eight Sleep kullanıcısı bu ay cihazlarının tuğlalandığını bildirdi.",
      "source": "TechCrunch",
      "also_in": [],
      "link": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
      "published": "2026-12-01T06:54:40+00:00"
     },
     {
-     "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+     "title": "En iyi Sony, LG ve TCL TV'lerden bazıları Siber Pazartesi için hala yüzde 50'nin üzerinde indirimli",
      "title_original": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
-     "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]",
+     "summary": "Birçoğumuz film izlemek, TV şovları, haberler izlemek veya oyun oynamak olsun, TV'lerimizle çok fazla zaman geçiriyoruz. Teknoloji hayranı olmanın bir parçası. Ve büyük alımlar olmalarına rağmen yıllarca dayanabilirler. Ama eninde sonunda yenisine ihtiyaç duymamızın zamanı gelir. O zaman var mı?",
      "source": "The Verge",
      "also_in": [],
      "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
      "published": "2026-12-01T06:08:37+00:00"
     },
     {
-     "title": "The best last-minute deals to grab for Cyber Monday",
+     "title": "Siber Pazartesi için yakalanacak en iyi son dakika fırsatları",
      "title_original": "The best last-minute deals to grab for Cyber Monday",
-     "summary": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be sure to check out our guide to Cyber Monday 2026. Cyber Monday…",
+     "summary": "Editörün notu: Siber Pazartesi 2026 haberimizin özeti bu! Artık bu yazıyı güncellemeyeceğiz; ancak kaçırmış olabileceğiniz indirimler de dahil olmak üzere tüm alışveriş kapsamımızı incelemek istiyorsanız Siber Pazartesi 2026 kılavuzumuza mutlaka göz atın. Siber Pazartesi…",
      "source": "The Verge",
      "also_in": [],
      "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
      "published": "2026-12-01T06:00:00+00:00"
     },
     {
-     "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+     "title": "Afrikalı Loftyinc Capital, erken aşamadaki girişimleri desteklemek için 60 milyon dolarlık fonu kapattı",
      "title_original": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-     "summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
+     "summary": "Loftyinc Capital Salı günü \"Alpha\" adlı 60 milyon dolarlık fonun kapatıldığını duyurdu.",
      "source": "TechCrunch",
      "also_in": [],
      "link": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
      "published": "2026-12-01T06:00:00+00:00"
     },
     {
-     "title": "Loop Earplugs Discount Codes: 25% Off",
+     "title": "Döngü Kulak Tıkacı İndirim Kodları: %25 İndirim",
      "title_original": "Loop Earplugs Discount Codes: 25% Off",
-     "summary": "Save on Loop Earplugs, including Quiet 2 and popular gift sets for improved sleep, focus, and comfort.",
+     "summary": "Daha iyi uyku, odaklanma ve konfor için Quiet 2 ve popüler hediye setlerini içeren Loop Kulak Tıkaçlarından tasarruf edin.",
      "source": "Wired",
      "also_in": [],
      "link": "https://www.wired.com/story/loop-earplugs-discount-code/",
      "published": "2026-12-01T06:00:00+00:00"
     },
     {
-     "title": "Uber Eats Promo Codes: $15 Off│December 2026",
+     "title": "Uber Eats Promosyon Kodları: 15 $ İndirim│Aralık 2026",
      "title_original": "Uber Eats Promo Codes: $15 Off│December 2026",
-     "summary": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
+     "summary": "Açlık tasarrufla buluşuyor. Teslimat ücretlerinizi ve yemek maliyetlerinizi düşürmek için doğrulanmış Uber Eats promosyon kodlarını, yeni kullanıcı tekliflerini ve Uber One indirimlerini keşfedin.",
      "source": "Wired",
      "also_in": [],
      "link": "https://www.wired.com/story/uber-eats-promo-code/",
