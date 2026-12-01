@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2a44">
+<meta name="description" content="Yabancı basında Türkiye, ekonomi, siyaset ve teknoloji — 12 saatte bir Türkçe özet.">
+<title>Dış Basın</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>
+  :root {
+    --bg: #f4f1ea; --card: #ffffff; --ink: #1b1d21; --muted: #6b6f76;
+    --line: #e3ded3; --accent: #0f2a44; --accent-2: #c8102e; --chip: #ece7dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121417; --card: #1b1e23; --ink: #ecebe7; --muted: #9a9ea6;
+      --line: #2a2e35; --accent: #9cc3ea; --accent-2: #ff5a6e; --chip: #262a31;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--accent); color: #fff;
+    padding: calc(env(safe-area-inset-top) + 14px) 18px 0; }
+  @media (prefers-color-scheme: dark) { header { background: #0b1d30; } }
+  .brand { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: 24px; letter-spacing: .3px; }
+  h1 span { color: #ff8a98; }
+  .updated { font-size: 12px; opacity: .8; white-space: nowrap; }
+  nav { display: flex; gap: 4px; margin-top: 12px; overflow-x: auto; scrollbar-width: none; }
+  nav::-webkit-scrollbar { display: none; }
+  nav button { flex: 1 0 auto; background: none; border: 0; color: rgba(255,255,255,.72);
+    font: 600 15px/1 inherit; font-family: inherit; padding: 12px 10px 13px; border-bottom: 3px solid transparent; cursor: pointer; }
+  nav button[aria-selected="true"] { color: #fff; border-bottom-color: #ff5a6e; }
+  nav .count { font-weight: 500; font-size: 12px; opacity: .7; margin-left: 4px; }
+  main { max-width: 720px; margin: 0 auto; padding: 14px 14px calc(env(safe-area-inset-bottom) + 40px); }
+  .intro { color: var(--muted); font-size: 13px; margin: 2px 4px 12px; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 15px 16px 13px; margin-bottom: 10px; }
+  article a.title { color: var(--ink); text-decoration: none; font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px; line-height: 1.32; font-weight: 700; display: block; }
+  article a.title:active { opacity: .6; }
+  .orig { color: var(--muted); font-size: 12.5px; font-style: italic; margin-top: 5px; line-height: 1.35; }
+  .summary { font-size: 14.5px; line-height: 1.5; margin: 8px 0 0; }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 10px; font-size: 12.5px; color: var(--muted); }
+  .src { font-weight: 700; color: var(--accent-2); }
+  .chip { background: var(--chip); border-radius: 999px; padding: 2px 8px; }
+  .empty, .error { text-align: center; color: var(--muted); padding: 50px 10px; }
+  .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 22px; line-height: 1.6; }
+  .footer button { background: none; border: 1px solid var(--line); color: var(--ink); border-radius: 999px;
+    padding: 8px 16px; font: inherit; font-size: 13px; cursor: pointer; margin-bottom: 8px; }
+  .toggle { background: none; border: 0; color: var(--muted); font: inherit; font-size: 12px; padding: 0; cursor: pointer; text-decoration: underline; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Dış<span>·</span>Basın</h1>
+    <div class="updated" id="updated">Yükleniyor…</div>
+  </div>
+  <nav id="tabs" role="tablist"></nav>
+</header>
+
+<main id="main">
+  <p class="empty">Haberler yükleniyor…</p>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var data = null;
+  var current = null;
+  var showOriginal = false;
+  try { current = localStorage.getItem("tab"); showOriginal = localStorage.getItem("orig") === "1"; } catch (e) {}
+
+  var tabsEl = document.getElementById("tabs");
+  var mainEl = document.getElementById("main");
+  var updatedEl = document.getElementById("updated");
+
+  function esc(s) {
+    return String(s || "").replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function ago(iso) {
+    var d = new Date(iso), diff = (Date.now() - d.getTime()) / 60000;
+    if (isNaN(diff)) return "";
+    if (diff < 60) return Math.max(1, Math.round(diff)) + " dk önce";
+    if (diff < 60 * 24) return Math.round(diff / 60) + " saat önce";
+    return d.toLocaleDateString("tr-TR", { day: "numeric", month: "long" });
+  }
+
+  function fmtUpdated(iso) {
+    var d = new Date(iso);
+    return "Güncellendi: " + d.toLocaleString("tr-TR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+  }
+
+  function renderTabs() {
+    tabsEl.innerHTML = data.sections.map(function (s) {
+      return '<button role="tab" data-id="' + s.id + '" aria-selected="' + (s.id === current) + '">' +
+        esc(s.name) + '<span class="count">' + s.items.length + "</span></button>";
+    }).join("");
+  }
+
+  function renderList() {
+    var sec = data.sections.filter(function (s) { return s.id === current; })[0];
+    if (!sec || !sec.items.length) {
+      mainEl.innerHTML = '<p class="empty">Bu bölümde şimdilik haber yok.</p>' + footer();
+      return;
+    }
+    var html = '<p class="intro">Yabancı basından seçilmiş ' + sec.items.length + ' haber · bir sonraki güncelleme 12 saat içinde</p>';
+    html += sec.items.map(function (it) {
+      var also = it.also_in && it.also_in.length
+        ? '<span class="chip" title="' + esc(it.also_in.join(", ")) + '">+' + it.also_in.length + " kaynakta daha</span>" : "";
+      var orig = showOriginal && it.title_original && it.title_original !== it.title
+        ? '<div class="orig">' + esc(it.title_original) + "</div>" : "";
+      return "<article>" +
+        '<a class="title" href="' + esc(it.link) + '" target="_blank" rel="noopener">' + esc(it.title) + "</a>" +
+        orig +
+        (it.summary ? '<p class="summary">' + esc(it.summary) + "</p>" : "") +
+        '<div class="meta"><span class="src">' + esc(it.source) + "</span><span>" + ago(it.published) + "</span>" + also + "</div>" +
+        "</article>";
+    }).join("");
+    mainEl.innerHTML = html + footer();
+  }
+
+  function footer() {
+    return '<div class="footer"><button id="refresh">↻ Yenile</button><br>' +
+      '<button class="toggle" id="orig">' + (showOriginal ? "Orijinal başlıkları gizle" : "Orijinal başlıkları da göster") + "</button><br>" +
+      "Başlık ve özetler otomatik çevrilmiştir. Haberin tamamı için başlığa dokunun.</div>";
+  }
+
+  function render() {
+    if (!data.sections.some(function (s) { return s.id === current; })) current = data.sections[0].id;
+    updatedEl.textContent = fmtUpdated(data.updated);
+    renderTabs();
+    renderList();
+  }
+
+  tabsEl.addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-id]");
+    if (!b) return;
+    current = b.getAttribute("data-id");
+    try { localStorage.setItem("tab", current); } catch (err) {}
+    renderTabs(); renderList(); window.scrollTo(0, 0);
+  });
+
+  mainEl.addEventListener("click", function (e) {
+    if (e.target.id === "refresh") load(true);
+    if (e.target.id === "orig") {
+      showOriginal = !showOriginal;
+      try { localStorage.setItem("orig", showOriginal ? "1" : "0"); } catch (err) {}
+      renderList();
+    }
+  });
+
+  function load(force) {
+    updatedEl.textContent = "Yükleniyor…";
+    fetch("data/news.json" + (force ? "?t=" + Date.now() : ""), { cache: force ? "reload" : "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { data = j; render(); })
+      .catch(function () {
+        if (data) { render(); return; }
+        updatedEl.textContent = "";
+        mainEl.innerHTML = '<p class="error">Haberler yüklenemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.</p>' + footer();
+      });
+  }
+
+  load(false);
+
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+  }
+})();
+</script>
+</body>
+</html>

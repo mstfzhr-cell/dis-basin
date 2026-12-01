@@ -1,0 +1,25 @@
+{
+ "updated": "2026-12-01T07:09:33.728061+00:00",
+ "sections": [
+  {
+   "id": "turkiye",
+   "name": "Türkiye",
+   "items": []
+  },
+  {
+   "id": "ekonomi",
+   "name": "Ekonomi",
+   "items": []
+  },
+  {
+   "id": "siyaset",
+   "name": "Siyaset",
+   "items": []
+  },
+  {
+   "id": "teknoloji",
+   "name": "Teknoloji",
+   "items": []
+  }
+ ]
+}
