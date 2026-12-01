@@ -213,7 +213,13 @@ def select(items: list[dict], now=None) -> dict[str, list[dict]]:
     now = now or datetime.now(timezone.utc)
     for it in items:
         text = f"{it['title']} {it['summary']}"
-        it["category"] = "turkiye" if (it["feed_category"] == "turkiye" or is_about_turkey(text)) else it["feed_category"]
+        if is_about_turkey(text):
+            it["category"] = "turkiye"
+        elif it["feed_category"] == "turkiye":
+            # Google aramaları bazen alakasız haber döndürür: Türkiye geçmiyorsa dünya haberidir
+            it["category"] = "siyaset"
+        else:
+            it["category"] = it["feed_category"]
         it["score"] = score(it, now)
 
     sections: dict[str, list[dict]] = {}
@@ -235,29 +241,95 @@ def select(items: list[dict], now=None) -> dict[str, list[dict]]:
 # ÇEVİRİ
 # ---------------------------------------------------------------------------
 
-def translate_all(sections: dict[str, list[dict]]) -> None:
-    try:
-        from deep_translator import GoogleTranslator
-        tr = GoogleTranslator(source="auto", target="tr")
-    except Exception as exc:  # noqa: BLE001
-        print(f"Çeviri kullanılamıyor: {exc}", file=sys.stderr)
-        tr = None
+GTX_URL = "https://translate.googleapis.com/translate_a/single"
+SEP = "\n"
 
-    def t(text: str) -> str:
-        if not text or tr is None:
-            return text
-        for attempt in range(3):
+
+def _gtx(text: str, session) -> str:
+    """Google Çeviri'nin herkese açık uç noktası (anahtar gerektirmez)."""
+    r = session.post(
+        GTX_URL,
+        params={"client": "gtx", "sl": "auto", "tl": "tr", "dt": "t"},
+        data={"q": text},
+        timeout=20,
+    )
+    r.raise_for_status()
+    return "".join(seg[0] for seg in r.json()[0] if seg and seg[0])
+
+
+def _mymemory(text: str, session) -> str:
+    """Yedek servis: MyMemory (günlük ücretsiz kota)."""
+    r = session.get(
+        "https://api.mymemory.translated.net/get",
+        params={"q": text[:480], "langpair": "en|tr", "de": "haber-botu@users.noreply.github.com"},
+        timeout=20,
+    )
+    r.raise_for_status()
+    out = r.json().get("responseData", {}).get("translatedText", "")
+    if not out or "MYMEMORY WARNING" in out.upper():
+        raise RuntimeError("MyMemory kotası dolu")
+    return out
+
+
+def translate_texts(texts: list[str]) -> list[str]:
+    """Metinleri toplu çevirir. Çeviri olmazsa orijinali bırakır."""
+    import requests
+
+    session = requests.Session()
+    session.headers["User-Agent"] = USER_AGENT
+    results = list(texts)
+    todo = [i for i, t in enumerate(texts) if t]
+
+    # 1) Google: metinleri satır satır birleştirip az sayıda istekle çevir
+    chunk, size = [], 0
+    chunks = []
+    for i in todo:
+        t = texts[i].replace("\n", " ")
+        if chunk and size + len(t) > 3500:
+            chunks.append(chunk)
+            chunk, size = [], 0
+        chunk.append(i)
+        size += len(t) + 1
+    if chunk:
+        chunks.append(chunk)
+
+    failed = []
+    for ch in chunks:
+        joined = SEP.join(texts[i].replace("\n", " ") for i in ch)
+        try:
+            out = _gtx(joined, session).split(SEP)
+            if len(out) != len(ch):
+                raise ValueError(f"satır sayısı uymadı ({len(out)} != {len(ch)})")
+            for i, tr_text in zip(ch, out):
+                results[i] = tr_text.strip() or texts[i]
+        except Exception as exc:  # noqa: BLE001
+            print(f"  Google toplu çeviri olmadı: {exc}", file=sys.stderr)
+            failed.extend(ch)
+        time.sleep(0.5)
+
+    # 2) Toplu olmayanları tek tek dene: önce Google, sonra MyMemory
+    for i in failed:
+        for fn in (_gtx, _mymemory):
             try:
-                return tr.translate(text) or text
-            except Exception:  # noqa: BLE001
-                time.sleep(1.5 * (attempt + 1))
-        return text
+                results[i] = fn(texts[i], session).strip() or texts[i]
+                break
+            except Exception as exc:  # noqa: BLE001
+                print(f"  {fn.__name__} olmadı: {exc}", file=sys.stderr)
+        time.sleep(0.3)
 
-    for items in sections.values():
-        for it in items:
-            it["title_tr"] = t(it["title"])
-            it["summary_tr"] = t(it["summary"])
-            time.sleep(0.3)
+    ok = sum(1 for i in todo if results[i] != texts[i])
+    print(f"Çeviri: {ok}/{len(todo)} metin Türkçeye çevrildi")
+    return results
+
+
+def translate_all(sections: dict[str, list[dict]]) -> None:
+    items = [it for v in sections.values() for it in v]
+    texts = []
+    for it in items:
+        texts += [it["title"], it["summary"]]
+    out = translate_texts(texts)
+    for n, it in enumerate(items):
+        it["title_tr"], it["summary_tr"] = out[2 * n], out[2 * n + 1]
 
 
 # ---------------------------------------------------------------------------
