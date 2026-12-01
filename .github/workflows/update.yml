@@ -1,0 +1,57 @@
+name: Haberleri güncelle
+
+on:
+  schedule:
+    # Türkiye saatiyle 08:00 ve 20:00 (UTC 05:00 / 17:00)
+    - cron: "7 5,17 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: haberler
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Kütüphaneleri kur
+        run: pip install -r requirements.txt
+
+      - name: Haberleri topla ve çevir
+        run: python scripts/fetch_news.py data/news.json
+
+      - name: Haber listesini kaydet
+        run: |
+          git config user.name "haber-botu"
+          git config user.email "haber-botu@users.noreply.github.com"
+          git add data/news.json
+          git diff --cached --quiet || git commit -m "Haberler güncellendi"
+          git push || true
+
+      - name: Siteyi hazırla
+        run: |
+          mkdir -p _site
+          cp -r index.html manifest.webmanifest sw.js icons data _site/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
