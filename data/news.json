@@ -1,46 +1,64 @@
 {
- "updated": "2026-12-01T08:10:08.361398+00:00",
+ "updated": "2026-12-01T18:54:19.518892+00:00",
  "sections": [
   {
    "id": "turkiye",
    "name": "Türkiye",
    "items": [
     {
-     "title": "Diploması elinden alınan bir Başkanlık umudu, hapishaneden bir tane daha kazanıyor",
-     "title_original": "Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison",
-     "summary": "Türk hükümeti eski bir İstanbul belediye başkanının diplomasını iptal ederek Cumhurbaşkanı Recep Tayyip Erdoğan'a meydan okumasını engelledi. Böylece bir tane daha aldı.",
-     "source": "New York Times",
-     "also_in": [
-      "The New York Times"
-     ],
-     "link": "https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html",
-     "published": "2026-11-30T17:29:07+00:00"
-    },
-    {
-     "title": "Hapisteki İstanbul belediye başkanı, cumhurbaşkanlığına aday olmasına olanak sağlayacak Belçika diplomasını alıyor; Savcı soruşturma başlattı",
-     "title_original": "Jailed Istanbul mayor gets Belgian degree that could let him run for president; prosecutor opens probe",
+     "title": "Trump, Türkiye'nin Rus füze savunma sistemlerinden kurtulmayı kabul ettiğini söyledi",
+     "title_original": "Trump says Turkey has agreed to get rid of Russian missile defense systems",
      "summary": "",
      "source": "Reuters",
      "also_in": [
-      "Al-Monitor"
+      "Al-Monitor",
+      "GV Wire",
+      "The Times of Israel"
      ],
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRE1VRHEwU0s3NzQ3cDJSRTBiWGR0bDhhdDhpYkVDNTJNWWlPQW9OYXExWm5BdzNPN1M3WERsWFNqbGhIV1FGX29fOS1zNGJRcWhsNWpxQUdJV2Z5TGxCWFhCZFQ4MVM4RXVkanl3ZEZMeEwwV19yMnZtTHZJNFozSFBUS282eWZpbUNuOHVYa2NOYXoxZWFpM2M5SVFmaWFweXJSN182dEpnenYwc19yWFY0WHpseEdRanotd194WHM1SjYxckZB?oc=5",
-     "published": "2026-11-30T15:05:25+00:00"
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjNKOUVXQ0RjMEZWS25JUDFzTVFNTlltVHp1TWJIclNJd3F4MEFZeHBtdVlkT2lsZTNEd2JBYUNnaHh4UWVpSkY5a0J2akp3d0hlT0NMNW1IZHhVRldkc1dadXZvd1YyN1dPOGZsd2FsbkkzLVk3S0Rpd2xHOFJWMlJXLVE3X0dkT1Mtd0lKVFF4WEdrR3YwRFZaZHBBV2pzSUppazdYdUJELW4zRDNRRi0xVGNYT0VOUUgtLWp3SQ?oc=5",
+     "published": "2026-12-01T16:29:50+00:00"
     },
     {
-     "title": "Türkiye Belediyesi su kaynatma duyurusu yayınladı",
-     "title_original": "City of Turkey issues boil water notice",
+     "title": "Socar'ın Türkiye'deki Rafinerisi, Irak Petrolü İçin Rus Ham Petrolünü Kesiyor",
+     "title_original": "Socar’s Refinery in Turkey Ditches Russian Crude for Iraqi Oil",
      "summary": "",
-     "source": "KFDA | NewsChannel 10",
+     "source": "Bloomberg.com",
      "also_in": [
-      "MyHighPlains.com"
+      "Bloomberg"
      ],
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTEhjV3l6dlJNcWkzbTV3WGE2ZEhnTnRqanA5RGxQMkNQRzlrYmFpTGEybEp6dUo3ODZuLVJhVUpFNkdEcVhkdE9EdC1ValIzdk9qa0J2ZU5xNFhxZHIxWGdaRUx2YUs5OTFfajdLSDI2TGtKSDVPUlJKWXpKYWh0Ty0zYjY?oc=5",
-     "published": "2026-11-30T23:46:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbXRKdEo5WXVrRnk0YzA4ck5XdkRQczBtOVNIOWZ3Z3NTQW9HNWp4VFhfTXpEWjY3c0R1UGNiMmlpVVdtVEpMZ2ptbW5SZHJFQno1WTBBcHdKRUJRM1B3MW9pbFpDSFJWaHViaWEyUmVDNF9jRGNvSVZNdkpKdVNUcUhrVkJOVl9DR3UtNUVBMzdYWks3RG4wTjR1NkdvM1NhZDV2eFlOSGg0aXJRZE5aUmhRMjV1MU9UbTdBZWk1M0kyaWxEc19YWGhjWGFFdw?oc=5",
+     "published": "2026-12-01T16:10:23+00:00"
     },
     {
-     "title": "Türkiye ekonomisi üçüncü çeyrekte yıllık bazda %3 büyüyerek tahminleri aştı",
-     "title_original": "Turkish economy grows 3% year-on-year in Q3, exceeds forecast",
+     "title": "Türkiye, F-35 Jetleri İçin Rus Füzelerinden Vazgeçmeye Hazır Olduğunu Söyledi",
+     "title_original": "Turkey Says It’s Ready to Give Up Russian Missiles for F-35 Jets",
+     "summary": "",
+     "source": "Bloomberg",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGhzeEVDYTVXRXNzR0xCYnVhckdLSE5VSS0zdXBvY3dYbTJhZFR4djFXMFhveU1ZRTJ3RUNTMVJnTGxBazlXV1ZMNzZaS2NkaVY2OXFtSGpHV1BGcHY1NVluaHdpbHRXOWNMbGZSc0dLM1ljOUxyWUhWdW9XeGw1SDRCOHpxQ0R2aUdtMXF5WEVjQlNkYTJJS2hYZXppWVEzWWhnTlQ3Y244S0lQS3FwVVRmWmpCZw?oc=5",
+     "published": "2026-12-01T16:59:44+00:00"
+    },
+    {
+     "title": "Türk Koç, Soğutma Sistemleri Üreticisi Güntner ile 2 Milyar Dolara Yakın Anlaşma Yaptı",
+     "title_original": "Turkey’s Koc Nears $2 Billion Deal for Cooling Systems Maker Güntner",
+     "summary": "",
+     "source": "Bloomberg",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON05IWGNCZjE0bkVLYTNNRHlCRnF2dGRZZnF6d3NVREpYR2RPbTF6dE5DMndTMFZSYXpEbjRYcEhrM3ZMUjB2cmtZVnpLYk9JMndCUW1PcF83b09pNGVjVTVJcHFuaVluU0hOZGJoMndKYzgtVUQwbGxxZnpsanVVZDRVUGtPMWlHYTB3bW9Db21GYnBJcmJoUTRubkdZSTNFaTgyMWdLaGdpNUp5LXVVQ2RR?oc=5",
+     "published": "2026-12-01T15:27:46+00:00"
+    },
+    {
+     "title": "Türkiye Ekonomisi Sıkı Politika Bulanıklaştırma Görünümüyle %3 Büyüdü",
+     "title_original": "Turkey Economy Grows 3% With Tight Policy Clouding Outlook",
+     "summary": "",
+     "source": "Bloomberg",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONUR3Vkk1REZXTmFmRkNYX1FfUlFwVFhVWjBZWVBSb2NIMGpIVmhSaXdFVk4tQUNFQ29Nd3BkQ09tTnJHcVppY0NBbEFjSi1wa2Z3YzNNY3k5YjRqdWFPM3pnNEpmMEwtUzI4Mnk3TGxhQVBSS2Nlb2Z5Ni10OU9LTWdpOVh4eGxPZl9UQlRnWWp1eTFpRUlyWS1YVFM2cENUczFlblA0alZreXl0?oc=5",
+     "published": "2026-12-01T08:07:47+00:00"
+    },
+    {
+     "title": "Türkiye ekonomisi üçüncü çeyrekte yıllık bazda %3 büyüdü; bu yıl tahminlerin hemen altında gerçekleşti",
+     "title_original": "Turkish economy grows 3% year-on-year in Q3, seen just below forecast this year",
      "summary": "",
      "source": "Reuters",
      "also_in": [],
@@ -48,58 +66,40 @@
      "published": "2026-12-01T07:25:00+00:00"
     },
     {
-     "title": "Türkiye Ekonomisi Sıkı Politika Bulanıklaştırma Görünümüyle %3 Büyüdü",
-     "title_original": "Turkey Economy Grows 3% With Tight Policy Clouding Outlook",
+     "title": "İlk olarak Trump, Türkiye'nin Rus S-400'lerinden vazgeçeceğini söyledi",
+     "title_original": "In first, Trump says Turkey will give up Russian S-400s",
      "summary": "",
-     "source": "Bloomberg.com",
+     "source": "Al-Monitor",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONUR3Vkk1REZXTmFmRkNYX1FfUlFwVFhVWjBZWVBSb2NIMGpIVmhSaXdFVk4tQUNFQ29Nd3BkQ09tTnJHcVppY0NBbEFjSi1wa2Z3YzNNY3k5YjRqdWFPM3pnNEpmMEwtUzI4Mnk3TGxhQVBSS2Nlb2Z5Ni10OU9LTWdpOVh4eGxPZl9UQlRnWWp1eTFpRUlyWS1YVFM2cENUczFlblA0alZreXl0?oc=5",
-     "published": "2026-12-01T07:02:52+00:00"
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdVR2MDVSeEk0QXJHME5tMnZIZFJLcFd2R0FDXzhhSXVncHFBbFNqckFrZ0lGeVhkY0JtYzIxLS10bEFKSzl2emxWQ1VORmUzODZ3SDVlaDYzR3Rsai1zd0dCUlA4TnhzSmVhcy1mRGFxM3NGYnVvaC1Ea2NUdmdQZHVad1JzTmRaUl9LYkM4NTBKbm1BbW5ZWQ?oc=5",
+     "published": "2026-12-01T18:42:27+00:00"
     },
     {
-     "title": "Türk Medya Kralı Hull City'nin Premier Lig Hayallerini Gerçeğe Dönüştürüyor",
-     "title_original": "The Turkish Media Mogul Making Hull City’s Premier League Dreams Reality",
+     "title": "Trump, Türkiye'nin Rus S-400'lerini hurdaya çıkarmayı kabul ettiğini ve F-35 anlaşmasının önünü açtığını söyledi",
+     "title_original": "Trump says Turkey agreed to scrap Russian S-400s, paving way for F-35 deal",
      "summary": "",
-     "source": "Bloomberg.com",
+     "source": "The Times of Israel",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeG9nOTBHMG9oYS1ZWE9TUXZDSXNfNmNJcjEyQjg2ZFBKVXotVFQ4TlQyT0F2a1RFMm54dW9Fb29SMjNteXJFUHYzdWpWTHBPQmhKckVZNU5ua2loRC1VcmxmZzFWUHh6MWJaRWlXdE9ELXpjcVlsYjJUVV9YX3ItaFlWeHp2UUItdXJnUVdJT013U3ZRd0ZUWG5ZRDVwSG1zOXZPcjF2a3pkSEEzT2pvemFnSGhLNHVhbVlER0dKZzhpdEFpMnduRFFn?oc=5",
-     "published": "2026-12-01T05:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa1J6eHBzbHFtazdwa3F1RUlEVEEwUnpwMmZOaGdGZ285b3Z1ZkViZVl6YkhIUmRBZ2xzV195NDlTdFJXWl95bUZGNllnRVU2czFvcmlqdVlhMU9WUXdVWlRyYWE2VXlEOFFUZFZMenh1Mi00ckJXbm1sTi1mTUwtY3dLNXBzc0Vnb0hWUDRubTNNcWhZcXRkaGZhZ3Ztdm93eFVubFRERdIBrAFBVV95cUxOR08yYUR0NXRtTHhQNGpRTXIwX29kRmZHVGFmc2NxRWhqcWwtWHZlYXhvcTRfZXBoblZEMGpQQjNPN3JOSkJjd2h2MFFlS2tqOW1qeF9yMHpsUW5TZUtUcVFmQTZsTC1KYkk0MXVmNE9PMUI1VGxFaUM2dEE4YmN1WE1nelRzcnhXZlJiWFZFM2VjaFVYd2t3YmNrWk9hZEs3MWhBdnQwWnozY0hu?oc=5",
+     "published": "2026-12-01T18:42:12+00:00"
     },
     {
-     "title": "Tracy Lawrence Yıllık Hindi Kızartması ile 285.000 Dolar Topladı ve 40.000'den Fazla Yemek Sağladı",
-     "title_original": "Tracy Lawrence Raises $285,000 and Provides Over 40,000 Meals Through Annual Turkey Fry",
+     "title": "Türkiye Atışını St. Christina kazandı",
+     "title_original": "St. Christina prevails to win Turkey Shoot",
      "summary": "",
-     "source": "MyRadioLink.com",
+     "source": "The Beverly Review",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYngtdm1rMGFKbFNENUZXVU9LRUVkcW5fd3I1MFQ4bU1LNm1HdUk4M3hWYVl4LUczcVVzRHJWc2Z0WTZDV01YT2dOeDZCZzdjbFhjSUk0dXlfVkNTT1VBX2ZhWWxIVTJjOHpZeVhwc1Q1UTNlUTdVVFNXOV90NE5VMk1iaHJLalptWDlzajhqX3BhQzIxSUM3TVlvSjA5dXh5aG1BUExsVXZ4T05HOU8xQnZQdjFRclNJN254VkMtTDRadw?oc=5",
-     "published": "2026-12-01T08:08:30+00:00"
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeEZLU3NqRVNzOExPQlZHMGpQQk5RUWtQX3BILWU4QWpZdWxEb3Z2V2NFREpPRHBSMGpYWi1EV3pCRENBdlk4RlZRd3l6ZVhxSUZRNnlkNHNMRFhIT1h6TEs0ZDdQVC16Q0JFY0dUVlh1dWlJeHplNXJWQ1loSTlhak1YdEYxR3NpNkVGRndscw?oc=5",
+     "published": "2026-12-01T18:35:00+00:00"
     },
     {
-     "title": "Doğu Libya'nın Türkiye ile Anlaşması Hafter Hanedanını Koruma Amaçlıdır",
-     "title_original": "Eastern Libya’s Deal with Turkey Is a Bid to Preserve the Haftar Dynasty",
+     "title": "Ledford ve Jordan Turkey Beach Bash'te 15 Bin Dolar Kazandı",
+     "title_original": "Ledford & Jordan Claim $15K Wins at the Turkey Beach Bash",
      "summary": "",
-     "source": "globalpost.com",
+     "source": "DragChamp.com",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZm5La05yVUh2ZjhLcDdLMG54aTNuX19XQXVCZmZfdzlxb3FYbWx6Qy1zZFVTTllqRURXbHRQd3RTMTBPOUlEcTlpZ2dWcW9sZUpoa1JULWtUWHNENzVHT0tDRFR2bm5iZ1VJbS1NYUJReUJPSEJ2U25VLU52aUNyanYyeFZRbnJ4czNkN21CQjNBMUZNZGEtU0ZKWlQ5U0d2R1NmMVM5cXN1Zw?oc=5",
-     "published": "2026-12-01T07:45:45+00:00"
-    },
-    {
-     "title": "IQM, Türkiye'de TÜBİTAK'a 54-Kbitlik Kuantum Bilgisayarı Teslim Edecek",
-     "title_original": "IQM to Deliver 54-Qubit Quantum Computer to TÜBİTAK in Türkiye",
-     "summary": "",
-     "source": "The Quantum Insider",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTltX3hLSkRpQ2Vjd25TREpsSnlOa3pXWWhpZXZPMnBXOHoxSEw4OTlueDJDZVB4b01tc3RjS3oxV2g1ZWIyc0J5V3hidlpWZXpob1dvNTVveDdBa2wtZ0FOcmRNd2xuMHd5R3dOeERITnQyWVloRDMtcERxMmhVTUVqeDhoRnBEenRBMUNWUUU?oc=5",
-     "published": "2026-12-01T07:41:40+00:00"
-    },
-    {
-     "title": "Türkiye Ekonomisi Üçüncü Çeyrekte Tahminlerin Üstünde",
-     "title_original": "Turkey’s Economy Beat Forecasts In The Third Quarter",
-     "summary": "",
-     "source": "Finimize",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPelBMSU56RnlNTGFvNjlpOWQwV2xWR2lmNzlJdUVMTzNCVHFYbDFmT1p5bUF6V2w4dndRSTh4bDU0X0pRSno0cFZZT3Ryb0VTVlBWbkp1YXFTak1lRUl2QUtEeTFnRXFneUVISUNsbGphYzN3SnpRRGZlbnpnSjZLQkpZYk1kdUE?oc=5",
-     "published": "2026-12-01T07:04:43+00:00"
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWFdFZzBpUzNiSTA3SEV2cnJaeXlLY3lGNHpLTHZwdUhla0huLU1VTk1tQ21yZldRckI1aDNlY2RCeGNwTHN3UEo4LVRSOVplUURuSkpWcTE2MGM1OGJkN0U1U0hjUE1KMkdsVURaNGw1TS10RTBseDg2dkxEal9tOGRKUTM3ZVc5dndpVDBWUEhJc09fZ3BOREpCd05yZw?oc=5",
+     "published": "2026-12-01T17:59:12+00:00"
     }
    ]
   },
@@ -108,96 +108,94 @@
    "name": "Ekonomi",
    "items": [
     {
-     "title": "Nationwide, İngiltere'de ev fiyatlarının üst üste üçüncü ayda da düştüğünü söylüyor",
-     "title_original": "UK house prices fall for third consecutive month, Nationwide says",
-     "summary": "Mortgage kredisi verenlerin rakamları konut piyasasındaki yavaşlamanın son işareti",
-     "source": "Financial Times",
-     "also_in": [
-      "Bloomberg"
-     ],
-     "link": "https://www.ft.com/content/1b412371-02e1-4f68-a216-9b327cb11b06?syn-25a6b1a6=1",
-     "published": "2026-12-01T07:54:05+00:00"
-    },
-    {
-     "title": "Goldman, Avronun Şahin Fed ve Fransa Riskleri Nedeniyle Düşeceğini Söyledi",
-     "title_original": "Goldman Says Euro to Fall on Hawkish Fed, France Risks",
-     "summary": "Goldman Sachs'ın FX ve gelişmekte olan piyasalar stratejisti şefi Kamakshya Trivedi, dolar ve euronun görünümünü tartışıyor. Trivedi, Fransa'daki siyasi risk ve şahin Fed'in para birimi üzerinde baskı yaratması nedeniyle euronun önümüzdeki üç ay içinde 1,08 dolara düşmesini beklediğini söyledi.",
+     "title": "İnatçı Fonlama Maliyetleri Fed'in Fatura Alımlarına Devam Etme Olasılığını Artırıyor",
+     "title_original": "Stubborn Funding Costs Boost Odds Fed Will Resume Bill Purchases",
+     "summary": "ABD fonlama maliyetleri, ay sonu faaliyetleriyle ilgili baskıların hafiflemesinden sonra bile inatla yüksek seyrediyor ve bu da Federal Reserve'ün bu ay gibi erken bir zamanda Hazine bonosu alımlarına devam etme ihtimalini güçlendiriyor.",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/videos/2026-12-01/goldman-says-euro-to-fall-on-hawkish-fed-france-risks-video",
-     "published": "2026-12-01T08:06:18+00:00"
+     "link": "https://www.bloomberg.com/news/articles/2026-12-01/stubborn-funding-costs-boost-odds-fed-will-resume-bill-purchases",
+     "published": "2026-12-01T18:49:10+00:00"
     },
     {
-     "title": "Eisenkot Son Teslim Tarihinden Önce Hükümeti Kurmak İçin Yarışıyor",
-     "title_original": "Eisenkot Races to Form Government Before Deadline",
-     "summary": "İsrailli muhalefet lideri Gadi Eisenkot, Binyamin Netanyahu ile yarım kalan görüşmelerin ardından koalisyon kurma çabalarını sürdürüyor. Bloomberg'den Dan Williams bildiriyor. (Kaynak: Bloomberg)",
-     "source": "Bloomberg",
-     "also_in": [],
-     "link": "https://www.bloomberg.com/news/videos/2026-12-01/eisenkot-races-to-form-government-before-deadline-video",
-     "published": "2026-12-01T08:00:53+00:00"
-    },
-    {
-     "title": "Hindistan, Devlet Petrol Rafinerisi İçin Acil Dolar Penceresini Geri Çekiyor",
-     "title_original": "India Scales Back Emergency Dollar Window for State Oil Refiners",
-     "summary": "Hindistan merkez bankası, para biriminin geçen ay sert bir şekilde toparlanmasıyla birlikte, devlete ait petrol rafinerilerinin merkez bankası tarafından uygulamaya konulan özel bir acil durum penceresinden satın alabilecekleri dolar miktarını azalttı.",
-     "source": "Bloomberg",
-     "also_in": [],
-     "link": "https://www.bloomberg.com/news/articles/2026-12-01/india-scales-back-emergency-dollar-window-for-state-oil-refiners",
-     "published": "2026-12-01T07:53:38+00:00"
-    },
-    {
-     "title": "Şanghay'ın parti patronunun gizemli çöküşü",
-     "title_original": "The mysterious downfall of Shanghai’s party boss",
-     "summary": "Chen Jining, Çin liderliğinin en yüksek kademelerine doğru ilerleyen örnek bir teknokrattı",
+     "title": "İspanya'nın bir sonraki Başbakanı Sánchez'in 'karanlık yıllarını' geride bırakacağına söz verdi",
+     "title_original": "Spain’s next PM vows to leave behind ‘dark years’ of Sánchez",
+     "summary": "Alberto Núñez Feijóo, aşırı sağın desteğiyle iktidara gelmeye hazırlanırken göçü engelleme sözü verdi",
      "source": "Financial Times",
      "also_in": [],
-     "link": "https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1",
-     "published": "2026-12-01T07:08:47+00:00"
+     "link": "https://www.ft.com/content/6a749eb1-3abe-4aeb-91ea-098fa0120eae?syn-25a6b1a6=1",
+     "published": "2026-12-01T18:45:30+00:00"
     },
     {
-     "title": "Kevin Warsh ve geçmiş Noel'in hayaleti",
-     "title_original": "Kevin Warsh and the ghost of Christmas past",
-     "summary": "2018 yeniden düzenlemesi mi?",
+     "title": "ABD borçlanma maliyetleri iki haftanın en yüksek seviyesine çıktı",
+     "title_original": "US borrowing costs rise to highest level in two weeks",
+     "summary": "Veriler, getirisinin yüzde 0,11 puan artmasıyla iki yıllık Hazine tahvilinin fiyatını düşürdü",
      "source": "Financial Times",
      "also_in": [],
-     "link": "https://www.ft.com/content/2f6f5cea-7c08-493d-8760-a67393257974?syn-25a6b1a6=1",
-     "published": "2026-12-01T06:30:08+00:00"
+     "link": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
+     "published": "2026-12-01T18:41:37+00:00"
     },
     {
-     "title": "Nijerya'nın Dangote petrol rafinerisi, Afrika'nın şimdiye kadarki en büyük halka arzından sonra hisselerini listeleyecek",
-     "title_original": "Nigeria's Dangote oil refinery to list shares after Africa's largest-ever IPO",
+     "title": "Franklin Templeton'dan Dudley, 2027'de Hisse Senetleri İçin Güçlü Bir Yıl Görüyor",
+     "title_original": "Franklin Templeton's Dudley Sees Strong Year for Stocks in 2027",
+     "summary": "Franklin Templeton'da kıdemli yatırım stratejisti Katrina Dudley, 2027'de hisse senetleri için güçlü bir yıl bekliyor. Ayrıca Nvidia'nın CEO'su Jensen Huang'ın Capitol Hill'de milletvekillerinin karşısına çıkmasından da bahsediyor. (Kaynak: Bloomberg)",
+     "source": "Bloomberg",
+     "also_in": [],
+     "link": "https://www.bloomberg.com/news/videos/2026-12-01/franklin-templeton-s-dudley-sees-strong-year-for-stocks-video",
+     "published": "2026-12-01T18:16:04+00:00"
+    },
+    {
+     "title": "ABD, Askerlerin Sırlara Bahse Girmesinin Orduda Yaygın Olduğunu İddia Ediyor",
+     "title_original": "Soldier Claims Betting on Secrets Is Common in Military, US Says",
+     "summary": "Savcılar, Venezüella Devlet Başkanı Nicolás Maduro'nun devrilmesi konusunda Polymarket'ta kazançlı bahis oynamakla suçlanan bir ABD askerinin, askeri personelin gizli bilgilere dayanarak ticaret yapmasının \"yaygın\" olduğunu iddia etmeyi planladığını söyledi.",
+     "source": "Bloomberg",
+     "also_in": [],
+     "link": "https://www.bloomberg.com/news/articles/2026-12-01/soldier-claims-betting-on-secrets-is-common-in-military-us-says",
+     "published": "2026-12-01T18:02:37+00:00"
+    },
+    {
+     "title": "Eisenkot koalisyon anlaşmalarının ardından hükümeti kurmaya yaklaşıyor",
+     "title_original": "Eisenkot moves closer to forming government after coalition deals",
+     "summary": "Yaşar parti lideri 'hükümetin onaylanması için Knesset'e sunmak için hızlı hareket etmeyi' hedefliyor",
+     "source": "Financial Times",
+     "also_in": [],
+     "link": "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1",
+     "published": "2026-12-01T17:55:49+00:00"
+    },
+    {
+     "title": "Wall St, yapay zeka ticaretinin istikrara kavuşmasıyla iki haftanın en yüksek seviyelerine tırmandı",
+     "title_original": "Wall St climbs to two-week highs as bruised AI trade steadies",
      "summary": "",
      "source": "Reuters",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUkFBS3pJNkpjY3ZvNnR1eE4wbncyOFp0cV85bnVhdWdaNlJkclMtUzJMSkstdjZkOXM3cFcwQURsMjFLUUhzdDVoWUpOVEZzR3FIVUx2U1NNTVl0WG9VVV9VQnRMVGZuMkl6Z1h6cVdLWFJ5bjUyUFd5NURSWkRnRElOWE1qOUpQVkRQdm9PcFJjeW4xWjc3NE1qSnYwV2VlQ2ZZRlNQRE9iWk5HaUJVR3JTV29XQzN0QXg2WUJjVWVqZw?oc=5",
-     "published": "2026-12-01T05:05:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1NSa1RqZS13R240YVRnWWlXQzVtdDVnVmh0dU5IZ3hfWnpNdk1WdThCU0Y5U0JaY3JxS0xLdl9ZX09oY0tqY0dhb0oxNURPd3B5S2N2c3F0bHg4dWVIZTFUZ29ZRVhQb3I2cXVfMXhSTHNPbWFSZXpqRjRuRXNHWm9TaFZiUnh2UjliS3NKSFVlRW04Umc?oc=5",
+     "published": "2026-12-01T17:43:55+00:00"
     },
     {
-     "title": "Altın piyasalar ABD istihdam verilerini beklerken sakin seyrediyor",
-     "title_original": "Gold steadies as markets await US jobs data",
+     "title": "PODCAST: OpenAI'ye Değer Vermek",
+     "title_original": "PODCAST: Valuing OpenAI",
      "summary": "",
      "source": "Reuters",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5",
-     "published": "2026-12-01T04:51:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNREhoNWZtUWFuN0d2bTBZUmFPNUNvWjFLWUJ4cjdTYVAzRUVDWjFlUHJHdVZIb2tIc3UzeGFRT1FtekM5cFRjeF9fejFJRkJvblF6aTRXQUluaExpTWtEd0xGNHRGdTZYTXdHazBkcVRxdlVzc2dTelpYanpTaWtUVlN4SENpdw?oc=5",
+     "published": "2026-12-01T14:36:00+00:00"
     },
     {
-     "title": "Tata Sons'un listeye girmesiyle birlikte Tata Grubu hisseleri 834 milyon dolar arttı",
-     "title_original": "Tata Group stocks add $834 million as Tata Sons moves towards listing",
+     "title": "Tesla kayıtları Kasım ayında Avrupa genelinde arttı, Norveç dolar trendine girdi",
+     "title_original": "Tesla registrations rise across Europe in November, Norway bucks trend",
      "summary": "",
      "source": "Reuters",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWkw0X0psanlHQTh2R0pDSlloT09FNGtGQ2ZWcDJxaVpfQ3RFRUwtT0tMQVZTd0cxbG9EcHdiZXI0MENBTUlvRXhRUHBuWnpDYlppcFd4UDY3anFNejdBUzhOTUFnemxuM2dWM1Y4emlfS3Y5a2pBSC10aDRkdG9iel9CSVZYLXEzYi1FcERUcmhMZEdQdGFMNk8tajFDZ2pqaXVGVkNVeVJPME1DS3lBZHlCYnlsNzVKSGZvMHYzRU5obFA2?oc=5",
-     "published": "2026-12-01T03:55:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT3BJNnJfQmdPaGx3NEFtdF9yMUVBS0JZRDQxMXlmdEFzb05tdlk3OHdGYzBsSWVBUDc4V05yNkpCTl85cEoxbDI5ZUNVV3FqeUdYN3dxZnpOQUxnMDU5VDUtbm90TXdiUmpSaEVkUGI1SlYxN0ZFWEtaZV9NUmdQSzdSQjNhMlNWTldybFg4X1RHeFdlX29KTU82U1paSkRYRi1pX1o2NjB0TzBZVWloRmVWbUQta2g5aEpIbERFLTlXSGFkcDB5aXBGN0xOVDlpUEJrNw?oc=5",
+     "published": "2026-12-01T13:07:56+00:00"
     },
     {
-     "title": "Domuz eti hariç et pahalılaşıyor",
-     "title_original": "Meat is getting more expensive—except pork",
-     "summary": "Domuzlar artık eve pastırma getirmiyor",
-     "source": "The Economist",
+     "title": "İş fırsatları Ekim ayında iki yıldan fazla bir sürenin en yüksek seviyesine çıktı",
+     "title_original": "Job openings rose in October to highest level in more than two years",
+     "summary": "Mevcut pozisyonlar Eylül ayına göre 214.000 artışla 7,74 milyona yükselerek Mayıs 2024'ten bu yana en yüksek seviyesine ulaştı.",
+     "source": "CNBC",
      "also_in": [],
-     "link": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
-     "published": "2026-11-30T19:14:44+00:00"
+     "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+     "published": "2026-12-01T17:01:17+00:00"
     }
    ]
   },
@@ -206,107 +204,109 @@
    "name": "Siyaset",
    "items": [
     {
-     "title": "Estonya'nın Rusya ile sınırını kapatması nedeniyle aileler bölündü",
-     "title_original": "Families divided as Estonia shuts border with Russia",
-     "summary": "Estonya, Rusya ile olan beş sınır kapısını da kapatarak Ruslara kalan az sayıdaki kara yolundan birini kesti.",
-     "source": "Reuters",
+     "title": "BM, İsrail ve Hizbullah'ın Lübnan çatışmasında savaş suçu işlemiş olabileceğini söyledi",
+     "title_original": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+     "summary": "İsrail, BM insan hakları ofisinden gelen mesajın \"terörizmin bedelini ödediği\" yönünde olduğunu söyleyerek raporu önyargılı bularak reddediyor.",
+     "source": "BBC",
      "also_in": [
-      "Al Jazeera",
-      "Euronews"
+      "DW",
+      "France 24"
      ],
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHNZODFob2xmY2xLMXdZSHY5ZFF4MnpGRGYyLTV1YUhualZzbWl6OUM2Z0VpcTZ4clpkUXR2QjlhYXBiczBwQl9rUlRVVi1Ob05xaUM3UmNiUkR2MW92VTV3ckdnWk5SR3lGYUxseW5LRmFIMzNWdXVNa21nSDdva1laSGZuMldZdmw4bUUybFl6WnFKUGJWMXpOX0MxelU?oc=5",
-     "published": "2026-11-30T12:21:00+00:00"
+     "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-01T17:47:29+00:00"
     },
     {
-     "title": "Kuzey Kore lideri Kim Jong Un, Çin'e ilk resmi ziyareti için Pekin'e geldi",
-     "title_original": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-     "summary": "Kim ve Xi'nin Pekin'deki görüşmelerde ikili ilişkiler, bölgesel konular ve stratejik güven konusunu ele alması bekleniyor.",
+     "title": "BM, İsrail'in Lübnan'da insanlığa karşı suç işlemiş olabileceğine inandığını açıkladı",
+     "title_original": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+     "summary": "Hizbullah, Mart ayında İsrail'e roket atışı yaparak Lübnan'ı Ortadoğu savaşının içine çekti; İsrail ise buna büyük hava saldırıları ve karadan işgalle karşılık verdi.",
      "source": "AP News",
+     "also_in": [
+      "Euronews"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcm1mZUEySS1UY1hfRUVBSWg2Q0dFdHprZWFqMERxVlZWMVV4N3YzUC1FSGpFZEg4YjBRUGJqR3U2S0MxVmVmM0hvMFRNTW1fOXQtcUdhTHhWMHJhNG1yLVZMVW9KVHRpTXdrLTJtalgyWFU1V0N6Q3FYSmVub3cwSWY1eVR4X1BPTDd5VE9BWnYxOTVtaDZFeDkxdmFpZw?oc=5",
+     "published": "2026-12-01T16:49:00+00:00"
+    },
+    {
+     "title": "BM şefi iklim değişikliği konusunda köklü bir rota değişikliği çağrısında bulundu",
+     "title_original": "UN chief calls for drastic change of course on climate change",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [
+      "Al-Monitor"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHplM1pHeFhoT3VvQ01qMGN6UF9qTnhkVEs2WWx0NmN5c2FydzFHZmJqTnVHZ3ZqYmJRMTBoMXFYQVVvTEltcHdxbEVWRXVlcExYZ2IyZnJfaVZVdzdhdUptNkNHYzRyZVdlYzNhTll1anVzWVVod3BYV1pXTF9KdEl4MUc0Q0NDUnZKOVdTT2dTWWJtRVhfZWJWTHBjNDBBNHFoWnB4djNnZw?oc=5",
+     "published": "2026-12-01T14:47:28+00:00"
+    },
+    {
+     "title": "Koalisyon görüşmeleri ivme kazanırken İsrailli Eisenkot Trump'la konuşuyor",
+     "title_original": "Israel's Eisenkot speaks with Trump as coalition talks gain steam",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [
+      "Al-Monitor"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNTdEb0FXd0l0bFpHLXlCOUkxVjBadGJqczF1MTBPZkVoVFJQVzk0bTZWZUZMYU0wRjQtSzJ3MjgwZFFjcjhmeHNPb2NldWFPcWU0blcwcjBhZURlOWx3N3h1TkphYk5FOGF5aUFUb0lWNkkydHRuVUFOSE00MGMwMU9PQmZHYUEzb04xdDY3LUhoVEdtZ3ExZnBpVXliakZLaFNhTEpoT0c4VFZZaUI4eWFvSHhEUQ?oc=5",
+     "published": "2026-12-01T06:15:00+00:00"
+    },
+    {
+     "title": "Jensen Huang kapalı duruşma için Capitol Hill'e geldi",
+     "title_original": "Jensen Huang arrives on Capitol Hill for closed-door hearing",
+     "summary": "Nvidia CEO'su Jensen Huang, ABD'li milletvekilleriyle kapalı kapılar ardında yapılan bir röportajda ifade vermek üzere geldi.",
+     "source": "Al Jazeera",
+     "also_in": [
+      "NPR"
+     ],
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jensen-huang-arrives-on-capitol-hill-for-closed-door-hearing?traffic_source=rss",
+     "published": "2026-12-01T16:19:16+00:00"
+    },
+    {
+     "title": "Carney, Dünya Su Sporları'nın Rus atlet yasağı nedeniyle Kanada'yı etkinliklerden çıkarma yönündeki 'utanç verici' hareketini kınadı",
+     "title_original": "Carney blasts 'shameful' World Aquatics' move to strip Canada of events over Russian athlete ban",
+     "summary": "World Aquatics, kararının Kanada'nın kısıtlamaları konusundaki kapsamlı tartışmaların ardından geldiğini söyledi. \"Siyasi müdahaleden uzak\" uluslararası rekabete bağlı kalmaya devam ettiğini söyledi.",
+     "source": "AP News",
+     "also_in": [
+      "Euronews"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGtrbkhCc0pvZ1Jmcy1YWVZ1MHpVbkRHOWV2bGQ5aEp6WkFlVmRSZ1V2OTNHeFllLWY0MnFCOHcyblpGdnUyQlNlUzFyYW9nWUJCbjBXdmFKM3JVUEppMUJwdEZqTjNSNFpPcjl3OUJERDF4NGdVVm51UGRIcGVVUXRhRElVVUc4ZnNveHpscXJ3aGwxeDlJQlJNQVd6Zw?oc=5",
+     "published": "2026-11-30T23:52:00+00:00"
+    },
+    {
+     "title": "İsrailli yerleşimciler Batı Şeria'daki kiliselere saldırdı",
+     "title_original": "Israeli settlers attack West Bank churches",
+     "summary": "Pogromlar sırasında Taybeh'deki St George Melkite Rum Katolik Kilisesi ve Aboud'daki Latin Manastırı Kilisesi'nde yangınlar çıktı.",
+     "source": "Al-Monitor",
      "also_in": [
       "Al Jazeera"
      ],
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFk4aXR3bVFaNkVMdF9MZVlWUk9UZkRZcVJBSnI4MGEwVVo1T2xkMzNLVlUtaUVud2FqVkg1U2txNnVUbG5ESUJUWFlsNnFNYkZQY3VkQ3NFM2xiQnNLQmhMTmRHbjJpaUpjNUhzazZIejR0RktlSFI1Y2RpbGY5MmVENFVFTkRWdi1XdkxwRDVRd3o3a1JF?oc=5",
-     "published": "2026-12-01T07:02:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPelpmSUctRHdNVUdMN3JGTVF4UzlPc1Y5Qzc2T0FzLXRzY3RWUzBZNUhWRHdpaHZ5aTJGNWMwMkl3bW1CeFMyU0VzVHNTODZ2eDV6M09LT1VfX3Nrc3RWTlphQXRQQ2ZDUDRteDRIcDI2ZDY3TDBNN0RzNG5FT1J5cHFzSHY?oc=5",
+     "published": "2026-12-01T14:08:26+00:00"
     },
     {
-     "title": "ABD'li yargıç, Fort Hood saldırganının idam mangası tarafından planlanan infazını durdurdu",
-     "title_original": "US judge pauses planned firing squad execution of Fort Hood attacker",
-     "summary": "Nidal Hasan'ın 13 silahsız askeri vurarak öldürdüğü ve onlarca kişiyi de yaraladığı 2009 saldırısı nedeniyle 3 Aralık'ta idam edilmesi planlanıyordu.",
-     "source": "BBC",
-     "also_in": [
-      "Euronews"
-     ],
-     "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-01T00:21:48+00:00"
+     "title": "İsrailli aşırılık yanlıları Batı Şeria'da 2 kiliseye saldırdı",
+     "title_original": "Israeli Extremists Attack 2 Churches in West Bank",
+     "summary": "Yerel yetkililer, binaların tahrip edildiğini ve ateşe verildiğini söyledi. ABD büyükelçisi, saldırıların arkasında \"İsrailli teröristlerin\" olduğunu belirterek, İsrail'e failleri tutuklama çağrısında bulundu.",
+     "source": "New York Times",
+     "also_in": [],
+     "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+     "published": "2026-12-01T18:41:50+00:00"
     },
     {
-     "title": "Lübnan, kimyasal silah saldırılarıyla bağlantılı olarak aranan Suriyeli eski generali tutukladı",
-     "title_original": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-     "summary": "Bassam el-Hassan, Suriye'nin kimyasal silah programını denetledi ve devrik Cumhurbaşkanı Beşar Esad'ın kıdemli danışmanlarından biriydi.",
-     "source": "BBC",
-     "also_in": [
-      "New York Times"
-     ],
-     "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-30T19:37:09+00:00"
-    },
-    {
-     "title": "İnsanlığa karşı işlediği suçlardan yargılanan eski Devlet Başkanı Duterte suçunu kabul etmedi",
-     "title_original": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-     "summary": "Filipinler eski cumhurbaşkanı, uyuşturucuyla mücadele kampanyası sırasında işlendiği iddia edilen üç cinayet ve cinayete teşebbüsle suçlanıyor.",
-     "source": "BBC",
-     "also_in": [
-      "AP News"
-     ],
-     "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-30T17:12:42+00:00"
-    },
-    {
-     "title": "Anthropic, gelişmiş şifrelemedeki çatlaklara karşı 'uyarı atışı' gönderiyor",
-     "title_original": "Anthropic sends ‘warning shot’ of cracks in advanced encryption",
-     "summary": "Anthropic'in yapay zekası tarafından yapılan keşifler, kuantum sonrası şifreleme standartlarında gelecekteki güvenlik açıklarının habercisi olabilir, ancak bugün gerçek dünyada sonuçları yoktur.",
-     "source": "Politico Europe",
-     "also_in": [
-      "Politico"
-     ],
-     "link": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-     "published": "2026-12-01T06:32:27+00:00"
-    },
-    {
-     "title": "Associated Press Haberleri: Son Dakika Haberleri | Bugünün Son Haberleri",
-     "title_original": "Associated Press News: Breaking News | Latest News Today",
+     "title": "Trump, kendisinin ve İsrailli muhalefet lideri Eisenkot'un İran konusunda 'aynı dalga boyunda' olduklarını söyledi",
+     "title_original": "Trump says he and Israeli opposition leader Eisenkot are on the ‘same wavelength’ on Iran",
      "summary": "",
      "source": "AP News",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5",
-     "published": "2026-12-01T06:50:28+00:00"
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRXY0ME4yUXJ0R1NRRU1ISVdIdXVVbUFKRUV2UlY0N3NQM3Y0LW9LNVljSkRyUXR2TnM4dWVjSmlIVlB5S09IVXN4YXY3YUVTLVRnZGV4SmxTdW5PQ01DMkx6MmM0NnUwZjViRU5iUlp6bDVhRDkzU25uWmFEMXcwZWw2NHJYVzlwLUpZQTUyQQ?oc=5",
+     "published": "2026-12-01T18:22:00+00:00"
     },
     {
-     "title": "Kim Jong-un Neden Çin'e Gidiyor ve Bunda Xi'nin Neleri Var?",
-     "title_original": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
-     "summary": "Kuzey Kore lideri büyük ölçüde Pekin'e bağımlı olmaya devam ediyor. Çinli mevkidaşı Xi Jinping, Bay Kim ile Başkan Trump arasında bir kanal olma avantajını kullanabilir.",
+     "title": "Hindistan Parlamentosunu Dönüştürme Planı İlk Testini Geçti",
+     "title_original": "Plan to Transform India’s Parliament Passes Its First Test",
+     "summary": "Yarım yüzyılın en büyük revizyonu olan yasa tasarısı, yasama meclisinin alt meclisini genişletecek ve sandalyelerin üçte birini kadınlara ayıracak.",
      "source": "New York Times",
      "also_in": [],
-     "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-     "published": "2026-12-01T06:47:05+00:00"
-    },
-    {
-     "title": "Kanada, Olası Yapay Zeka Saldırısından Sonra Bazı Çevrimiçi Hizmetlerin Askıya Alınabileceği Uyardı Saldırı",
-     "title_original": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-     "summary": "Hükümet, görünüşe göre \"Yapay Zeka destekli araçlar\" kullanan bilgisayar korsanlarının birkaç haftadır çevrimiçi devlet hizmetlerinden ve sitelerinden ödün verdiğini söyledi.",
-     "source": "New York Times",
-     "also_in": [],
-     "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-     "published": "2026-12-01T06:07:08+00:00"
-    },
-    {
-     "title": "Kuzey Koreli Liderler Genellikle Yurtdışına Trenle ve Tarzla Seyahat Ediyorlar",
-     "title_original": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
-     "summary": "Kim Jong-un, Çin'e doğru yavaş hareket eden, \"Güneş\" adlı kurşun geçirmez bir trene biniyor. Lüks demiryolu gezileri, Kim hanedanlığı için bir aile geleneğidir.",
-     "source": "New York Times",
-     "also_in": [],
-     "link": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
-     "published": "2026-12-01T06:04:05+00:00"
+     "link": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html",
+     "published": "2026-12-01T17:59:41+00:00"
     }
    ]
   },
@@ -315,100 +315,94 @@
    "name": "Teknoloji",
    "items": [
     {
-     "title": "Antropik Kriptografi Kusurlarını Buldu ve Acil Bir Tehdit Olmadığını Söyledi",
-     "title_original": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat",
-     "summary": "",
-     "source": "Bloomberg.com",
-     "also_in": [
-      "Yahoo Finance"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
-     "published": "2026-12-01T00:58:00+00:00"
-    },
-    {
-     "title": "Anthropic gelişmiş şifrelemeyi kırmanın teorik bir yolunu buldu",
-     "title_original": "Anthropic has found a theoretical way to crack advanced encryption",
-     "summary": "",
-     "source": "NPR",
-     "also_in": [
-      "CNN"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOEZ3UXo2MFdMQU5Ddk9LNlpSQmhmdHBCcndWSUtiaFhyWEN2bU9odlR1Vk5SblhwdnFFQnFLd3l5amlJbFFOZko1V1M2U0diRUl3Z3F2Q1Jkb3g4ZE0xMzBCTzNnaVhmemZQSENNX3ZVRkg4anRFMXhUb2NuZWFHZ0NRZ1NPZnA2Um9QTDd3?oc=5",
-     "published": "2026-11-30T20:10:35+00:00"
-    },
-    {
-     "title": "Amazon, Microsoft ve Google'a meydan okumak için AI ofis uygulamalarını başlattı",
-     "title_original": "Amazon launches AI office apps to challenge Microsoft and Google",
-     "summary": "Amazon, Microsoft 365 ve Google Workspace'e meydan okumak için yaptığı son girişimde belgeler, e-tablolar ve slayt gösterileri için yeni bir ofis uygulamaları paketini kullanıma sundu. Amazon Web Services (AWS) tarafından Pazartesi günü duyurulan Hızlı Dokümanlar, Hızlı Sayfalar ve Hızlı Slaytlar araçları…",
-     "source": "The Verge",
-     "also_in": [
-      "TechCrunch"
-     ],
-     "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-     "published": "2026-11-30T13:14:30+00:00"
-    },
-    {
-     "title": "Yapay zeka matematikteki 1 numaralı problemin çözülmesine yardımcı oldu. Şimdi ne olacak?",
-     "title_original": "AI has helped crack the No. 1 problem in math. What now?",
-     "summary": "Bu hikaye ilk olarak AI hakkındaki haftalık bültenimiz The Algorithm'de yayınlandı. Bunun gibi hikayelerin önce gelen kutunuza gelmesi için buradan kaydolun. Geçtiğimiz hafta İngiltere Parlamentosu'nda düzenlenen bir konferansta, Cambridge Üniversitesi'nden Fields ödülünü kazanan matematikçi Timothy Gowers...",
+     "title": "Yapay zeka algılama ve yanıtla kurumun güvenliğini sağlama",
+     "title_original": "Securing the enterprise with AI detection and response",
+     "summary": "Bir satış müdürü, yapay zeka temsilcisinden bir müşteri brifingi hazırlamasını ister. Dahili dosyaları, müşteri ilişkileri yönetimi (CRM) sistemini ve e-posta dizilerini arar, ardından üretkenlik araçlarını çağırır ve sonuçları özetler. Sonuçlar güvenilir görünüyor, ancak kimse bunun ne olduğunu açıklayamıyor…",
      "source": "MIT Technology Review",
      "also_in": [],
-     "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-     "published": "2026-11-30T18:19:07+00:00"
+     "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+     "published": "2026-12-01T13:00:00+00:00"
     },
     {
-     "title": "Yapay zekanın şifrelemeye yönelik potansiyel tehdidi hakkında bilmeniz gerekenler:",
-     "title_original": "Here’s what you need to know about AI’s potential threat to encryption",
-     "summary": "MIT Technology Review Açıklıyor: Gelecekte ne olacağını anlamanıza yardımcı olmak için yazarlarımızın bilim ve teknolojinin karmaşık, karmaşık dünyasını çözmelerine izin verin. Serinin daha fazlasını buradan okuyabilirsiniz. Bir sınır laboratuvarının matematiksel bir atılım üzerinde çalıştığı söyleniyor…",
+     "title": "Yapay zeka modernizasyonuyla kurumsal ağların çıtasını yükseltiyoruz",
+     "title_original": "Raising the stakes for enterprise networks with AI modernization",
+     "summary": "Kurumsal ağlar ciddi bir baskı altındadır. Şirketler yapay zekayı devreye sokmak için acele ederken, teknoloji hızla ağdaki en büyük talep kaynağı haline geliyor. Artık ajansal yapay zeka yüke katkıda bulunuyor. Yapay zeka temsilcileri tarafından yürütülen görevler tahminen %450 daha fazla kazanç sağlıyor…",
      "source": "MIT Technology Review",
      "also_in": [],
-     "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-     "published": "2026-11-30T16:40:30+00:00"
+     "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+     "published": "2026-12-01T12:00:00+00:00"
     },
     {
-     "title": "AI toplama girişimi Aries Global, General Catalyst'ten seyreltici olmayan finansmanla 500 milyon dolar kazandı",
-     "title_original": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-     "summary": "Yerleşik yazılım şirketlerini satın alan ve bunları yapay zeka ile elden geçiren Aries, yeni sermayeyi çok daha büyük anlaşmalar yapmak için kullanmayı planlıyor.",
+     "title": "Anthropic'in bomba gibi kriptografi atılımı aslında oldukça iyi",
+     "title_original": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+     "summary": "Anthropic, verileri kuantum bilgisayarlarda gerçekleştirilen saldırılara karşı korumak için tasarlanmış algoritmalar üzerinde potansiyel etkileri olan bir kriptografi biçiminde yeni atılımlar yayınladı. Yapay zeka ve güvenlik araştırmacıları arasında günlerce süren spekülasyonların ardından gelen haber,…",
+     "source": "MIT Technology Review",
+     "also_in": [],
+     "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+     "published": "2026-12-01T10:25:16+00:00"
+    },
+    {
+     "title": "Nvidia CEO'su Alice Huang'a Hassas Bilgiler Verdiğini Düşünmediğini Söyledi",
+     "title_original": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
+     "summary": "",
+     "source": "WSJ",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2hmSGM0dDNNNDU4bUtTZjAzcTlNVFNTWGRaQUVrUlNNMXJoaGtOcjJnY0pJZnY1Q3YtM1drTHRQRjVMODU2XzAyUWpUS1F5X2lVRGpJOVVzV1kzSXFUbmVLN3VhZElGUjJJRV9VWE1WbnE5OXFpb09HenF1WVlVbmdaMml5OUlUXzZHN2pTOFhvaWpHR1NvbHhBdWJPZmRFNl85MVdNX3c5REVkS055QXMyUnAzWFN1VEpXcU9kWllQN204QlR6X3ZKYw?oc=5",
+     "published": "2026-12-01T18:24:22+00:00"
+    },
+    {
+     "title": "Antropik ve SpaceX: 2027'de Hangi Hisse Senedi Daha İyi Kazanacak?",
+     "title_original": "Anthropic vs SpaceX: Which Stock Will Do Better in 2027?",
+     "summary": "",
+     "source": "The Motley Fool",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOVZmcHRVSlBkOHVvR2FEa0dpeUVMTXh3UUh3VmRfQXZiZ2hoZzFGQW82aGxTZEZzZEVvSUNmTENkeFBic0tPV0dOQnYxOEc0Qi1XaGdmTVJxUW1ZTkItVHNvYkU3dlFUWVg5dUlkZGhUVFBzMFNhR3hLemJCYzc1ZmFnR0Z4WmpJX1E1YzFlRFk0aHVSc3VrZnBvOVBHdw?oc=5",
+     "published": "2026-12-01T18:17:01+00:00"
+    },
+    {
+     "title": "Nvidia'nın CFO'sunun hırpalanmış neocloud'lara bir mesajı var: Dünyanın size ihtiyacı var",
+     "title_original": "Nvidia's CFO has a message for battered neoclouds: The world needs you",
+     "summary": "",
+     "source": "Business Insider",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQTNaZWUwc3ZXN0VKYXNPa1FreHpsNDlfbUVzV3RQUlZ1eTFDMmdJeVVtb2psSEJoRXhIQmh4eGtEZDU4S1pFY3AzRTE4NlRqWDUxSVhqVC1vMkY4a09mVWdNZldabzliaEhsVzJ5ZjNCaldPUkwtVm1UQXJrcGw1cF9kNElJV0lfUUpz?oc=5",
+     "published": "2026-12-01T18:07:00+00:00"
+    },
+    {
+     "title": "Trump savunmaya geçerken Nvidia'dan Huang, şüpheli Çin casusuyla sırlarını paylaştığını reddetti",
+     "title_original": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
+     "published": "2026-12-01T17:57:40+00:00"
+    },
+    {
+     "title": "Nvidia CEO'su Jensen Huang'ın milletvekilleriyle kapalı oturum için hazırladığı açıklamanın tamamını okuyun",
+     "title_original": "Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers",
+     "summary": "",
+     "source": "PBS",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVnRzbjR2S2JReXpkai16bUxZS2tNMkVtak1hY2xrTW5tbmxOdkhSa3pKbi0yb1AtWEJOYXZYNjFSMnRubTFTTThuZjcxSTZITExsanZrNWxodEdKUllOdzZYYzZPbHEtakpqNmdiTTgxekM1X2VPdmFfV2tIcm1fM1JnN1RZMTd4XzdXSjF4VjhOZU1sZF9aTUNtQ2ZQajQzYVpCdXRFLWRkRXdJZTBfTFJuX0xVb21Pblk1Y2M1UDc2RkJ1R0hZbGVB0gHPAUFVX3lxTE9SaW1QZllPc29oTnBfYkJucE5faVBVUktnRnpkT1ZmRG1qb3NFbjRwTy1rQU16b29VaDBBTHVPSU85SEgxOVVUNnpVanFDLWR0Znp2MU16MExJUDVxaVU4NVF1dm1qZUlaUEg0UU5mY3NRaVJ3X1Y1OFBMZThXNkRGYXpWcHJlQWdGcEdHa1otVHZaN1RSTmIyUEc4cUxMbVJfOVBiT3hJN0NQWmEwcEh0dndMVVlpQTI3Y29mWmwyR1FPbGdLeWJScHJCX2RPWQ?oc=5",
+     "published": "2026-12-01T17:55:59+00:00"
+    },
+    {
+     "title": "Anthropic'in hisseleri yükselmeye devam ediyor ve bu analist artık \"lideri sahiplenmenin\" zamanının geldiğini söylüyor",
+     "title_original": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
+     "summary": "",
+     "source": "MarketWatch",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONTN6ZnFaU2dqQzZoOGNSWlViMEpZVGE2TllQbDFYM2dyN0xoc2FwWEJhbVdJdjFmNjM5UmRJRDNKbkp4dGg1aGU2RzAwZXRrOUplYjZOZFVWTUVPSFUwdzhUZG8ya1d0dk1JdzNWN3hPSHhYaG5jUmRJWDJmSThSNzFEcjVGeHVQTzExS2Ixb1JvaUZpRFFJTXRJT2UzUWw3bE1abmpERzhwSXJLLWNmR1YxR3R2dnotaXd0YkF3?oc=5",
+     "published": "2026-12-01T17:54:00+00:00"
+    },
+    {
+     "title": "Amazon, kurumsal 'egzozu' korumak için ilk açık ağırlıklı modeli Ergo'yu piyasaya sürdü",
+     "title_original": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+     "summary": "AWS'nin şirket içinde geliştirilen ilk açık ağırlıklı yapay zeka modelinin, işletmeleri istemlerini ve verilerini özel model oluşturucularla paylaşmaktan koruyacak bir ABD (Çin değil) modeli olması amaçlanıyor.",
      "source": "TechCrunch",
      "also_in": [],
-     "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-     "published": "2026-12-01T08:00:00+00:00"
-    },
-    {
-     "title": "Antropik Hisse Senedinin Düşük Seviyesi Neden Hala İleride Olabilir?",
-     "title_original": "Why Anthropic Stock’s Low May Still Be Ahead",
-     "summary": "",
-     "source": "Trefis",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeDRQMHhGMGdZN1Y1ZjYwaGk0WW9majJ1SFlidEhVaGczcVZPWk9ROTAtMXc0NzNJS0tIRFVlaUtGbVU0alJnYW1PT0w4bk1nY2MtNWJpZ2RoYnVJa29QdjdPWmRXeElSMDZ6YUllMmw2cjRjczViVkpWTmNXVXF2YlhmWUlDWjBldVAxSHV1cnRzU3ZiZUdIYmV6aExrcFJpZVhHZEZ6WQ?oc=5",
-     "published": "2026-12-01T07:44:01+00:00"
-    },
-    {
-     "title": "House GOP, Nvidia CEO'sunun Brifingindeki Intel Panelini Engelledi",
-     "title_original": "House GOP Blocks Intel Panel From Nvidia CEO's Briefing",
-     "summary": "",
-     "source": "Newser",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVGw2S3lsQUxlVW1BQ1lDbTlvcnB5US1MX3RGMV90Q3hyRWpOWW9FYUFySGpIMmpPdks2dGQxQ2sxQmRoOFNkd1E1allaUnI1dEl0Sm5xOWFjdGJ5RzdCTjJ4WmdDdG41Qm1odDRxRXh5NnR1X3dRbUhROWNnZGU3UzFzQmkyVFg4YXFjc0VQODFocUdxMkNhcE54Zw?oc=5",
-     "published": "2026-12-01T07:02:00+00:00"
-    },
-    {
-     "title": "Anthropic'in şifreleme korkusunun teorik olduğu kanıtlanırken Bitcoin 60.000 doları geri aldı, Zcash %10 arttı",
-     "title_original": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-     "summary": "",
-     "source": "CoinDesk",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYldyWUFrWlZ4ckpva3JLdXp6S1NOZmRKT29objNTUDhlNlhLcFBhLVcyMVlPS3Z0cEVaQklTRDExVkZOdW9YVVJaeUp2ZVdWLWpuMWh0bVZlVEU5YWxRX3FhOGhGUmlQS0J4c3VDZWdEbC1xZ2NxNERGYmltdDNBWVg2WEtSSXJPbjd2N3ZESlFZMTMwSUJxQTdTRWJBNDBhVUM2MXJNOFVCR1lvaHlpLWpGdkNPV2FnQUJKdDJrdVo4Q2d5MVl2LU93bkJ0UQ?oc=5",
-     "published": "2026-12-01T06:35:42+00:00"
-    },
-    {
-     "title": "Kısaca Dünya: Anthropic bir sonraki yapay zeka modelini erteliyor; Kim Jong Un Çin'e geliyor",
-     "title_original": "World in Brief: Anthropic delays its next AI model; Kim Jong Un arrives in China",
-     "summary": "",
-     "source": "The Economist",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVEtGRjlKZGVacC1HX18xamxtYWJNRVcyd1FqQ0tfTDctUVktMzVlR19EX1BNSzJXTm1lcFd0cWhsNUJCUGFRekc1eVdLT1pkVXpUckY1V1hZQU9palk5LWNyTm05XzZodDhmc3JrckhrNjBuSFhQVVhpWG9tVExIMDk5alQycGctcHpnNEhqbWJhVDBZQ3I4?oc=5",
-     "published": "2026-12-01T06:04:03+00:00"
+     "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+     "published": "2026-12-01T17:45:00+00:00"
     }
    ]
   }
