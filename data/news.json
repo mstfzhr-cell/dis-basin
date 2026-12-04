@@ -1,101 +1,101 @@
 {
- "updated": "2026-12-03T18:55:27.814528+00:00",
+ "updated": "2026-12-04T05:58:38.565104+00:00",
  "sections": [
   {
    "id": "turkiye",
    "name": "Türkiye",
    "items": [
     {
-     "title": "AFAD, Türkiye'nin merkezinde 5,5 büyüklüğünde deprem meydana geldiğini açıkladı",
-     "title_original": "Magnitude 5.5 earthquake strikes central Turkey, AFAD says",
-     "summary": "",
-     "source": "Reuters",
+     "title": "Türkiye, Kadim Hazinelerinin Çalındığını Söyledi. Onları Geri Getirmek Onun Görevi.",
+     "title_original": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
+     "summary": "Zeynep Boz'un yağmalanan Türk antikalarını eve getirme çabası, onun önde gelen müzeler ve zengin koleksiyoncularla arasının açılmasına neden oldu.",
+     "source": "New York Times",
      "also_in": [
-      "Daily Sabah"
+      "The New York Times"
      ],
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2V2MktBc0xHRWZ2ZFF6M0xGaGY4TGFkS1hyLWxmeXRjeVgzTlNobTF3MFdqbTZwcmNGRHlfaTFoclVEa2pkM3pVY2hidkVMZ0U4VUJIOXNPQVFlTlowRGM3WC1tNjdYbGNubU9tMldwNkhRZjA2bVhBQU1VZjV5bHRMbzVNLW83WlljSEZnM3o0Z1BtcnZTSGpfY1VGc3JHUU1vZFUxVU9aVEVqS3QwR1l5Zw?oc=5",
-     "published": "2026-12-03T12:27:43+00:00"
+     "link": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
+     "published": "2026-12-04T05:01:07+00:00"
+    },
+    {
+     "title": "Türkiye'nin adalette çifte standardı",
+     "title_original": "Turkey’s double standard on justice",
+     "summary": "Erdoğan hükümeti siyasi rakiplerini hedef almak için hızlı, gerçek bir mali skandalla karşı karşıya kaldığında ise yavaş hareket ediyor",
+     "source": "Financial Times",
+     "also_in": [],
+     "link": "https://www.ft.com/content/fb83091f-46f0-49b0-b842-47429b89e0d7",
+     "published": "2026-12-04T05:00:13+00:00"
     },
     {
      "title": "Türkiye, Fon Tasfiyelerini Gerçekleştiren Bankaların Dokunulmazlığını Kaldıracak",
      "title_original": "Turkey to Drop Immunity for Banks Handling Fund Liquidations",
      "summary": "",
-     "source": "Bloomberg",
+     "source": "Bloomberg.com",
      "also_in": [],
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjhSblBVQ0tqRVQtdTRKZThBZE02RUxqa0U1NGdsaHgzUnNsOVpNYTZndzNSWlZVYXNER3ktM3JwWktaVzJheDRoRHljTmJsR2htaTlyZHVqcnFjV3RTOTdra2RXZU9IcHNRLUNidE9fQ2JyZXRncmVEVFVRM1l4Nm5Xcjl3NWM1Mk1Bd3FzUUtfNE5lbFhldmZOMUhxUGhlVmt0b2RHOF9GSVhTMWVEdw?oc=5",
      "published": "2026-12-03T13:32:13+00:00"
     },
     {
+     "title": "Cop31'e ev sahipliği yapan Türkiye, nakliye karbon vergisinin düşürülmesine öncülük ediyor",
+     "title_original": "Cop31 host Turkey leads push to sink shipping carbon levy",
+     "summary": "",
+     "source": "The Guardian",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYmVycEsxY0VUMVI3MUZPcEt4RW5rVVFJaFg3YzM3cUktLXI0bGhLR1hDTEZ0dS1JM05kSHEwRE5OUlFULUJOa2tUU2JUbENOaWZ4b25jdW85M09DR0xXN25SNWpFNFRiSmxqZUUxR0hMTFp1cHdPWWdMcXFRM2pyMkRUc2swVlhQTUtoWGlQdw?oc=5",
+     "published": "2026-12-04T05:00:00+00:00"
+    },
+    {
+     "title": "Türkiye - 4 Aralık'ta Dikkat Edilecek Faktörler",
+     "title_original": "Turkey - Factors to Watch on Dec 4",
+     "summary": "",
+     "source": "TradingView",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWxoODhIVFhJeWk2QV90TDlOVHFpdkUwaGtDR1V3THZBR2JTV0JoZjhwejJFZTgyM0ZJcDRON29UYndSc0tScngzaHVIdDF5X0Q2RUFiaVRJRVFQeWFZdDBmWFlXcjFnUzJ3SExPRGtEQ3pGLS0wWjZiNEdmVlJBYlphUllNaV92Uk12TlYtS0FfQlRHLV95WWZITk1iWWVKV0NWag?oc=5",
+     "published": "2026-12-04T04:28:00+00:00"
+    },
+    {
+     "title": "AFAD, Türkiye'nin merkezinde 5,5 büyüklüğünde deprem meydana geldiğini açıkladı",
+     "title_original": "Magnitude 5.5 earthquake strikes central Turkey, AFAD says",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2V2MktBc0xHRWZ2ZFF6M0xGaGY4TGFkS1hyLWxmeXRjeVgzTlNobTF3MFdqbTZwcmNGRHlfaTFoclVEa2pkM3pVY2hidkVMZ0U4VUJIOXNPQVFlTlowRGM3WC1tNjdYbGNubU9tMldwNkhRZjA2bVhBQU1VZjV5bHRMbzVNLW83WlljSEZnM3o0Z1BtcnZTSGpfY1VGc3JHUU1vZFUxVU9aVEVqS3QwR1l5Zw?oc=5",
+     "published": "2026-12-03T12:27:43+00:00"
+    },
+    {
      "title": "Türk Hisse Senetleri Dünyanın En Ucuzu ve Neredeyse Kimse Yükselişe İnanmıyor",
      "title_original": "Turkish Stocks Are World’s Cheapest and Almost No One’s Bullish",
      "summary": "",
-     "source": "Bloomberg",
+     "source": "Bloomberg.com",
      "also_in": [],
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaGFQZG9mUXBVbUV5MDc3VEN4Q0tFdzhNQW45bG5jTHhEOVZSTzQ0aVVNNFMzeU9MQkNJY2FHQ2p5VFFlNm9Ra1ZjTWpuSXdpY0p4Zm5jbUhxdEFvbjljQlR4ZEVKRWUwZXZwNnVOdnRhTzRKX1VyRk4yb0lMZnQxdFk1X0pseGNvbDVQUy1MelQwbkE3dElXZkhSWUl1VTYwWW1HamdjNmZrSzhDNUc0NW1BRjI?oc=5",
      "published": "2026-12-03T12:01:30+00:00"
     },
     {
-     "title": "BBVA, Türkiye'nin Küresel Zenginlik Atılımındaki Ultra Zenginleri için Ofis Açtı",
-     "title_original": "BBVA Opens Office for Turkey’s Ultra-Rich in Global Wealth Drive",
+     "title": "Türkiye'de iklim açısından akıllı kalkınma: Küçük işletmelerin ilgi aşamasından uygulama aşamasına geçmesine yardımcı olmak",
+     "title_original": "Climate-smart development in Türkiye: Helping small businesses move from interest to implementation",
      "summary": "",
-     "source": "Bloomberg",
+     "source": "World Bank Blogs",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOW9LeVU4RDdPNmw1NTZRUVZobzJMYTR1ekxSc2I2ZkdwcW1VdHZGbkxYQXFwQ0VCWlZRT2RfRVVjSzRMdjV3OVM2OVhhRWJLNEp2VFd4ZzJURmpKQW1PbzBGbklMbjNnYzNWZHJLaDRyLXlfd0V2REk5ek5Tbzg5d3BqZ0xER1k3YmxlWHB0QkVYcE9RSmhzQkVZTlVhVTV5UDNXdmsyeERXdGpwY3pULQ?oc=5",
-     "published": "2026-12-03T08:14:20+00:00"
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU0VrVlAwTG1YcVVfUF90ZzNPUk13SmpzdnNPLWNPQnlnM1ZPRDJIQlJNMHd3Y2E1WUJYRTB4V0FlRDFGZV9aQjhYWVZWRmtoRlRyc3E3cTBZMm45dTZTQTBnYlpldmZOS2prcTFjWmxac0N2am8tY0tPN0lhWENnVEVZNTBYZ2NDTDRaZ1N6MVJjTTF2bVZTd0Nn?oc=5",
+     "published": "2026-12-04T03:29:48+00:00"
     },
     {
-     "title": "Türkiye'de enflasyon, gıda fiyatlarının artmasıyla Kasım ayında %30'un üzerine çıktı",
-     "title_original": "Turkish inflation nudges above 30% in November as food prices jump",
+     "title": "Trump, Milletvekillerinin İtirazlarına Rağmen ABD'nin Türkiye'ye F-35 Savaş Uçağı Satacağının Sinyalini Verdi",
+     "title_original": "Trump Signals US Will Sell F-35 Fighter Jets to Turkey Despite Uproar From Lawmakers",
      "summary": "",
-     "source": "Reuters",
+     "source": "Algemeiner.com",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbTJaNlF1MzVzYmt0a21LMnBGSXAyWXFSUThrbjRfSTdlakRjV25SamdSdHB5cm0xYWhsSFY0Z1lMNnNDT1JMUGlmV3hqQmF0ZWx5aXBERUs0bWZYQmhWNVpvVFg0TlRKa2ZzZlpLNFptSjVwUktsRDhYbE1haXE4Nm1jMFRrQWc0c2ZuN25pV0V2aU9aNmRabmlTWHBGa0hMa3hxWTA4Qmd1TV9CZnE4RWp3OA?oc=5",
-     "published": "2026-12-03T07:30:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnRoY2RNOG1EZGdCVXpDWUFoTVo1bTZGOWtqc1F3V0JESFpvb2txbUFoQUx5dEpjb2dlQVBIdUlSTnNyaHNhNmhZVm9DODR0VGg1M0pWSy0xOWFSTHdJNm5UOUk1aDBZRkJVZ3poa01PNi1fZDM0WjZDc2QwazdaWmhUMWh1c1UwUVA1SWNFVk5LTHNzbm5yaTYwaWw5emVlWWwwdk9qTThsbTZTYVZiRnNIZzQ?oc=5",
+     "published": "2026-12-04T02:29:00+00:00"
     },
     {
-     "title": "Zach Bruhnke, MBI Türkiye: Profil ve Biyografi",
-     "title_original": "Zach Bruhnke, MBI Turkey: Profile and Biography",
-     "summary": "",
-     "source": "Bloomberg.com",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PSDR5T3lDTnJwRmtkeEdVWjNfNldHbk9naEluYlVGQUd6dzZJMHhHSVQtSDYyaFZKbDBKbXd5WW1mMExPQWw4NndsazNmXzNOYUNQU1RTSnlQQkZaU2NaWFB0d3FmVXpET3lYVDVmbTk?oc=5",
-     "published": "2026-12-03T04:37:42+00:00"
-    },
-    {
-     "title": "Türkiye hediyeleri gıda maliyetleri ve devlet yardımına bağımlılık konusunda soruları gündeme getiriyor",
-     "title_original": "Turkey giveaway raises questions about food costs, reliance on state assistance",
-     "summary": "",
-     "source": "The Center Square",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdDdpdG5uVk9uRzdFR0tXYVdLdjdvYlBiQWEySnk0b3hab1pwaHZ1N1MwSjVsSTFHUVZDQ0ZBM2hJZmxGVHVzY2x3anRrSktQd25od0pPMVpRSXMwUlY2MXpPaHI4aE4xRzUzVDZ4cVp6anhlUXd5ai1ycnMzMjc2LW5nRlpXaEFvNThaVUVEa0M0cFVQ0gGaAUFVX3lxTE1OSlVCNGZSbnFILW55SmhlVnFuWkgyclQ0bndWZGpHbkhQcUVZdjZDajJud0pRVWl2bW5tNFZfWmdIUm5kOENoNFBQc2JYZkJFM0FzS0F1RWtyS2I5b1FpS3d2Wm9NS2VRMGJnaXY2cDhDaTFQc0Z0bkQ4ck1oTmxybVpQNWRleURuZnNsVnZFXzFRMDA0T0pPUUE?oc=5",
-     "published": "2026-12-03T18:00:00+00:00"
-    },
-    {
-     "title": "Columbia araştırmacıları, Türkiye'nin bağımsız medyayı susturmak için ceza soruşturmalarını kullandığını söylüyor",
-     "title_original": "Turkey using criminal investigations to silence independent media, Columbia researchers say",
+     "title": "Türkiye, LGBTQ+ bireylerinin 2 ebeveynine dava açıyor, aile destek grubunu feshetmeye çalışıyor",
+     "title_original": "Turkey prosecutes 2 parents of LGBTQ+ people, seeks to dissolve family support group",
      "summary": "",
      "source": "Turkish Minute",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOTFFTTdMSUd4UW5RWjdCcFhNSFV6d0oxWk1oYURDVDNGVFkyRmtHQkxMVExNR1NVMGFmWkdtdnRfRHJyZHFWRUdzRDBMVGtpX1ltTEowMUVQWW9LUDRTZ2JRcTRvWjdLaHZsRng5aEpWUHRCX3NrdFhFT1gybzlQdUpPMVRyb0VMYy02djZfQzM3VG5JaXl6MTZ6dVlValpnOXNzb1FRU3FQdEdpMHBfa3pISGNwMGhtOVpXX1BpUnMxbUVmMXNEbFpmWkjSAdIBQVVfeXFMUHdVTjMxOVhqcDlWakxWcXI4eHpRa0ZmbmxtX0dURW9mYlpDYU5rbUFhVGRjdS0wMlkxMUk4eWR0R3BNZVYwR0NSbkJOYmlBM0tiMFNmcm10d0tkS0FYRmlKNnpQRXltTmNqUi1KckdFNVQ5ek9ralVOY0hQNW9ZZGR4SVdEV2ZqeG9TMG11MWdpaXBEbHN5MDVKY0lmYWo0UVF4Qm5iMUVMdXhvZWlYakNJM3ZvdEc1QXd4UHY3ZHZoMVREZWZ3Q1VMcEpoZnFVT2hR?oc=5",
-     "published": "2026-12-03T17:31:57+00:00"
-    },
-    {
-     "title": "EHF EURO incelemesi: Ev sahiplerinden Türkiye tarihi ilk galibiyetini kutluyor",
-     "title_original": "EHF EURO review: co-hosts Türkiye celebrate historic first win",
-     "summary": "",
-     "source": "EHF EURO",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ0pfM3liUDgzMnl0RlBpSmJObHpORmZUUTlTNFQ0MUZrYUxYLVY3N2did3ZjRU1rNVI0MGVYaXE3Z2xmRkNzc3BKTmRaQVBCZ1RBckxJRzRyX3BZUVN0MW5LRE0tclg5OEVndnd5U2xCNHZmM2hyMUVqV2VuZ2phQzRMYkxzQ3htT3N2cC1fZmxGU3lla3pZbUdWREI?oc=5",
-     "published": "2026-12-03T17:20:32+00:00"
-    },
-    {
-     "title": "Türkiye Emek Hareketi Yeniden Yükseliyor mu?",
-     "title_original": "Is Turkey’s Labor Movement Rising Again?",
-     "summary": "",
-     "source": "Jacobin",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQSU1RMEhnVEVYY09KUC1QNlg0bkV3cnRDNmxidU5BOE0ydHFkY09jTGVSdjh0Y2NBZHpPYkw4cDAzemxZWjdUb0M0RVdkeGRfWFdLbDJkdUxqSldxakV4LUREdUIyTEVCYkMzUXh6clY4dw?oc=5",
-     "published": "2026-12-03T17:15:21+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSi12MkRqT0JRemZqaWZmZnBBelpNLXhKMWt1VVVuX2xTemtvY1JmTk0tZEhqSklJZC1KclFlc0dlOWdfQzVoNzFQaTJWblUzSVEzUTJNZHBuRVZ1NEt3ZHpPampzYU9RUG5kSS1jNVh0ZmVmMXNYWFJFS2gtMi1JTnhhanZaYWplV0c4Q2xyRjBETXpITDhpTThTUEh5MzNfSEFrQUpGOGVORmFfUzJDUFNfYVFOd1R1NmVDeENnWURFQdIBxwFBVV95cUxNX19QU1NsMWt2Z256T1MwVUxNLV9YSzdpNl83U1dCUXd5Vmp4ZHdNM19nQkFENXFjeFcza0VhUVB4SzhmWVRXVlZMLWVwZW00U0ZhS3BnTGR6R2NyMURlbnhVZnZnOXFVZUF2V0xBOEQ0YlpqZjd1RG10cGlKWmFxeFpfYWVocndVcldNeDdIR0kxVTd3NlpFaW1pUGxrZldGMWRNOFBvTWlqd1U2QjZvWVlaMVVJeHZLNm9MZzN3b1ZueWdzMEZF?oc=5",
+     "published": "2026-12-04T02:21:12+00:00"
     }
    ]
   },
@@ -104,94 +104,96 @@
    "name": "Ekonomi",
    "items": [
     {
-     "title": "CFTC, Daha Güçlü Tahmin Piyasası Reklamcılık Kuralları Eklemek İçin Harekete Geçiyor",
-     "title_original": "CFTC Moves to Add Stronger Prediction Market Advertising Rules",
-     "summary": "Emtia Vadeli İşlemler Ticaret Komisyonu, tahmin piyasası alanında pazarlama ve tüketiciyi koruma korkulukları önererek, ABD düzenleyicisi tarafından büyük ölçüde benimsenen gelişen bir sektör üzerinde baskı oluşturdu.",
+     "title": "Softbank Grubu Hisseleri, OpenAI Raporunun Yapay Zeka Endişesini Tetiklemesinin Ardından Düştü",
+     "title_original": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
+     "summary": "Softbank Group Corp. hisseleri, OpenAI'nin geliri artırmakta zorlandığı ve dahili hedeflerin gerisinde kaldığı yönündeki bir raporun ardından %15'e varan kazançları tersine çevirerek düştü.",
+     "source": "Bloomberg",
+     "also_in": [
+      "Bloomberg.com"
+     ],
+     "link": "https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry",
+     "published": "2026-12-04T03:55:19+00:00"
+    },
+    {
+     "title": "Rupiyi Yükseltmek İçin Agresif RBI Politikası",
+     "title_original": "Aggressive RBI Policy to Lift Rupee",
+     "summary": "Düşen küresel petrol fiyatları ve RBI'nin enflasyonla mücadeleye yönelik agresif para politikası, Hindistan rupisi için güçlü rüzgarlar yaratıyor. Son zamanlarda alınan bir dizi destekleyici önlemle birlikte para biriminin ABD doları karşısında değer kazanması bekleniyor. OCBC İcra Direktörü…",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/articles/2026-12-03/cftc-moves-to-add-stronger-prediction-market-advertising-rules",
-     "published": "2026-12-03T18:30:16+00:00"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-04/aggressive-rbi-policy-to-lift-rupee-video",
+     "published": "2026-12-04T05:43:16+00:00"
     },
     {
-     "title": "Buffett'ın Ardından Berkshire",
-     "title_original": "Berkshire After Buffett",
-     "summary": "CFRA Analisti ve Kıdemli Başkan Yardımcısı Cathy Seifert, Warren Buffett'ın mirası ve Berkshire Hathaway için sırada ne olacağı hakkında konuşmak üzere Bloomberg Open Interest'e katıldı. Veraset görünümünü analiz ediyor, temettülerdeki ve hisse geri alımlarındaki olası değişiklikleri tartıyor ve ona...",
+     "title": "Hindistan faiz oranlarını yarım puan artırdı",
+     "title_original": "India raises rates by half a percentage point",
+     "summary": "RBI'nin beklenenden daha büyük hamlesi, ekonomik büyümenin ve rupideki toparlanmanın enflasyonla mücadele için alan yaratmasıyla geldi",
+     "source": "Financial Times",
+     "also_in": [],
+     "link": "https://www.ft.com/content/95fa1e73-acfe-4cb2-aafd-48bea2a665a8?syn-25a6b1a6=1",
+     "published": "2026-12-04T05:37:00+00:00"
+    },
+    {
+     "title": "Wall Street, yeni yapay zeka korkularının yatırımcıları korkutmasının ardından düşüşle açılacak",
+     "title_original": "Wall Street set to open lower after new AI fears spook investors",
+     "summary": "Asya piyasaları, OpenAI yatırımcısı SoftBank'ın en büyük düşüşler arasında olmasıyla tersine dönüyor",
+     "source": "Financial Times",
+     "also_in": [],
+     "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+     "published": "2026-12-04T05:35:18+00:00"
+    },
+    {
+     "title": "Hindistan Piyasaları Sürpriz RBI Faiz Artışını ve Güçlü Büyümeyi Tartıyor",
+     "title_original": "Indian Markets Weigh Surprise RBI Rate Hike, Firm Growth",
+     "summary": "Hindistan piyasaları, RBI'nin yüksek oranlı artışının ardından dirençli bir şekilde işlem gördü; zira Hindistan, ısrarla yüksek enflasyona yetişmeye çalışıyor. Bloomberg'den Anthony Stephens açıklıyor. (Kaynak: Bloomberg)",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/videos/2026-12-03/berkshire-after-buffett-video",
-     "published": "2026-12-03T18:26:07+00:00"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-04/indian-markets-weigh-surprise-rbi-rate-hike-firm-growth-video",
+     "published": "2026-12-04T05:32:13+00:00"
     },
     {
-     "title": "Nvidia'dan Huang, SEC Görüşmelerinin Detaylarını Bilmediğini Söyledi",
-     "title_original": "Nvidia’s Huang Says He Doesn’t Know Details of SEC Conversations",
-     "summary": "Jensen Huang, Wall Street düzenleyicisinin çip üreticisine yönelik aktif bir soruşturma olup olmadığı sorulduğunda Nvidia Corp.'un Menkul Kıymetler ve Borsa Komisyonu ile görüşmelerde bulunduğunun farkında olduğunu söyledi.",
-     "source": "Bloomberg",
-     "also_in": [],
-     "link": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-says-he-doesn-t-know-details-of-sec-conversations",
-     "published": "2026-12-03T18:15:51+00:00"
-    },
-    {
-     "title": "Huang, ateşli duruşmada meseleler ve çip kaçakçılığı konusunda milletvekilleriyle çatıştı",
-     "title_original": "Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing",
-     "summary": "CEO, Senato'daki ifadesinde şüpheli Çinli casusla ilişkisine ilişkin sorularla karşı karşıya",
+     "title": "FirstFT: Bankalar siber güvenliği elden geçirmek için milyarlarca dolarlık faturaya hazırlanıyor",
+     "title_original": "FirstFT: Banks braced for multibillion-dollar bill to overhaul cyber security",
+     "summary": "Ayrıca bugünkü bültende: Bitcoin'e yönelik 'varoluşsal' tehdit ve altının tuhaflığı",
      "source": "Financial Times",
      "also_in": [],
-     "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
-     "published": "2026-12-03T18:12:57+00:00"
+     "link": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
+     "published": "2026-12-04T05:31:51+00:00"
     },
     {
-     "title": "Bankalar siber güvenlik revizyonunu hızlandırmak için milyarlarca dolarlık faturaya hazırlanıyor",
-     "title_original": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
-     "summary": "Düzenleyiciler, kredi verenleri, yapay zekadaki hızlı ilerlemeler nedeniyle zayıflamadan önce şifreleme teknolojisi konusunda daha hızlı hareket etmeye çağırdı",
-     "source": "Financial Times",
-     "also_in": [],
-     "link": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1",
-     "published": "2026-12-03T18:08:36+00:00"
-    },
-    {
-     "title": "Rusya Kaliningrad konusundaki söylemini tırmandırıyor",
-     "title_original": "Russia escalates rhetoric over Kaliningrad",
-     "summary": "Moskova, Batı'nın Avrupa ile sınırlarını daha da kısıtlama yönündeki hamlelerine kızgın",
-     "source": "Financial Times",
-     "also_in": [],
-     "link": "https://www.ft.com/content/3b1d5269-2ed6-452b-9945-f52a70ff1828?syn-25a6b1a6=1",
-     "published": "2026-12-03T17:50:25+00:00"
-    },
-    {
-     "title": "Bitcoin güvenlik korkuları yüzünden düşüşe geçti; ABD ve Japonya yen işbirliği sözü verdi",
-     "title_original": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation",
+     "title": "Hisse senetleri yapay zeka endişeleriyle kazancını tersine çevirdi, Bitcoin şifreleme korkusuyla düşüşünü sürdürüyor",
+     "title_original": "Stocks reverse gain on AI jitters, bitcoin extends fall on encryption fear",
      "summary": "",
      "source": "Reuters",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
-     "published": "2026-12-03T17:37:43+00:00"
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+     "published": "2026-12-04T03:11:17+00:00"
     },
     {
-     "title": "Haftalık işsizlik başvurularının 57,5 yılın en düşük seviyesine gerilemesiyle ABD işgücü piyasası dirençli",
-     "title_original": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low",
+     "title": "Dolar, Fed'in sıkılaştırma yapacağına dair şüphelerin artmasıyla altıncı haftalık kazancına yöneldi",
+     "title_original": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
      "summary": "",
      "source": "Reuters",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
-     "published": "2026-12-03T17:16:37+00:00"
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
+     "published": "2026-12-04T02:22:51+00:00"
     },
     {
-     "title": "Dolar, Fed'in faiz artırımı beklentileri ve güvenli liman talebiyle yükseldi",
-     "title_original": "Dollar rallies on Fed rate hike expectations, safe-haven appeal",
+     "title": "Hindistan hisseleri beklenen RBI faiz artışı öncesinde yüksek açılacak",
+     "title_original": "Indian shares set to open higher ahead of the expected RBI rate hike",
      "summary": "",
      "source": "Reuters",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ?oc=5",
-     "published": "2026-12-03T16:02:50+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
+     "published": "2026-12-04T02:02:09+00:00"
     },
     {
-     "title": "Lisansüstü durgunluğun sorumlusu yapay zeka mı?",
-     "title_original": "Is AI to blame for the graduate recession?",
-     "summary": "Sorun ChatGPT ile değil Zoom ile başlamış olabilir",
-     "source": "The Economist",
+     "title": "Hindistan merkez bankası, enflasyon risklerinin artması nedeniyle faiz oranlarını beklenenden 50 baz puan daha keskin bir şekilde artırdı",
+     "title_original": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+     "summary": "Hindistan'ın perakende enflasyonu Ekim ayında %6,09'a ulaştı ve bazı ekonomistler bunun 2027 ortasına kadar bu seviyede yüksek kalmasını bekliyor.",
+     "source": "CNBC",
      "also_in": [],
-     "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
-     "published": "2026-12-03T12:15:43+00:00"
+     "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+     "published": "2026-12-04T05:34:09+00:00"
     }
    ]
   },
@@ -200,26 +202,48 @@
    "name": "Siyaset",
    "items": [
     {
-     "title": "Bitcoin keskin bir şekilde düşerken, ABD hisse senetleri Nvidia'nın hamlelerinin ardından dalgalanıyor",
-     "title_original": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia’s moves",
+     "title": "Mahkeme, Avustralya süpermarketi Woolworths'ün indirimler konusunda tüketicileri yanılttığını tespit etti",
+     "title_original": "Australian supermarket Woolworths misled consumers over discounts, court finds",
+     "summary": "Avustralya'nın süpermarket ikilisi, fiyat şişirme ve rekabete aykırı uygulamalar iddiaları nedeniyle giderek daha fazla inceleme altına alındı.",
+     "source": "Reuters",
+     "also_in": [
+      "BBC"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRFpqRmxnRUVIY2NtdGp6S09kMWJvWWd1MkJaWmtDVU5DZlpCankyS0RfWEEwVndMdjktYkxKVlBiS2kzdXR0MzJUbzQyNk5YeGZPSlNVSE9zMEpyV3Q1c0E3eDhoT1lpNHpMUHU3WG1sQmFmTzFMTUk4RGMtZkIwbHpjdjRvM29OeVlGOWlOUTUwclpKTkdMYVFVbGw0dDlOSlR0T2YwcVRTZXhRWTY4QjZGU0VwMlphWVdkV3dpWEoxeGlCVEpyZkNB?oc=5",
+     "published": "2026-12-04T00:51:23+00:00"
+    },
+    {
+     "title": "Nvidia CEO'su Jensen Huang'ın çekişmeli Senato duruşmasından çıkarımlar",
+     "title_original": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
      "summary": "",
      "source": "AP News",
      "also_in": [
-      "PBS"
+      "NBC News"
      ],
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1hUa19SaHBnMWYzSFVqZW5uSTZqX1AyTVVkLXlLbVZwVXZjNVB6bkliaFZMdF9ieHpabDJLTkJ4THV4czZZeEQtWGdaVDhGZ19xWk1VVHE2clh1d3dPUVNvWTBHaFhGZnV3Y1BENmtFdHA3NkpVU2lOLVhGeWNjbjZfTHAyelBDenBuQWtZREJlbGstOWgwV1pn?oc=5",
-     "published": "2026-12-03T17:04:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkNGbHZURU50THJJWkVqM1ZNNUI3c1dGMGFTdEtsSndTSmh5NzgtNlR4LXNBVXlnZWc0Rlpwcko5QkVsaU81MVhLQ1ZNbWdjcXlubDMzdlVVdjdCQmtCU3k4NF9OWkZkTmVIeG02elFBRTZIUEdRSHdreU8zSWlONEhqdHR1d2tmOU8ycEZqTGk?oc=5",
+     "published": "2026-12-03T23:23:00+00:00"
     },
     {
-     "title": "İran'la Savaş: Trend Haberler, Son Güncellemeler, Analiz",
-     "title_original": "War With Iran: Trending News, Latest Updates, Analysis",
+     "title": "Jensen Huang'ın gergin Senato duruşmasından öğrendiklerimiz",
+     "title_original": "What we learned from Jensen Huang's tense Senate hearing",
+     "summary": "Duruşma sırasında senatörler, Nvidia patronuna Çin'e çip kaçakçılığı yaptığı, evlilik dışı ilişkileri ve şirkete geri döndüğü yönündeki raporlar konusunda baskı yaptı.",
+     "source": "BBC",
+     "also_in": [
+      "NPR"
+     ],
+     "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T22:57:43+00:00"
+    },
+    {
+     "title": "Haluk Altunel, Logo Yazılım Sanayi VE Ticaret A.Ş: Profil ve Biyografi",
+     "title_original": "Haluk Altunel, Logo Yazilim Sanayi VE Ticaret AS: Profile and Biography",
      "summary": "",
      "source": "Bloomberg",
      "also_in": [
       "Bloomberg.com"
      ],
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIN1Nua3pxWlpMX0Y2cU1RZ1pJUHRfTDZJbVJyMTN3Z1JROGJvV1JQTjJHQ3VwNkxvOUhCMFl1VWZTeXduY2xvTlNPOHF6Ni1iQVFPQg?oc=5",
-     "published": "2026-12-03T16:34:34+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1WlNVYXJwbzBQZHVaeDh5RHRPVHppRk8tSGZkZjhmVUJHeDJxNzllNDJnanVMWHAxeWxodE9YSzlsbW1ILXhQQU9JUXMzTnlpYi1aNThhTzJuSU9YOGc?oc=5",
+     "published": "2026-12-03T18:02:56+00:00"
     },
     {
      "title": "Danışmanlar, Arjantin'in altın pasaport planının Schengen'e uygun başvuru sahipleriyle sınırlı olması gerektiğini söylüyor",
@@ -244,15 +268,15 @@
      "published": "2026-12-03T14:53:00+00:00"
     },
     {
-     "title": "İsrail'in Eisenkot'u, koalisyondaki kısa bir tıkanıklığın ardından Netanyahu'yu devirme hedefine geri döndü",
-     "title_original": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+     "title": "Dilara Arslan, Pastavilla Makarnacılık Sanayi VE Ticaret A.Ş: Profil ve Biyografi",
+     "title_original": "Dilara Arslan, Pastavilla Makarnacilik Sanayi VE Ticaret AS: Profile and Biography",
      "summary": "",
-     "source": "Reuters",
+     "source": "Bloomberg.com",
      "also_in": [
-      "Al-Monitor"
+      "Bloomberg"
      ],
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNnBkVmFuTTZsdHBnZU1iRG1PVWdRWGpMaTJnWDVEd25tVmFQN1hrVkNlendtSUZhODNBZU9KdXVTU3pNM2VKeFJxSEhKS0htVW5mdDAzVEtYMUtkOU1maFBkQUo1RXl1UWotODh2ZWhEM04wekhmZFl5UFR3ZV81QlFKX0p6ekxNSjVUX1ZnWUZfSGwtanoxLUNPcnBrVGVrLUlpcS1FVE54WVJKcEtIU3V2azhaVTlmVGdIWXFLOGdnZUhBcFE?oc=5",
-     "published": "2026-12-03T14:36:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iSnkzUHQ3bWlIanBHdGk3Y3ZJY1R0Q0d3UXZQeUJSOEFRa1pNN3JhMWRkQTVzdWFSR0QzaExFUE9hMDlMMlpQWlM4dGJ5Wm5nVDJaeEFmN1Fldk1vRWd2MkRCbm1fcDVCM2dnd0RvaURFdw?oc=5",
+     "published": "2026-12-03T13:56:28+00:00"
     },
     {
      "title": "BAE, savaşı sona erdirme çabaları boşa çıkınca Sudan barış grubundan çekildi",
@@ -266,40 +290,24 @@
      "published": "2026-12-03T07:32:42+00:00"
     },
     {
-     "title": "Rusya neden sahte bir Burnham-Macron görüşmesi üzerinden olayı büyütüyor?",
-     "title_original": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-     "summary": "İngiltere ve Fransa bunu sahte olarak reddetti ancak Kremlin, İngiltere Başbakanı Andy Burnham ile Fransa Cumhurbaşkanı Emmanuel Macron arasında bir konuşma olduğu iddia edilen bir tutanağa öfkeyle tepki gösterdi.",
-     "source": "BBC",
-     "also_in": [],
-     "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-03T18:48:17+00:00"
+     "title": "Venezuelalı muhalif isim Edmundo Gonzalez sürgünden döndü",
+     "title_original": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
+     "summary": "Gonzalez, 2024'te Nicolas Maduro'ya karşı başkanlık için yarıştı ve yaygın olarak meşru kazanan olduğuna inanılıyordu.",
+     "source": "Al Jazeera",
+     "also_in": [
+      "France 24"
+     ],
+     "link": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss",
+     "published": "2026-12-03T22:45:20+00:00"
     },
     {
-     "title": "Wall Street'in En İyi Pirinççileri Bloomberg'in Kadınlar, Para ve Güç Etkinliğinde Yapay Zeka Patlamasıyla Mücadele Edecek",
-     "title_original": "Wall Street’s Top Brass to Tackle AI Boom at Bloomberg’s Women, Money & Power Event",
-     "summary": "",
-     "source": "Bloomberg",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNEliZlFOeXlVaE5na0NjR0tCd3kzOXdvcTlBSHpPSW9sN0hmYUZyWFRaeDMyRFNCZW5sa3A0b210Q0xLTWpPMmItS3NDdi1KZFRHUWhOYUJiaE1lQlFZenREUGpLUXJIeVlwcXRRR3JNWUlWS1VTYmY1a25RUVBzVG84T2tJTldUMGN4STEyREJfTlhsXzNKOTlwLW5nVXgzVnplVGliVGZTM2podjBDQXpkQ0s5SHo2OWRJQzNCTDFXQQ?oc=5",
-     "published": "2026-12-03T18:30:01+00:00"
-    },
-    {
-     "title": "Yargıç, Washington'un kız sporlarında trans sporculara yönelik seçmen onaylı yasağını durdurmayı değerlendirecek",
-     "title_original": "Judge will consider halting Washington's voter-approved ban on transgender athletes in girls sports",
+     "title": "Kenneth Walker'ın 4. çeyrek tank avcısı koşusu ve güçlü savunması, Chiefs'i Rams karşısında 17-10 galibiyete gönderdi",
+     "title_original": "Kenneth Walker's 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
      "summary": "",
      "source": "AP News",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGdaOElpWHZHbWdfcDhTeEU4cFllTUl6ZHdBTWJUNzdIZVJ5MVhnVDZ2M1ZNTGJqOWp4Snk3ZF9sNXdqRFpKT0d6YmNoVFF1TXJDQUpwV0lqanphU1E2Zlh4OU9xc0hIRjdsOS1ydmZ6Y2M1S3dnQ1hpLVFWRUhnZnV0NVJ1VTVPYkZhWEI5R3NjUktnMTJRQmtPQU5BQ3Nqa1J1ejM0UGE0enZQSnc?oc=5",
-     "published": "2026-12-03T18:28:00+00:00"
-    },
-    {
-     "title": "Haluk Altunel, Logo Yazılım Sanayi VE Ticaret A.Ş: Profil ve Biyografi",
-     "title_original": "Haluk Altunel, Logo Yazilim Sanayi VE Ticaret AS: Profile and Biography",
-     "summary": "",
-     "source": "Bloomberg",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1WlNVYXJwbzBQZHVaeDh5RHRPVHppRk8tSGZkZjhmVUJHeDJxNzllNDJnanVMWHAxeWxodE9YSzlsbW1ILXhQQU9JUXMzTnlpYi1aNThhTzJuSU9YOGc?oc=5",
-     "published": "2026-12-03T18:02:56+00:00"
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSS1BeVVnSFVfWEQzLVFKdVp0M3AyRHVuaDNPeXZzX1VVQkxjTjh3NXhfRFpOSVNQWkhXMkpUZlVLVFNKUEtPVG1pRFhjT1poSzdTVmJobjRYTjhFVEtMNTZPUVN1WXFhaE1oRWYxMDE2bUhhYjRRTWp0bzFWX2FtNHJSaw?oc=5",
+     "published": "2026-12-04T05:40:00+00:00"
     }
    ]
   },
@@ -307,17 +315,6 @@
    "id": "teknoloji",
    "name": "Teknoloji",
    "items": [
-    {
-     "title": "Antropik Hisse Senedi Neden Tekrar Yükseliyor?",
-     "title_original": "Why Anthropic Stock Is Soaring Again",
-     "summary": "",
-     "source": "The Motley Fool",
-     "also_in": [
-      "Nasdaq"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObk1HdTZSSWVVQ19fWHZhQUdTclFXZDY3NEZVTzZnN19hQzVTUFNwMjVZZWFkbE00UWhOdDh0SUZscTZiZFRSWGxyVFRRbW9VUnFMYjdfRzd4ZUhqRzQ1NmFZTnJBT2lMQUFyekRRa3B2QkRrYWJNY185Q0xNbE9nX0hnd0ItZw?oc=5",
-     "published": "2026-12-03T18:15:02+00:00"
-    },
     {
      "title": "Yapay zeka için yönetişimi geniş ölçekte yeniden düşünmek",
      "title_original": "Rethinking governance for AI at scale",
@@ -337,67 +334,76 @@
      "published": "2026-12-03T14:00:00+00:00"
     },
     {
-     "title": "Microsoft, veri merkezinin 7/24 gürültüsünden ve tiz sesinden bıkmış aileler tarafından dava edildi",
-     "title_original": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-     "summary": "Dava, Microsoft'a bağlı New Jersey veri merkezinin çocukların hayatlarını mahvettiğini söylüyor.",
-     "source": "Ars Technica",
-     "also_in": [],
-     "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-     "published": "2026-12-03T18:39:06+00:00"
-    },
-    {
-     "title": "Huang, Nvidia Executive ile İlişkisini Kabul Etti (Canlı Güncellemeler)",
-     "title_original": "Huang Admits Affair With Nvidia Executive (Live Updates)",
-     "summary": "",
-     "source": "Forbes",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOLXF6SS04dzlaRDcxUnctMzd4X1RpNzE1RWpZN3R3ZmFuN0k4ZEJEREVtR3Bhbk0yRFZTeTUybnhfRll2SnhiVm9vOTlQM1BLZ2lYS1AtSWhZVTRSYVhiUDBuOWJYU2lMZ3l0MVMtWWY3dWQ5aWpQbTRYRml5Wk1fYTA1dFpNeHlUckcwcExtWk43WTU3YW1WVmpUa3c5eUViOEVCU1BQY05RNWVoY1J4aDR0MEkzN1Q3bnRQV0tlRmN3TGI3c1hiSEJkRnJHMEduX0xDRkZ0eHVNV0N4bnRjekxmUm92dUt4d0kwRXJOY2FDMmM5UFp2Z1JkYjB1R1E?oc=5",
-     "published": "2026-12-03T18:25:57+00:00"
-    },
-    {
-     "title": "ABD'li senatörler, iddia edilen Çin casusuyla ilişkisi ve ulusal güvenlik riskleri nedeniyle Nvidia CEO'sunu sorguya çekti",
-     "title_original": "US senators grill Nvidia CEO over affair with alleged Chinese spy, national security risks",
+     "title": "Nvidia CEO'su ilişki skandalı nedeniyle her iki taraftan da alay ve azarlarla karşı karşıya",
+     "title_original": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
      "summary": "",
      "source": "Reuters",
      "also_in": [],
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
-     "published": "2026-12-03T18:24:08+00:00"
+     "published": "2026-12-04T05:28:24+00:00"
     },
     {
-     "title": "İZLE: Jensen Huang artık Nvidia çipli bilgisayarların kaçırıldığına inandığını itiraf ediyor",
-     "title_original": "WATCH: Jensen Huang admits he now believes computers with Nvidia chips are being smuggled",
+     "title": "Nvidia'dan Huang, Senato'da sert bir tartışmayla karşı karşıya: 'Ülkenizi sattınız'",
+     "title_original": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’",
      "summary": "",
-     "source": "PBS",
+     "source": "The Washington Post",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVE5qSi1uYXBUTUVFZVNCb3RtQmtnalV6bUM4cnR3ZHF0SUc2a2I1ZkFBWDFsVXo0QUl0MC1EdkJ5SXlFQVVJbXJMc1lETWhtMW5SSi1UY3dQSkd1Y0lZdGE3bVA1TUUyeXdSNGtzR3BQY3EyVDNodGhRQ1R6MjN6eXctVEh4VzhvRDZ1MW9qTUItYl9jcm8zZDlRcWF6MjhaY3ZfdnBmXy14Z1h2SVcyTUh1VWI5V3g1NHRHVXZSUmVrZ3VX0gHKAUFVX3lxTE1YQVZTV3pSbENlempNTlU2cTk2RmVzMXBodnV1ZVREek1vaHgzNTdBVmczSWxFUEZhM2NXQy1lOGhZcndSSmpKTkZORmVFVFBQaWlTSHoybmtnbTVOTmR2QmVKMHlYU3huZnA1cmNreWFzSGNkT0NwR1ZmS2REeHBJZmdnVHZSUGs0YXNaSGRfZ1kyY0tFMHhrX19Td0xWWlBXU2N4Y1Bsa3V1MmZ5Z1VHdUx3TlJ6NGp2c0dEa1dmTU15WTM4cnFpREE?oc=5",
-     "published": "2026-12-03T18:13:09+00:00"
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDRObTNjeWZTS29Qa2luQlhQVXJkZzlNRk42R0hwYXdidmJnanp1LXB6U2VLdFhVSV9MY19kWTZUbzRIMTM0UXU0bmZhUzBvb2ZVY1hWYktSX1J5X21kaHp5cGUxeTVLSWEtU0Q3X0wtcWoxVlB6VEVqVW1SWmtfc1RKZmJlbjdFOGs2dDZQRGFnMFFBdjQ5YVNoeEw5My04TGtUZnA5SEEyVDFoMUgtVVlubjh0anFocUpvVXVxTEVXd3dZ?oc=5",
+     "published": "2026-12-04T04:48:52+00:00"
     },
     {
-     "title": "Nvidia 145 Dolar veya Alphabet 285 Dolar: Hangi Yapay Zeka Hissesi 2036'ya Kadar 1.000 Doları Daha Fazla Paraya Dönüştürebilir?",
-     "title_original": "Nvidia at $145 or Alphabet at $285: Which AI Stock Could Turn $1,000 Into More Money by 2036?",
+     "title": "WSJ, OpenAI'nin İç Gelir Hedefinin Gerisinde Kaldığını Açıkladı",
+     "title_original": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says",
      "summary": "",
-     "source": "The Motley Fool",
+     "source": "Bloomberg.com",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS2V2Y0N3TWVjSFVnbHBSMnFDY2RHZnBjRGV6OEpzRkRydHRGckIyTW8tMFlmRzJDSEJ4bFRTY0d5T3hFbDVMRkMzWVc1R0lVZHp0YndrMU5mTGdXaDlzV0FTdzQ2dUtNM1Q4Ry1XOVFWdHNUYkVZb292VmxLeEhMZVJCNy1oWmpZb2U0R3duSnlGVlF3andHTnBWNW5abFFuWUhjc2hxMWFlZDRFMG9sU0RiT29iZWhRczBJMndJV09TemVZUEJIUC1WbDNUYTNRT05BQnVGVQ?oc=5",
-     "published": "2026-12-03T18:04:02+00:00"
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
+     "published": "2026-12-04T04:12:00+00:00"
     },
     {
-     "title": "Döşeme Kodu ve SIMT Kitaplığı Çağrılarını NVIDIA CUDA Döşeme ile Tek Çekirdekte Birleştirin | NVIDIA Teknik Blogu",
-     "title_original": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile | NVIDIA Technical Blog",
+     "title": "Teknoloji Vadeli İşlemleri Antropik Patlamanın Ardından OpenAI Haberleriyle Düşüşte",
+     "title_original": "Tech Futures Tumble On OpenAI News After Anthropic Breakout",
      "summary": "",
-     "source": "NVIDIA Developer",
+     "source": "Investor's Business Daily",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUEJ6SjJOS0x6NHJKcW9wd204SmpWbmRTVXlZSFl1QVVFazI4TnFCUS15WDkzUV9lT2RVMlZkTENDUnhGLUIwZHIta1UwWk1fdS1mbnNsVzVRLUpZeW03TV9GUWt3dVRaeTQ2Q0w4UkZkTlNTSWR4T21GWmc1WUNORTBQbklxN001M1E4X2puVDBkM3M2NkRfbnJvUlJHalZ0a05PMlZVZm1BWDZhX2ZyMQ?oc=5",
-     "published": "2026-12-03T18:02:17+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU1djc1N2anpXOG1JNWRRbUdWYzBMU2RwVjloRTA2VDZKSldEeFVVblVOVTZyS1hfS2xoelk4QjZsRGg3S3NOVnFRc1lRdS1WcWtkZHFaaGc3QlFYZjczYUV2MHNxbUt0OHZDa2lUQmx5ak9yUEp1TEFEanNhVkRRSk9WSkZXcFJaWV9pX1VQdjQxUWZMX0wtcDRSeGxKcnJGZExJUkVxbE9aOXU5aHJuNFZaaU4xcXM5UWYtV3JyMVpPWU4yeUtRWDhjZ18zQV9WdFg0R3RjSElhbzhi?oc=5",
+     "published": "2026-12-04T04:08:00+00:00"
     },
     {
-     "title": "Siber güvenlik korkuları arttıkça insan hisseleri yeni bir zirveye ulaşıyor",
-     "title_original": "Anthropic shares reach a new high as cybersecurity fears spike",
+     "title": "Trump, Nvidia CEO'su Jensen Huang'ın arkasında - şimdilik",
+     "title_original": "Trump has Nvidia CEO Jensen Huang’s back — for now",
      "summary": "",
-     "source": "MarketWatch",
+     "source": "The Washington Post",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzA5blB4aUtVNG0tcEJjbEZ0a3NWUERTdEY0dHdzNEtNb2plNlBRcXJPa2U4RzhzeW02b1J0VERadWdJcWR6ZEgzSTJaZ2NSbm1QUTFHMWtweC1Zd19WMWhJenQ2NEdtdjhqd0pFMG1KeHZaYk41TTl1cWlCMmUtZnd0N0puNDR5dDZKdU1wakZIemJXeGpYektsOWJzLUxZTTRjYURYV2s?oc=5",
-     "published": "2026-12-03T18:01:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXVuRnZrZkNnVkhqb2tZcmc5eXM0NEJ4U21HTzE1VENjdmotY0V3SmgxaWxPUXpSQVh0QVcyOExpcHRmNkU1LUc2WjdMdVdZWkdQZWZ1eUI1ZC1ub1BRSHhld1FMbmp4UlFraTZ1MjJ2VFhOaXBxTUlZdzU1M013aV9uUlIwcFllTWlUcktBVk5ZeUlZSG01ZjNmR1V4bWYtSURsbUFNbnRUdw?oc=5",
+     "published": "2026-12-04T04:06:45+00:00"
+    },
+    {
+     "title": "Yatırımcıların Nvidia Tanıklığını Tartmasıyla Asya Hisse Senetleri Düşüyor",
+     "title_original": "Asian Stocks Fall as Investors Weigh Nvidia Testimony",
+     "summary": "",
+     "source": "WSJ",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
+     "published": "2026-12-04T03:28:00+00:00"
+    },
+    {
+     "title": "Nvidia avukatı, Çinli teknoloji devlerinin ABD hükümetine planlanan çip satışı korkulukları hakkında geri bildirimde bulunduğunu söyledi",
+     "title_original": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONElxajVGUFNITVIyUWQ1OU1keDlGMjZEY0dGa09sNVJ2LUd6b2gySDh3UWpDZVFmYjlqbGxtSzhrR0FaWDcwd2lnZllfMzMtc244MDZXMm8zS3ZWQjVILXdoRXhNSWdkWlZteVAzUEFzTS1MUzh6b2JQYklydGx5MXpBaUZLUXdsQkZETnMwaUpHQTVXWEpqcnh2Njl4dVhNYjJRRmtwd0hMUTRRM3hSS0Z2aWJVekNsbDBtTEx0ZUcwajBKZDdyV2plWlo?oc=5",
+     "published": "2026-12-04T03:25:43+00:00"
+    },
+    {
+     "title": "OpenAI Geliri Duruyor mu? WSJ Raporu Yapay Zeka Korkularını Yeniden Canlandırıyor",
+     "title_original": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
+     "summary": "",
+     "source": "Investor's Business Daily",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
+     "published": "2026-12-04T03:20:00+00:00"
     }
    ]
   }
