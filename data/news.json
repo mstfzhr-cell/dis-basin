@@ -1,99 +1,104 @@
 {
- "updated": "2026-12-06T17:43:25.954003+00:00",
+ "updated": "2026-12-07T06:08:57.577955+00:00",
  "sections": [
   {
    "id": "turkiye",
    "name": "Türkiye",
    "items": [
     {
-     "title": "Suriye'nin Halep kenti, Türkiye'nin elektrik şebekesinden 500 MW'a kadar elektrik alacak",
-     "title_original": "Syria's Aleppo to draw up to 500 MW of electricity from Turkish grid",
-     "summary": "",
-     "source": "Reuters",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlRuc2RpYmNvYml0enR6b3dQNjhqZ1dNZmdDQk1GNC1RSGFJUTQwMjA3bVg2RzJUX3R4VWZESTNXRXlNbFZhZDNrd1lTM2Ezd0xzRElNZlFtSUR1Y0dpakNNVlMxUW5XRXhSdG5vNjhDNzJhOU43Wl85T0M3VlJtNE5ZN2wzczRBdEdJc2l1aUVJRFJIZ25Mc1BNd0FDdUtGMmNzMWlGc3E?oc=5",
-     "published": "2026-12-06T10:53:25+00:00"
+     "title": "AB, Avrupa-Körfez ilişkilerinde 'yeni bir dönem' görüyor ve Türkiye, bölgesel güvenlik konusunda kendine güven çağrısında bulunuyor",
+     "title_original": "EU sees 'a new era' in Europe-Gulf relations and Turkey calls for regional security self-reliance",
+     "summary": "Doha Forumunda, bölgesel özgüvenin artırılması çağrıları, çatışmaların sona erdirilmesi çağrıları ve 2027'nin birkaç diplomatik atılım getirebileceği yönündeki uyarıların yanı sıra geldi.",
+     "source": "Euronews.com",
+     "also_in": [
+      "Euronews",
+      "Yahoo News Canada"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVExPSlpybFBkeW93djhjREtEUDFQLTdVVFJ3dHoteHN5Ylk3OEZJQjdPaTRTanYtSXBYcHZucnlGaGNPUXhzNFVENXJVaDJ2NEowbXE0VWtMcEhVS2xXNVhfUnZEd19BT0l2aEZVUE1udlcwb1dlNXlZMXBmVHloaHFwR1o3TUY5TTBLanNnS056czNlTjd6Z09YXzRyZFJrNXZUXzlRQ0lYX3k3WWFfR3pORDF4TnlqZGdmbjBMZy1NdmJn?oc=5",
+     "published": "2026-12-06T21:02:20+00:00"
     },
     {
-     "title": "Trump Erdoğan'a F-35'leri Vaat Etti ve MBS'yi İsrail İçin Bekletti",
-     "title_original": "Trump Promises Erdogan F-35s And Makes MBS Wait For Israel",
+     "title": "Türkiye, yeni KKTC hükümetiyle yakın koordinasyon sözü verdi",
+     "title_original": "Türkiye vows close coordination with new TRNC government",
      "summary": "",
-     "source": "https://houseofsaud.com/",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Yclhkc0lPQ1lONnAzSk5xR2JBN0o1VnVTRzlUamdGZkR5d1NUaEM0VF9CbGI5bEpFYVVYWnc5TGs5UmFiTDQxeEY5ajFZbGtnQmZuZTRNVHhQRDZIamFXWWR5bw?oc=5",
-     "published": "2026-12-06T17:04:20+00:00"
+     "source": "TRT World",
+     "also_in": [
+      "US Muslims"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NbjBRMmtVY1FVQkhRNXFEM3BTMzRGQWxrRE8zVXRMSFNEbUt6cU8zb1BWV0w5WWFOLWNSQUw1RTVEalZIWVZWNmFCa3RIYTB2dTZlcnFsV0k?oc=5",
+     "published": "2026-12-06T22:35:23+00:00"
     },
     {
-     "title": "Türkiye'nin Suriye'ye elektrik ihracatı 800 megavatı aştı",
-     "title_original": "Türkiye’s electricity exports to Syria exceed 800 megawatts",
+     "title": "F-35 Anlaşmazlığı Yaklaşırken Yunanistan ve Türkiye Diyaloğa Devam Ediyor",
+     "title_original": "Greece, Turkey Resume Dialogue as F-35 Dispute Looms",
      "summary": "",
-     "source": "AzerNews",
+     "source": "tovima.com",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DdFBxX09tLXBqbG1RZ0g0bTNTS2pnTUMyVHlTYThKLXVxb0E1eGtpcFd5T0E5UmxrOEpKR0YwQ0pmbnJyTk1oS3VpdlB6VGpEakVsUg?oc=5",
-     "published": "2026-12-06T16:42:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDFNSGFaRnFlaXZ4YWx0STBCRHpBWjA1NVhaeHZDcWRBeHdCNVIyRktrMl9MY1ZPcTlWamtlWTRacnhpdV9VWE9ibUROMzgwdDZRQ1l3UmlUTENzSXI0VFFmYnZLV3JrZjg3Z2Z4Uk1FRnVPWVd3T0JMZkZDY3VhZHVrcWlpOEYzcVNNOQ?oc=5",
+     "published": "2026-12-07T06:04:28+00:00"
     },
     {
-     "title": "İspanya ve Türkiye, Tallinn biletlerini kaptı",
-     "title_original": "Spain and Türkiye book their tickets to Tallinn",
+     "title": "Türkiye Halep'e 500 MW'a kadar elektrik sağlayacak",
+     "title_original": "Turkey to supply Aleppo with up to 500 MW of electricity",
      "summary": "",
-     "source": "Badminton Europe",
+     "source": "Middle East Online",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNME45RThiMjRaZjkwemEwMFUyLUxWTWZwSm40YXZMZVlpWUFsdnhyNHh0Rm12YUt4dDNzdmdHSnlzaXlMRldubXpNelFCcS1TX0dMc2VKTVp5SWlmUC1EVWgzcEVZUHJxb1REeWNqajhVZkxWeEZJdEtqTi1FQmd5WkV0XzFQYkVHSHc?oc=5",
-     "published": "2026-12-06T16:15:38+00:00"
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tU2JnSW5vZGpiNHBfTzZCZFpJMXRwTV9jYlBobUVaeElhdmFXSkYwQ3h3elZBRl9ZcHpGZmxkVXZfdVpzYWRkR1hDQ1BRWDFFbWs1aVh0Uk43alIwWS1qdXI1SnJoRkJtYWxnVHlVeU9pOHVCQ3VoMEVwdHhYQQ?oc=5",
+     "published": "2026-12-07T05:49:56+00:00"
     },
     {
-     "title": "Franchise: Taken (Türkiye)",
-     "title_original": "Franchise: Taken (Türkiye)",
+     "title": "Erdoğan’ın Otoriter Egemenlik İçin Kendi Kendini Engelleyen Arayışı",
+     "title_original": "Erdogan’s Self-Defeating Search for Authoritarian Sovereignty",
      "summary": "",
-     "source": "Box Office Mojo",
+     "source": "Asociación Almendrón",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRnlieFkzaVp2M2o3dGw5U0RvSlJ3bndsZVlMeEh6YktkOENXZDJTalI3aGNlQUpsTWtlRXM1Um5VS2RoVE1Zd2tHNFdXOFZuMVJuOVA3U0lIS1JpdWkxaFpvbzNmMXJNLVBLUmcwbkxHOHd5dGVqTmlCUjNsLXRjZmc3dGhsOHZiTUJZa3FzMkNxbFBzcHZURmNR?oc=5",
-     "published": "2026-12-06T15:49:52+00:00"
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbXVJMTRkOHhCeGxRSGpGbDkwMkpYQnpUVFFocHlMVkdrYXVUd29sMVJYUlJkUUFXMXh3M0ZsUi1FeFFvX19EdUJuUm1zcWZmYjNpbG51Q1hGWXpHZW5DbjJxVHo2SzB2Q0M5ZWlzZkllZzVtWlNKUlAyODdEVFdHVmVFcXgzbnhPd0xiTTJqZ05qd3R6NEEyY3J4Zw?oc=5",
+     "published": "2026-12-07T05:06:21+00:00"
     },
     {
-     "title": "Türkiye-Afrika Zirvesi'nde karşılıklı menfaat için yeni bir yol",
-     "title_original": "A renewed path for mutual benefit at the Turkey-Africa summit",
+     "title": "Demarine, Türkiye'de yem üretimi ve besin araştırmalarını bir araya getiriyor",
+     "title_original": "Demarine brings feed manufacturing and nutritional research together in Türkiye",
      "summary": "",
-     "source": "Atlantic Council",
+     "source": "Aquafeed.com",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSlFhTC1nSTZLV0lyQ2h1WkNaeV9FQXlVRzVoRDdOU01fazdKdXhhT3RCV1d3SXRkbWRpbFpUa09mUzNsOVZBMlFCeGNQOE4wSldJWTh0M29JQS1KckdCQ0JHMGxQa0ZETzJ3aUZJbmJjbEgzX21NaE01anBIRjhOQ05lQTd2TkJQWElRZWNDcVJ4YzRvaGJzdWJWZDUyTEl5a1E?oc=5",
-     "published": "2026-12-06T15:25:45+00:00"
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWWZQTTFVek1KTTNFeHFWYXVCQ3htbEVRSzdDcmhCc3FfN3pBU1FDMzQ4dk5oeDFjVzh3bnlmOF9DcE91eFUtdWJuVnJaQ3RtNGlNN19VWlVEb2VvZGZXNndDLTZtNW5OWFB3YnpGcFBDT3NwZS1BSEFuaFFUWnJSbThFZ21ibDVfQV83Zjd6MzJKb2xJa2JkZzdMbkZlZEE3TGdCUnFac0xxcnpqaDlFbUx5UzN4Uk15NzVfdlNQVXE5Y1V6U1YtLWVRcVA4Zw?oc=5",
+     "published": "2026-12-07T05:06:21+00:00"
     },
     {
-     "title": "SPONSORLU İÇERİK: Kendinizi Rahatlatıcı Yemeklerle Şımartın - Ev Yapımı Hindi Akşam Yemekleri ve Cody'nin Barbekü Özel Menüleri Cousin Basils'de Sizi Bekliyor!",
-     "title_original": "SPONSORED: Treat Yourself to Comfort Food—Homemade Turkey Dinners and Cody's BBQ Specials Await at Cousin Basils!",
+     "title": "Türkiye'nin Air Anka'sı ıslak kiralamalı B777 kapasitesini artırıyor",
+     "title_original": "Türkiye's Air Anka adds wet-leased B777 capacity",
      "summary": "",
-     "source": "exploreJefferson",
+     "source": "ch-aviation",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQaXhEMlg0RDhlSVRYVkJhcGJucF9lMzl0emluRk14dzg3VWxfZG82UjJ3eHVncWQ3X3BFbjJ0aVpJUFlQXzU0U2tIR2VISVA1VDQ0LV9fZVlSTnNjZjVNYTlNUmFfWTRHd3FuNV95N194OWxWYUtOWXdqVGJVdGdnNVhNM3g4SkNwNWVZci00QVYzYUkxaFQtMTlFdTgtTWhGbVpubXV3VkhTSHJfMkRBZEh3bVNMYWx1UVFkS1NiQnNjMkc0X0VobF9SSEFRdTZrOXU1ODNCNEtybmZuRjlyRnNPYjZoVWdfNGJkLXI2cXJDeWdELVFwQS11RUp5aXJOUDlTRg?oc=5",
-     "published": "2026-12-06T15:25:37+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2ROby1idnM0ell1Wko1RC1KeW1LSk9uRDZYeXJwQUk0QXFBS25fcVpzTV92UjFUb3BkNW5udjA4M2w1ZFpNZ1Q2dU11ejYzbTNrZEVnN2s2QTdoTkJEZzhucy1QTThZR2xCS0ZFX1lITHFzRlJnZkg5bUFINmtuVmVwMmtWbU1KMk1oNzNNSnE?oc=5",
+     "published": "2026-12-07T05:03:50+00:00"
     },
     {
-     "title": "Köpekler Hindi Yiyebilir mi?",
-     "title_original": "Can Dogs Eat Turkey?",
+     "title": "Türkiye - 7 Aralık'ta Dikkat Edilecek Faktörler",
+     "title_original": "Turkey - Factors to Watch on Dec 7",
      "summary": "",
-     "source": "Greater Milwaukee Today",
+     "source": "TradingView",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVXZ1Y24wdVZ0dWZhckx6U3RUSGViWnFUV3V3YjRUbGhMMXR6Q1dlbGJrLTROV1JoUTUzMVRhbC1KejZONU9TVU0zUllwVU9hNng3bWoxbWtGRi11MGVYdklMZElUM0xibnhNa1pPQmx0QVprVnRERk5KTHhXdFNSWk5SbFBaRFloVDF5V08ydS1Benh4OE1zOTBUbjIzdjdWWm1r?oc=5",
-     "published": "2026-12-06T15:22:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbEYwb2lNTXZMaUVsbmF1VlJELWlxclk5akZjbFhsQUNBRVIyaEZxQlRVd3ZkVGVSTVlQYndLVHh4VUNvczRDZWUxZjFiZGpPTnFOclN5N3c2YjB6VU5PeWpxenBMMGxqU2VGTk5ZRjdjVkIxbjhLOWtwU09PTm5DUGVOTGlIdHM5dnRtUVZRNVhTRENJXy1TNW1mRlhQbXRzZXFBUA?oc=5",
+     "published": "2026-12-07T04:32:00+00:00"
     },
     {
-     "title": "İsrail, Ukrayna ve Avrupa: Vladimir Putin ve Erdoğan'ın emperyal emelleriyle yüzleşmek",
-     "title_original": "Israel, Ukraine, and Europe: Confronting Vladimir Putin and Erdogan's imperial ambitions",
+     "title": "Veraset Sorunu Türkiye'yi Siyasi Bir Yol Ayrımına Getiriyor",
+     "title_original": "The Question of Succession Places Turkey at a Political Crossroads",
      "summary": "",
-     "source": "The Jerusalem Post",
+     "source": "RANE Worldview",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tZ0hTejV0MlZGUVV2R3RtVmpLd3BsZmMzYUtMUWhLMXhkMDZDeHZXelhKYnBhX2RMVWpXV1hEdFJYWVM0dVNoOVUzNjJtZkMtS0JWcFN1dw?oc=5",
-     "published": "2026-12-06T14:40:47+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcjd2eHJpVElZQmN0T1FoWk5iQU9iNU1PalhnekJsN2xoekhoaGlTQ2thSHRsVUhldW12ZWhQcVJjcWVjTGlUSWc2TWlYS3N3dEZSTHkzWU03X2J4c2dyeE5sQjZJNnRQZDBTd0Z2SGo3QWtHN1Vlc3JyOVVLOWFWQ1ZscTdOVUd1aXY5SHZHTUlpcHp5VFZMZlJUWUFhdjBuWmZkbU1KcTN5dFhBUXZxQ3dRdkNIbUJicENSRWpkNTdBVTloSnpBcHpIM3lVRTRGVFRDcUk3NjBlSlhVcnc?oc=5",
+     "published": "2026-12-07T04:01:00+00:00"
     },
     {
-     "title": "Türkiye, Pakistan'daki terör saldırısını şiddetle kınadı",
-     "title_original": "Türkiye strongly condemns terrorist attack in Pakistan",
+     "title": "Lily Transport, VA Boston Healthcare System'in Yıllık “Türkiye Drop Operasyonu”na Lojistik Sağlıyor",
+     "title_original": "Lily Transportation Provides Logistics for VA Boston Healthcare System’s Annual “Operation Turkey Drop”",
      "summary": "",
-     "source": "Anadolu Ajansı",
+     "source": "MonitorDaily",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcWE1U0ZPYUdJUWEzSWFBUVQxYXNscGV1UUpqazlKYXZURXJNV293TmMxQ1pXR3FmR1k0OUFtX210WjNFLVRIZHEyVEtpTzU2OS1OdFcwTzRVS2dYaVNrMVZoVnE3R3RvYmR5Wm9DQ0VCRlNzWVY2OHIwNWFYd1NwSmYyNmxra0M1ZV8xMzBXWlpGZ0NLa1Z5QUQ4UQ?oc=5",
-     "published": "2026-12-06T14:06:48+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORzcwWkhNb0Z6blJUR1hzbDhDT1FMdUtWc2trb0tWYnR0YWZrRjBjdnVTMk5IMmFMWWpOQWtOUFRMZUtOZ3RFUF9YUHppZnBrMXZTcTBVUXdHODBkY1lBY2ZqQW13b3FuSlB2ejNOVWZWVWpxb0FUNG5yOElRaXNjMDNqUzB4TmZCdDc1TXRoN2ctSVJYWkxXUk1YTENNR3JfNk14Z0VwcU5sTEh3UjljcnIweXJ5OGJnV1VyRlVaYXdkSm9ZT3lJM2pn?oc=5",
+     "published": "2026-12-07T03:28:05+00:00"
     }
    ]
   },
@@ -102,105 +107,106 @@
    "name": "Ekonomi",
    "items": [
     {
-     "title": "ABD Ordusu, Fort Hood saldırganı Nidal Hasan'ı kurşuna dizerek idam etti",
-     "title_original": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
-     "summary": "ABD ordusunun 1961'den bu yana gerçekleştirdiği ilk infaz olan bu olay, yıllarca süren bir hukuk mücadelesine konu olmuştu.",
-     "source": "Reuters",
+     "title": "Gadi Eisenkot yeni bir İsrail hükümeti kurduğunu söyledi",
+     "title_original": "Gadi Eisenkot says he’s formed a new Israeli government",
+     "summary": "İsrail muhalefeti zorlu koalisyon görüşmelerini tamamladı",
+     "source": "Financial Times",
      "also_in": [
-      "Al-Monitor",
+      "Al Jazeera",
       "BBC",
-      "Euronews",
-      "France 24"
+      "New York Times"
      ],
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
-     "published": "2026-12-06T13:37:50+00:00"
+     "link": "https://www.ft.com/content/9cf34871-3b7b-448b-a044-91ad3858f542?syn-25a6b1a6=1",
+     "published": "2026-12-07T05:00:00+00:00"
     },
     {
-     "title": "İsrail'de Eisenkot, Netanyahu dönemini sona erdirme girişiminde son tarihe doğru ilerliyor",
-     "title_original": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
-     "summary": "Başbakan Binyamin Netanyahu'yu görevden indirmek için mücadele eden İsrail'in eski Genelkurmay Başkanı Gadi Eisenkot, yeni bir hükümet kurmayı başardığını duyurmak veya bunu denemek için iki hafta daha süre istemek üzere Pazar gecesi sonuna kadar süreye sahip. FRANCE 24'ün Kudüs muhabiri Noga…",
-     "source": "Reuters",
-     "also_in": [
-      "Al-Monitor",
-      "France 24"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
-     "published": "2026-12-06T11:38:20+00:00"
-    },
-    {
-     "title": "OpenAI ve Anthropic, kriptografi saldırılarını önleme çabalarını hızlandırıyor",
-     "title_original": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+     "title": "ABD ordusu, başka bir Amerikan uçağının Hürmüz Boğazı yakınında ABD F-16 jetini düşürdüğünü açıkladı",
+     "title_original": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
      "summary": "",
      "source": "Reuters",
      "also_in": [
-      "Al Jazeera",
-      "CNBC"
+      "Al-Monitor"
      ],
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
-     "published": "2026-12-05T19:58:12+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
+     "published": "2026-12-07T02:28:09+00:00"
     },
     {
-     "title": "Le Pen, AB'ye \"yeni bir yön\" vermek için Meloni ile ittifak kurmak istiyor",
-     "title_original": "Le Pen seeks alliance with Meloni to give ‘new direction’ to EU",
-     "summary": "Fransa'da aşırı sağcı cumhurbaşkanı adayının önde giden ismi ve İtalya Başbakanı, yükselen muhafazakâr dalga karşısında ortak bir zemin bulmayı hedefliyor",
-     "source": "Financial Times",
-     "also_in": [],
-     "link": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1",
-     "published": "2026-12-06T17:25:18+00:00"
+     "title": "Aileler, kayıp MH370 uçağını arama çalışmalarına devam edildiğini söylüyor",
+     "title_original": "Search for missing MH370 plane resumes, families say",
+     "summary": "Malezya Havayolları jetinin 2014 yılında ortadan kaybolması, havacılık tarihindeki en büyük arama operasyonlarından birinin kıvılcımını ateşledi.",
+     "source": "Reuters",
+     "also_in": [
+      "BBC"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3lVbHBFTERjZTdaTWd2SUpTZ3BKcHVjbFVadmNkX083anhTUW5tci0zWHdZb1AxRUhGZjVmV3FXRklwNFRSVWU4aTZPZDZWOVlUSUxRTno5dnRwcC1Ma2lzbi1maDJGc3FIQUpXUk1Vd2x4dzFfMHA2amRSZTB3V0NIVFRpYWo1ZG10Qjc2aGp2NDR5TUVjemtiVQ?oc=5",
+     "published": "2026-12-07T02:21:04+00:00"
     },
     {
-     "title": "Senato Demokrat Parti lideri Schumer 2028'de görevden ayrılacak",
-     "title_original": "Senate Democratic leader Schumer to step down in 2028",
-     "summary": "New Yorklu siyasetçi, Kongre'de 45 yıl görev yaptı ve Donald Trump'ın başkanlığının son iki yılında partiye liderlik edecek.",
-     "source": "Financial Times",
-     "also_in": [],
-     "link": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
-     "published": "2026-12-06T17:10:06+00:00"
+     "title": "Tayvan Hisse Senetleri, Nvidia'nın Çip Sevkiyatını İncelemesiyle %5 Düştü",
+     "title_original": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+     "summary": "Taiex Endeksi Pazartesi günü Nvidia Corp.'un Tayvan'daki bazı ürün sevkiyatlarını ABD yasalarına uygunluk açısından yeniden değerlendirdiğini açıklamasının ardından düşüş yaşadı.",
+     "source": "Bloomberg",
+     "also_in": [
+      "Yahoo Finance"
+     ],
+     "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+     "published": "2026-12-07T01:31:08+00:00"
     },
     {
-     "title": "Burnham, bazı İngiliz yasalarını AB ile uyumlu hale getiren tasarıyı savunmaya hazırlanıyor",
-     "title_original": "Burnham prepares to defend bill that aligns some British laws with the EU",
-     "summary": "Muhafazakâr Parti lideri Kemi Badenoch ve Reform UK Partisi'nden Nigel Farage, Başbakan'ın \"açık çek\" yasasına karşı çıkacak.",
-     "source": "Financial Times",
-     "also_in": [],
-     "link": "https://www.ft.com/content/e45b174a-d65c-48ef-9316-b0dee27bd7ef?syn-25a6b1a6=1",
-     "published": "2026-12-06T16:59:54+00:00"
+     "title": "Bölge bakanı, Pakistan'daki altın madeni saldırısında devasa bombalı aracın kullanıldığını söyledi",
+     "title_original": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [
+      "Al-Monitor"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+     "published": "2026-12-07T01:28:11+00:00"
     },
     {
-     "title": "Wall Street 23 Saatlik İşleme Geçiyor",
-     "title_original": "Wall Street Moves to 23-Hour Trading",
-     "summary": "Bloomberg News hisse senedi muhabiri Yiqin Shen, Bloomberg This Weekend programının sunucuları Christina Ruffini ve Tim Stenovec'e katılarak, ABD hisse senedi işlemlerinin haftada beş gün günde 23 saate çıkarılması planını açıklıyor. Bu plan, uluslararası ve bireysel yatırımcılara Amerikan...",
+     "title": "DEDC CEO'su Badri, Dubai'nin Büyüme Hikayesini Anlatıyor (Video)",
+     "title_original": "DEDC CEO Badri on Dubai's Growth Story (Video)",
+     "summary": "",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/videos/2026-12-06/wall-street-moves-to-23-hour-trading-video",
-     "published": "2026-12-06T15:49:15+00:00"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-07/dedc-ceo-badri-on-dubai-s-growth-story-video",
+     "published": "2026-12-07T06:04:24+00:00"
     },
     {
-     "title": "Nvidia CEO'su Çin Konusunda İki Partinin de İncelemesiyle Karşı Karşıya",
-     "title_original": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
-     "summary": "Kuzey Dakota'dan Cumhuriyetçi Senatör Kevin Cramer, Bloomberg This Weekend programının sunucuları Christina Ruffini ve Tim Stenovec'in Bloomberg'den David Gura'ya yaptığı röportajda, Nvidia CEO'su Jensen Huang'ın Çin ve... ile olan bağları konusunda ciddi ulusal güvenlik endişeleri olduğunu söylüyor.",
+     "title": "Demokratlar ara seçim zaferinin ardından Avrupa'ya zeytin dalı uzattı",
+     "title_original": "Democrats extend olive branch to Europe after midterms victory",
+     "summary": "Bu bültende ayrıca: Avrupa'nın döngüsel ekonomisini şekillendirmeye yönelik yeni planlar",
+     "source": "Financial Times",
+     "also_in": [],
+     "link": "https://www.ft.com/content/5170504d-bc1f-4fd8-a5a9-403f7e410b1d?syn-25a6b1a6=1",
+     "published": "2026-12-07T06:00:05+00:00"
+    },
+    {
+     "title": "Eisenkot, Netanyahu'yu Devrmek İçin Koalisyon Kurabileceğini Söyledi",
+     "title_original": "Eisenkot Says He Can Form Coalition to Topple Netanyahu",
+     "summary": "İsrailli Gadi Eisenkot, yeni bir yönetim kurmak için yeterli koalisyon ortağını temin ettiğini ancak yetkilerini güçlendirmeye yönelik çabaların yetersiz kaldığını ve hükümeti yönetmek için Arap partilerinin dış desteğine güvenmek zorunda kalabileceğini söyledi. Bloomberg'den Dan Williams, yatırım oylamasının…",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video",
-     "published": "2026-12-06T15:41:01+00:00"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-07/eisenkot-says-he-can-form-coalition-to-topple-netanyahu-video",
+     "published": "2026-12-07T05:51:42+00:00"
     },
     {
-     "title": "Noel Takvimleri Bir Bayram Dönemi Altın Madeni Hâline Geldi",
-     "title_original": "Advent Calendars Have Become a Holiday Gold Mine",
-     "summary": "Bloomberg'den Felix Salmon, Bloomberg This Weekend programının sunucuları Christina Ruffini ve Lisa Mateo'ya katılarak Noel takvimlerinin Alman dini bir gelenekten nasıl evrilerek hem yetişkinlere hem de çocuklara yönelik kârlı bir yılbaşı işine dönüştüğünü inceliyor. Lüks markaların, güzellik ürünlerinin...",
-     "source": "Bloomberg",
+     "title": "Wall Street 23 saatlik işlemlere başlıyor",
+     "title_original": "Wall Street begins 23-hour trading",
+     "summary": "ABD borsalarında faaliyet başlangıcı Asya sabahına doğru ilerliyor",
+     "source": "Financial Times",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/videos/2026-12-06/advent-calendars-have-become-a-holiday-gold-mine-video",
-     "published": "2026-12-06T15:22:50+00:00"
+     "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+     "published": "2026-12-07T05:44:12+00:00"
     },
     {
-     "title": "Yapay zekâ, işleri ortadan kaldırmasa bile işgücü piyasasını değiştiriyor",
-     "title_original": "AI is changing the labor market — even if it’s not killing jobs",
-     "summary": "Yapay zekâ ABD'de kitlesel iş kayıplarına neden olmamıştır, ancak veriler işe alım, iş arama ve çalışanların zamanlarını nasıl geçirdiklerini değiştirdiğini göstermektedir.",
-     "source": "CNBC",
+     "title": "Borsanın değerlenmesi imkansız hale geldi",
+     "title_original": "The stock market has become impossible to value",
+     "summary": "Artan kazançlar olağan göstergeleri karıştırıyor",
+     "source": "The Economist",
      "also_in": [],
-     "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-     "published": "2026-12-06T15:06:45+00:00"
+     "link": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+     "published": "2026-12-06T18:19:02+00:00"
     }
    ]
   },
@@ -209,54 +215,20 @@
    "name": "Siyaset",
    "items": [
     {
-     "title": "İsrail'in saldırısında Hamas'ın askeri lideri ve 3 kişi daha Gazze'de öldürüldü",
-     "title_original": "Israeli strike kills Hamas’ military chief and 3 others in Gaza",
-     "summary": "Nafez Sabih, Gazze'deki savaşın Ekim 2023'te başlamasından bu yana Hamas'ın askeri kanadının öldürülen beşinci lideriydi.",
-     "source": "AP News",
+     "title": "ABD ordusu, Hürmüz yakınlarında düşen savaş uçağının 'dost ateşi' olayı olduğunu söyledi",
+     "title_original": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+     "summary": "F-16 savaş uçağının yanlışlıkla başka bir ABD uçağı tarafından hedef alınması üzerine pilot, drone botu tarafından kurtarıldı.",
+     "source": "BBC",
      "also_in": [
-      "Al-Monitor",
-      "Politico Europe"
+      "Euronews"
      ],
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5",
-     "published": "2026-12-06T14:43:00+00:00"
+     "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-07T00:45:21+00:00"
     },
     {
-     "title": "İsrail'de Eisenkot, Süre Dolmak Üzereyken Hükümet Kurma Çabalarını Hızlandırıyor",
-     "title_original": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
-     "summary": "Binyamin Netanyahu'nun baş rakibi Gadi Eisenkot'un yeni hükümeti açıklamak için gece yarısına kadar süresi var. Ancak Cumhurbaşkanı'ndan daha fazla süre talep edebilir.",
-     "source": "New York Times",
-     "also_in": [
-      "France 24"
-     ],
-     "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-     "published": "2026-12-06T15:05:08+00:00"
-    },
-    {
-     "title": "Eisenkot'un yeni bir İsrail hükümeti kurmak ve Netanyahu'yu görevden almak için gece yarısına kadar süresi var",
-     "title_original": "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu",
-     "summary": "İsrail muhalefet lideri Gadi Eisenkot, İsrail tarihinin en uzun süre görev yapan başbakanı Binyamin Netanyahu'nun elinden iktidarı almak istiyorsa bir koalisyon hükümeti kurmak için gece yarısına kadar süresi var.",
-     "source": "AP News",
-     "also_in": [
-      "France 24"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-     "published": "2026-12-06T13:41:00+00:00"
-    },
-    {
-     "title": "Gelişmekte Olan Piyasalardaki Yatırımcılar Dolardan Daha Az Korkuyor",
-     "title_original": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
-     "summary": "Doların yükselmesi ve ABD Merkez Bankası'nın faiz oranlarını daha da artıracağına dair beklentiler normalde yatırımcıları gelişmekte olan piyasalardan kaçmaya iter. Bu sefer yerlerinde kalıyorlar.",
-     "source": "Bloomberg.com",
-     "also_in": [
-      "Bloomberg"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmUtcktDZTF3TFVUTnhYSEFDMm9ibGpvV1lsOTZjTXdZaGtUSVE4NGpsZTZoUmdJU1JMRlJLVFl5alhiZTZyS0VIcWt4Y2YxdUhVLUlrbFN1YkVqSWM4MklZbkl4amRqUGh4YXp3bDB1NDFyN2FpcmZvYW1wTEVkcDlaWU9zZm9VbFhfemgyNmtlVDVsVmtDeWpoZWo1SnV5R0cyb3l5OUdxaGhBOE1WcnlmNWc?oc=5",
-     "published": "2026-12-06T13:30:00+00:00"
-    },
-    {
-     "title": "Avustralya'nın doğusunda bir sörfçü köpekbalığı saldırısında hayatını kaybetti",
+     "title": "Sörfçü Avustralya'nın doğusunda köpekbalığı saldırısında öldü",
      "title_original": "Surfer dies in shark attack in eastern Australia",
-     "summary": "Yerel basında çıkan haberlere göre polis, sörfçünün 22 yaşındaki Phillip Davies olduğunu tespit etti.",
+     "summary": "Polis sörfçünün 22 yaşındaki Phillip Davies olduğunu tespit etti.",
      "source": "BBC",
      "also_in": [
       "AP News"
@@ -265,55 +237,76 @@
      "published": "2026-12-06T13:24:41+00:00"
     },
     {
-     "title": "İsrail ordusu, Gazze'deki saldırıda Hamas'ın silahlı kanadının liderini öldürdü",
-     "title_original": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
-     "summary": "İsrail ordusu Pazar günü yaptığı açıklamada, Hamas'ın silahlı kanadının başı Nafez Sbeih'i Gazze şehrine düzenlenen gece hava saldırısında öldürdüğünü söyledi. Militan grup da bu saldırıda üç komutanının öldürüldüğünü belirtti.",
-     "source": "Al-Monitor",
-     "also_in": [
-      "France 24"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXFQM2J4Sl9HQkxUOXhPc1h1Vk9HM0ROcHpxY1daVXg4em9ybWYybkVSN0N5aVhIclVETDhTTUJwcy1rdVdFNWJNT3VVQ1Z2Ni1jdjUydVllZ3duVjM4SnVQU3U1aW16NzZraEktOHFPQU1uczRwejlmVzVPa2p0SGJ5MER3akl6Y21BVi1aekZVNWI0NHdLY0Q3ckE3amI0bEYyYw?oc=5",
-     "published": "2026-12-06T15:50:21+00:00"
+     "title": "Zelensky İngiltere ziyaretinde 'Rusya İngiltere'den nefret ediyor' uyarısında bulundu",
+     "title_original": "'Russia hates the UK', Zelensky warns during UK visit",
+     "summary": "Ukrayna cumhurbaşkanı, Rusya'nın İngiltere'ye, özellikle de finans merkezi Londra'ya yönelik hibrit saldırılarını artıracağını söyledi.",
+     "source": "BBC",
+     "also_in": [],
+     "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-07T05:49:18+00:00"
     },
     {
-     "title": "Pakistan, 8 rehinenin öldürüldüğü maden kampı saldırısının ardından tüm saldırganların öldüğünü açıkladı",
-     "title_original": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages",
-     "summary": "Hükûmet cumartesi günü yaptığı açıklamada, Pakistan'ın güneybatısındaki Belucistan eyaletinde militanların bir bakır ve altın madeni kampına düzenlediği saldırıda öldürülen sekiz rehine arasında bir Avustralyalı ve iki Güney Afrikalının da bulunduğunu bildirdi. Yedi saldırganın tamamı ve bir Pakistan askeri de öldürüldü...",
-     "source": "AP News",
-     "also_in": [
-      "France 24"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5",
-     "published": "2026-12-05T23:48:00+00:00"
+     "title": "Ukrayna’nın İradesini Kırmak",
+     "title_original": "Breaking Ukraine’s Will",
+     "summary": "Bir zamanlar nispeten güvenli olan Kiev ve diğer büyük şehirler, durmuş Rus kuvvetleri sivillerin moralini bozmaya ve ülke ekonomisini parçalamaya çalışırken darbe alıyor.",
+     "source": "New York Times",
+     "also_in": [],
+     "link": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
+     "published": "2026-12-07T05:46:06+00:00"
     },
     {
-     "title": "Hindi çığ etkisi: Fayetteville'de tek bir telefonla yüzlerce kişiye yardım edildi",
-     "title_original": "The turkey snowball effect: one call, hundreds helped in Fayetteville",
+     "title": "Hindistan'ın Eşitsizliğin Tarihini Test Etmek İçin Parlamentodaki Kadınlara Kotası",
+     "title_original": "India’s Quota for Women in Parliament to Test History of Inequality",
+     "summary": "Yeni yasa kadınlara parlamentoda üçte bir sandalye vaat ediyor ancak uzun süredir devam eden cinsiyet ayrımcılığı ve cinsel şiddet daha büyük zorluklar yaratıyor.",
+     "source": "New York Times",
+     "also_in": [],
+     "link": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
+     "published": "2026-12-07T05:44:18+00:00"
+    },
+    {
+     "title": "Çin, ABD'li subayların baktığı en büyük hava fuarında gizli savaşçıları ve dronları sergiliyor",
+     "title_original": "China showcases stealth fighters, drones at biggest air show as US officers look on",
      "summary": "",
-     "source": "Rock Hill Herald",
-     "also_in": [
-      "Greensboro News and Record"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYThpTGp5eG1WXzF5b0ZUSURmY09CLVM5X2RnTy0wdDRhR240M1FkUmxZMmRxcWJmVHY2b3lYd21mNUJVZ0ZzMW1GRXJOc2ZSSnlPMHNYbTcySzZzMVNLaUhyYmdLdDlhdXpkSmxJbGNRMHhvTnRWN0twajlVS3VZSVhR?oc=5",
-     "published": "2026-12-06T10:08:00+00:00"
+     "source": "Reuters",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWlCZ19pMjZJRGJqOGQwWjRNQTZBVXBnLURLMWwzcVF3QV95SHpKWVE1b05SQlJ6VENjY1BaaE0xdjVIQllZZjREQkYtcWNRVWNsVXUwNUxhWVh2OWJLN2dVTTJ6dHpXMWlLempLQ3ZpVXdrN3FLVTQ0V2FYM1oyWGtYNHVqU3FfNUNHLVJJU2pmRGQ1MnUzVVBQcFBmYzJDcVV4NGdValhzelhiUFI2V0Y4UTNnMDZGMHFFM1dudGF1MjQ?oc=5",
+     "published": "2026-12-07T05:40:16+00:00"
     },
     {
-     "title": "Fransa'nın cumhurbaşkanı adayı Le Pen, İtalya'dan Meloni ile birlikte sağcı festivalde yer aldı",
-     "title_original": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-     "summary": "Fransız aşırı sağ lider Marine Le Pen, kendisini yıllık siyasi etkinlikte tanıtan İtalyan cumhurbaşkanının bir zamanlar müttefikiydi.",
-     "source": "BBC",
+     "title": "Evcil Hayvan İstiyorsunuz Ama Yeriniz veya Paranız Yok mu? Çin'in Bunun İçin Bir Kiralama Uygulaması Var.",
+     "title_original": "Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.",
+     "summary": "Düşük gelirler ve küçük evler nedeniyle evcil hayvan sahibi olmaktan mahrum bırakılan gençler, bir yabancının köpeğini gezdirme, kedi bakıcılığı yapma ve hatta bir midilliyle ilgilenme şansı için para ödüyor.",
+     "source": "New York Times",
      "also_in": [],
-     "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-06T17:18:09+00:00"
+     "link": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
+     "published": "2026-12-07T05:04:36+00:00"
     },
     {
-     "title": "Yerel bir gruba göre Nijerya'daki platoda düzenlenen saldırılarda onlarca kişi öldürüldü",
-     "title_original": "Dozens killed in attacks in Nigerian plateau, local group says",
-     "summary": "Şiddet en az 11 köye yayılmış, evler yıkılmış ve sakinler evlerini terk etmek zorunda kalmıştır.",
-     "source": "BBC",
+     "title": "Fotoğraflarla Ortadoğu: Savaşların, kayıpların ve insan ruhunun dirilişinin olduğu bir yıl",
+     "title_original": "The Middle East in photos: A year of war, loss and the resilience of the human spirit",
+     "summary": "",
+     "source": "AP News",
      "also_in": [],
-     "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-06T17:18:08+00:00"
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNHRSNWJ2LUFyM3VBZDhhOVlIVjd5TjQwUDlwSm1xZ3k0czdUOUYxazJ6OXdIaFJOcTh6Q1JOS3AzcVVTclpxak5QeDJhaE9RUTdLd19MblN0NHZ4N1pHN09XbTVyQjRkc252RTFxZzhqQm1XVmJlZXJaOEVGQ2doN1JWcHRybUhXMlpNcGt2YVhuaktUWHhZT3pEMEtMNXdUMC1BQ092a2xVTXFVTUNjNXp5dEtvTmFDUV9tVTFOUQ?oc=5",
+     "published": "2026-12-07T05:03:00+00:00"
+    },
+    {
+     "title": "Esad'dan 2 yıl sonra Suriye birçok krizle karşı karşıya ve yavaş ilerliyor",
+     "title_original": "2 years after Assad, Syria faces multiple crises and slow progress",
+     "summary": "",
+     "source": "AP News",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUUVNQ3BWVWFad3JyeG44eXpjTklFSXRtRVVnU0ZZdG92dVZILWliQk9VU0F6WDBLNy1xQl8xaFlhYkFLQkhHeXNWdk9fR0FqZE5ERzJxQTd6OWNDNDhxS0tILU1ocVRnS2ZtVkJtbHZDM2dLc0x3U1N4OE56eGZmUUxHblBndm1CbmN5Mk5YOWFydEZSZGQ0UDJ3N1FEbE5QbGd2LTRmTXF5cEJjb3FmMXBvWmdWQQ?oc=5",
+     "published": "2026-12-07T05:00:00+00:00"
+    },
+    {
+     "title": "İkinci Dünya Savaşı'ndan hayatta kalan son iki Navajo Şifre Konuşmacısından biri olan Thomas Begay hayatını kaybetti",
+     "title_original": "Thomas Begay, one of the last two surviving Navajo Code Talkers from World War II, has died",
+     "summary": "",
+     "source": "AP News",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
+     "published": "2026-12-07T04:50:00+00:00"
     }
    ]
   },
@@ -322,96 +315,96 @@
    "name": "Teknoloji",
    "items": [
     {
-     "title": "Apple'ın Piyasa Değeri Açısından Nvidia'yı Geçmesinin Mümkün Olmadığını mı Düşünüyorsunuz? Nvidia Ağırlıklı Bu Vanguard ETF'sini Düşünün.",
-     "title_original": "Think Apple Had No Business Surpassing Nvidia in Market Cap? Consider This Nvidia-Heavy Vanguard ETF.",
+     "title": "Nvidia CEO'su Jensen Huang Kongre önünde ifade verdi",
+     "title_original": "Nvidia CEO Jensen Huang testifies before Congress",
      "summary": "",
-     "source": "Nasdaq",
+     "source": "The Verge",
      "also_in": [
-      "The Motley Fool"
+      "NBC News"
      ],
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2l3R2lDX2RwUVN2QXcxSWE3N2ZlT2U3Q2ZFblBQYk5WOHoxUmxycmhDQjM5ajBsX3lTQWZ6aUN3ZXpUdXdHWkRMWUtlQUxNTFRQMDdoY0JER0FFWDhSWkdxYnVuOEM5UUxoa0FTSVdGWDRaa21CT3BINld5RDR4bFJzVHo2M3hibXNQeHZFd0tFb1NqQnZfM201U2Fzakx1TGRmN3QzZ2d3NzNTdVhGdzFwUXEzbTZwakI0?oc=5",
-     "published": "2026-12-06T16:35:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+     "published": "2026-12-07T04:36:31+00:00"
     },
     {
-     "title": "FT'ye göre OpenAI ve Anthropic, Yapay Zekâ Modeli Hırsızlığı Riskiyle Karşı Karşıya",
-     "title_original": "OpenAI, Anthropic Face Risk of AI Model Theft, FT Says",
+     "title": "Nvidia'nın işleri gözden geçirmek için biraz daha zamana ihtiyacı var",
+     "title_original": "Nvidia needs a little more time to look things over",
      "summary": "",
-     "source": "The Defiant",
+     "source": "Morning Brew",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNXhwaHFrRWRUa1A5VEdwLUtwSDdrYnl5RTZ3TGg4NlZoVjVwOUtxSzRUMlFNSFc4LVlReUlQSGpOa05WWjR5OG93TFVGUG9tdmNNWHo3cHlqLVJLR25jMGU2aHcwRjNJaXNTNE1rMndGRkZldjNvNkNueXlESEQzWHU0UkdiWGdWRmdnNl9BVQ?oc=5",
-     "published": "2026-12-06T17:13:22+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUVNLTNEdTJuQWR0dXVZTndXVTJ1RVZZckNKX1ZlZmZKaFdON180RzZhWmFSaXFHTERMRENVODduTmZTZDVaTnh5RVlBWnBOb3djS0NseXRXZl9yOFgwNGJRYmdxOExWYXRNRjNUOXhzQ2dySGtkX1ItLXFBRk51d3owMDJrUkpGa2MzT3dfc3U?oc=5",
+     "published": "2026-12-07T06:01:00+00:00"
     },
     {
-     "title": "Blanche, Adalet Bakanlığı'nın Nvidia veya Jensen Huang'ın yasaları çiğnediğine dair hiçbir kanıtı olmadığını söylüyor",
-     "title_original": "DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says",
+     "title": "Harika, artık Nvidia'yı günün 23 saati izlemek zorundayız",
+     "title_original": "Great, now we have to watch Nvidia 23 hours a day",
      "summary": "",
-     "source": "The Washington Post",
+     "source": "Reuters",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa25NaFd2TDlFdGk4akpBbjRfRDFXeTIzZGwxT0lhQnA0VVFRb004OVA2TElocklVVUlWNy1vQlNTcXRlRERvZ29tckd3alhUdWMzajdURkhaLTFVeVYxeFBjTW01aWxQY09xbmYtbm5sT1Z2UUdDbVlhY3RlTTM2dmljTWl3M1NtUmZUaFg1ejJPOEtlVVRrS29pVm5yaktSMEVmalEycDEwaVYzdHk3WHpjVW1Tc3Q1ZW0zZS0zNA?oc=5",
-     "published": "2026-12-06T17:00:19+00:00"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pMVZfY29yYzNodGpEYXRVVF85TE52LXRSRURtdmVoVGpmNnotSXFJSzdtX3YweDdrZ0VLUG1mLUNvY1lURW5ZdUc4QzkyU2x5Ri15cVp1Q21ub3BUeGoyZWNxV0dqeHl3VVBtaVlJVEVubGc2QUR0R2IzdXJVc3M?oc=5",
+     "published": "2026-12-07T05:39:44+00:00"
     },
     {
-     "title": "\"İyi bir kurumsal vatandaş\": Blanche, Nvidia'nın soruşturma kapsamında olmadığını söylüyor",
-     "title_original": "‘Good corporate citizen’: Blanche says Nvidia not targeted by probes",
+     "title": "Nvidia Raporundan Önce 139 Dolardan Satın Alabilir Mi?",
+     "title_original": "Is Nvidia A Buy At $139 Before Its Report?",
      "summary": "",
-     "source": "MS NOW",
+     "source": "Trefis",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NdFdiTXdFbGZXQzdSek9vZ3F2RV9CSUdNQTF1RHZTNkNOWmJBbTlHbk5IRHpBSzFLWG85Qk1fNXotakVfQW9JS0U4Vl9WZkoyNEwzWkllWWxQeVNwV1NjYk9wc2FYZjFUeWVBdjNR?oc=5",
-     "published": "2026-12-06T16:54:57+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkcxeE9PUjNIUUdpNTdHZTkwQ3lVeE1CTTZWRndvOUJ3M1J3ajFIazFGenlwemlYVGotaUs5dEU5VG1VTnoyOExEZ3QtR1ozc2U4RkZfVWduXy0wZkJaMHcyTTkxV3NnTnZnUW9QeldWTWEteG1DUnVLV0oxUnZGZzBGdUN6TEItTkdaQVkta1dkWnoxNmFIbVVJQWd0V0JmZEtZ?oc=5",
+     "published": "2026-12-07T05:33:30+00:00"
     },
     {
-     "title": "Cumhuriyetçi Parti'li Kongre Üyeleri, Nvidia'nın Çin'e Çip İhracatı Konusunda Lutnick'e Cevap Vermesi İçin Baskıyı Artırıyor",
-     "title_original": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China",
-     "summary": "",
-     "source": "The New York Times",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkxrbmg4RkdadTdCemxNeDFxeFdmMXE2S3JCLXBhX3llQVBUb1lwNVI1Q2Y4NGZJR01QelJjWC1fTGlzNGRFdTNwRmVwYTVmRkFSeVJ5N2l6QmdHNVUwNWZHMGhCRl9Ka3J1cU1TMThwX2w0UHNwRGRVY1FpMy1kTkVUQ0I?oc=5",
-     "published": "2026-12-06T16:41:43+00:00"
-    },
-    {
-     "title": "Pangram CEO'su, yapay zekâ dedektörünün \"yanılmaz\" olduğunu \"iddia etmememiz\" gerektiğini söylüyor",
-     "title_original": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-     "summary": "Pangram CEO'su Max Spero bile, startup'ın yapay zekâ tespit aracını \"yanılmaz\" olarak görmenin bir hata olduğunu düşünüyor.",
-     "source": "TechCrunch",
-     "also_in": [],
-     "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-     "published": "2026-12-06T16:32:36+00:00"
-    },
-    {
-     "title": "Kriptografi Korkuları Artıyor, Ancak OpenAI ve Anthropic Yakın Vadede Bir Tehdit Görmüyor",
-     "title_original": "Cryptography Fears Mount, but OpenAI and Anthropic See No Immediate Threat",
+     "title": "3 Yapay Zeka Altyapı Hisse Senedi Perakende Yatırımcılar Nvidia Çin Baskısının Artmasını İzleyebilir",
+     "title_original": "3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows",
      "summary": "",
      "source": "Yahoo Finance",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPXzUzSVBuNmROSWVpSzZqWVJTZ1NKZGtoTkFNN0JPWU94cjk3UEFVR2c2OWRwUkMzd1BoOEdnbXRIcXY4WDRZMDlGNWVzV3h3Yjd0V0FLQTFMLTZnNy1ZUERKbkhMZ2NmaEIyY2MxREhDVm1QbVhJY0tpNUp0cUZoVHYzcTZRZklCNlVqaU9jclhUeWNOS2l1ZUVXUndyMXVHQ21STERqNF9WQQ?oc=5",
-     "published": "2026-12-06T16:26:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0pIMERaY1FTcFpXdmw1YUxnaGdrQnFDT2FNMEZoRDJXMTJpcE5qNXIxV0FRVXlOT2t6cGJ1NEQwd0ZYaThncUxnWkpkYXdnNGxNb01udEcwYmNKTzNLY25zNmNCOE9IMXJyRmd0U1lxb3c2WHBjdkVLdElZS0lKbHhlMUxYYURoSkh2WFozRTVhOTdGNHVta3VLbXMyZw?oc=5",
+     "published": "2026-12-07T05:17:00+00:00"
     },
     {
-     "title": "YouTube, yapay zekâ ile oluşturulan müziklerin gelirini kaldırıyor",
-     "title_original": "YouTube is demonetizing AI music",
-     "summary": "YouTube, platformlarında yapay zekâ tarafından üretilen müziklerin para kazanma özelliğini kaldırıyor. Bu hamle, Tidal ve Deezer gibi diğer müzik dinleme platformlarının tamamen yapay zekâ tarafından üretilen müziklerin çoğunu telif hakkı havuzlarından çıkarma yönünde adımlar atmasının ardından geldi. Ayrıca... için yeni bir benzerlik tespit aracı da piyasaya sürüyor.",
-     "source": "The Verge",
-     "also_in": [],
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-     "published": "2026-12-06T16:21:15+00:00"
-    },
-    {
-     "title": "Dow Jones Vadeli İşlemleri, Nvidia'nın Mali Tabloları Odak Noktasında Olacak Şekilde Bekleniyor. 23 Saatlik İşlem Dönemi Bu Gece Başlıyor.",
-     "title_original": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+     "title": "NVDA Vs. AMD: Bu Analist Neden Nvidia'nın AMD Üzerindeki Yapay Zeka Çipi Hakimiyetini Sürdürdüğünü Görüyor?",
+     "title_original": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
      "summary": "",
-     "source": "Investor's Business Daily",
+     "source": "Yahoo Finance",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
-     "published": "2026-12-06T16:14:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFNURGplNUxsV1NPVTdVS3h3WGEyMnlnLTRSRGxFYUl0cUJXZ1RsMG9kYzlZUHF6dmJ5VlhSUmVGQ0doRGdvUnJlOVhrYnRTRFRIUTFOWE5xNTR6UFRGTFBDbmxUYUc4bnFWN1J2UTRud0t3WjJQMGNudWFaNC03eTVFb19GeG1VZmZfMlA1OUZuQQ?oc=5",
+     "published": "2026-12-07T05:15:00+00:00"
     },
     {
-     "title": "Anthropic Para Basacak mı Yoksa Yakacak mı? Wall Street Bu Konuda Uzlaşamıyor.",
-     "title_original": "Will Anthropic Mint Cash or Torch It? Wall Street Can’t Agree.",
+     "title": "Nvidia Skandalı Masum Avrupalılarda Sürüyor",
+     "title_original": "The Nvidia Scandal Is Dragging in Innocent Europeans",
      "summary": "",
-     "source": "The Information",
+     "source": "Bloomberg",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjRPNjAwLUpoM0tvekZuYm1zaG9HNTU4UGhVYzZQdXNXbnVxY1BFSEFGYV9BMTBQSUJYQVFyakVpZGNRODc5YVRmMHMzWTR0dmtmclV3ZjZ5aEFiOU52T1BCMzFKc1czZGg3Yi16WWlQd1NwRGp1MEVVd0Z4c0ZzUTd2V016bmYxOVRLcmlCd242MGF5X1E?oc=5",
-     "published": "2026-12-06T16:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWGxMQ0ZFVUhad2YxV0N6a3JDQ2xpTjd4eE9URjg1Q2tvejZaMUlMYmxUR3BtRGlwbW9iRldhMnhCYWkxMFo4SFNsc0htdWl6Y21feU5pWkQya2Y3c0ZmOE1kUTZzZV8tYVQ1dlkwZ3RNOFNuOEpJbGN6bkRoOEMwTzZUVmc5N3F5SzdyN3ZFWk9lRUhOYThzbGp3elNHbmV0UVp0ZHJFNzRXbWZEWF9heWEzeUUyYkNpbGNZTQ?oc=5",
+     "published": "2026-12-07T05:00:00+00:00"
+    },
+    {
+     "title": "OpenAI ve Anthropic, Yapay Zeka Modellerinin NSA Şifreleme Uyarısının Arkasında Kusurlar Bulduğunu Söyledi",
+     "title_original": "OpenAI and Anthropic Say Their AI Models Found Flaws Behind NSA Encryption Warning",
+     "summary": "",
+     "source": "The SOFX Report",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdFJ6ZEwwUUx1bHhlMGpPd0FaRFZKTE8tVHVMdnFQTWZuMUlHS29OUVFlaTlTbXFzanJxSTlrMG9DMnNxODNwekNzTmtGbHlJRk45Qks0d19jRkp4eVB4NE9FMVJodWlQbXdWMUViamNiQUJvMUs0alFPQmlYUWRhNjFJUHZORDR3TklqQ2x2dDY0MTg4cGJONEpiU0VxRDh5Q0I5Tm53bw?oc=5",
+     "published": "2026-12-07T04:54:09+00:00"
+    },
+    {
+     "title": "Google, OpenAI ve Anthropic'in NSA'nın talebi üzerine yapay zeka şifreleme araştırmalarını dondurduğu bildirildi",
+     "title_original": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+     "summary": "",
+     "source": "CoinDesk",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc19DanRwS0VhUHRua3FUTEFxZ1c4Tnp3TEVNNEFIalN2TFZSVzRTd1lOdzlSZUpFSktEbVA2V2VncmtwMERuVUZWN0l5MzBxWmR6VTQtT2poQmNtYjZLUjZjdXFOaExYYkFUWVpKdU01ZHlnWVlxOEZkWHJoc1JveFU0NkM4d0Z6TUhmU3VjVFI0SXVqMjJ3aHhSd2dSR3ZneG9LQUNyNm5rTDBEV0ptbnp5Q3NJRWh5ZnNNOE9LcEZvOUhPV2o5OQ?oc=5",
+     "published": "2026-12-07T04:54:00+00:00"
+    },
+    {
+     "title": "Huang ifadesine göre Trump, Nvidia'nın Çin çip satışlarında %50 kesinti talep etti",
+     "title_original": "Trump demanded 50% cut of Nvidia China chip sales, Huang testifies",
+     "summary": "",
+     "source": "Korea JoongAng Daily",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVNIOHZwN3JIZ015emtoN3ZTaHVrN3lTNFY3eVhPclVvT1hiWDFuNUp6TnRUYzlYeEM4TnJtWk1VckFhN3NtbEpMbUdFck9wTFlZdzhpZzgwdWxmcVNXRXNzNGFrQ2NOWl8ydkJfMjdBZVhObTcwSmZPb05NVkIxdWIwNFlyaWFpN0RtOWFVbHRYTGQ4TGdUQ0F6UVBzVEVWdG9LQUNuWGN3ZnFpalFrdTEwWTI?oc=5",
+     "published": "2026-12-07T04:31:10+00:00"
     }
    ]
   }
