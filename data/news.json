@@ -1,103 +1,109 @@
 {
- "updated": "2026-12-14T18:15:48.118170+00:00",
+ "updated": "2026-12-15T06:35:18.072001+00:00",
  "sections": [
   {
    "id": "turkiye",
    "name": "Türkiye",
    "items": [
     {
-     "title": "Erdoğan, Florida'da başlayan G20 zirvesinde dünya liderleriyle bir araya geldi",
-     "title_original": "Erdogan joins world leaders as G20 summit kicks off in Florida",
+     "title": "Trump, Türkiye'nin Rus S-400 füze savunmasından kurtulmak için anlaşma yaptığını söyledi",
+     "title_original": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [
+      "Al-Monitor",
+      "WTVB"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk90b1hkNFowQkdCTHZrMmx0aEc0SWNMNGFoekhnYk1ZSTBWMjlDWlNEMDZXYngxREhIZTl4QURtRnEtYVBWTDQ0aE1RMzF5TkxiMkVLWUxNZHJ1a3RKdDNqcFVSVmsyZGFSSS1GUWxpbGhiUmR4X2dRMnZZYmk0UlcwNTk2RU90SjRhbVkwTWxMWS1uR2plbkh1MWUxd1hOaU1Db01ELWFpUmQ0b3l0MDctcHM?oc=5",
+     "published": "2026-12-15T04:34:07+00:00"
+    },
+    {
+     "title": "Trump, Türkiye'nin ABD'den F-35'leri Almak İçin S-400'leri Boşaltmayı Kabul Ettiğini Söyledi",
+     "title_original": "Trump Says Turkey Agreed to Offload S-400s to Get US F-35s",
+     "summary": "",
+     "source": "Bloomberg",
+     "also_in": [
+      "Al-Monitor",
+      "The Hill"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX0QyR2JlbHBma1N6VlZ3cC16V182RFpadzdNZGF6SkktYnlyWDlDcVNHWHA0bnp4VWJPV3hQX29yZVRjVTdFcXlrTFdlSTBBNHNrRnV3c3p2Wl9udnV4aXhWZXpaYWp1bzJKV3c4TDEwY1VWNG9OVFVadFg4NDZDSTh2QXVWZC1MZ3d2MHZYVE9TYXVwM2lTc29xWXgtMUVFSmNoN0JlN3hhTi1ZbGdUU19PSGkzRUFJUXpzeTY2NUdCZ1QyUU5vUTlKNA?oc=5",
+     "published": "2026-12-14T20:53:42+00:00"
+    },
+    {
+     "title": "Trump, Türkiye'nin Büyük miktarda F-35 Siparişi İstediğini Söyledi, Müzakereler Devam Ediyor",
+     "title_original": "Trump Says Turkey Wants Large Order of F‑35s, Negotiations Ongoing",
+     "summary": "",
+     "source": "Forth.News",
+     "also_in": [
+      "Al-Monitor"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iaGdXenhSWTFRbExRYjBEZXl4akpYZk9xWlNvakdqY2FiZ3ZZUEJUa3ZpZkt6ejRWLUlTZWw1YlNic2RDV1dLNm9zRmUyZTFNNDUzTzhES01rSGp0NDJRQ1h3?oc=5",
+     "published": "2026-12-15T02:59:55+00:00"
+    },
+    {
+     "title": "Erdoğan, Türkiye'nin F-35 programına dönüşü konusunda ABD ile diyalogda 'olumlu ilerleme'yi memnuniyetle karşıladı",
+     "title_original": "Erdogan welcomes 'positive progress' in dialogue with US on Türkiye's return to F-35 programme",
      "summary": "",
      "source": "TRT World",
      "also_in": [
-      "Hürriyet Daily News"
+      "Anadolu Ajansı"
      ],
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uWllIYkxDNTdGZFMzRmJDTnplTkJDYXBWbkVuWVN1R0x4cWN4dHEta29DRVBsZ3U1V0p1cVVGd010azBLRlMyZFJMejVmVk9BbW9pU0JwRUg?oc=5",
-     "published": "2026-12-14T16:45:27+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jWmRDY0NLN1ZzdFk1c05WbTMzTHZTQWZLcUV1QllmdmZLY29IWGc3NDg3d2J4aThPODhUenVwS3N2VjNwMnRsbUctd1RaRndLQmxfMVNqOGM?oc=5",
+     "published": "2026-12-14T23:35:38+00:00"
     },
     {
-     "title": "Cumhurbaşkanı Erdoğan ABD'deki G20 zirvesine katıldı",
-     "title_original": "Turkish President Erdogan attends G20 summit in US",
+     "title": "Türkiye Trump'tan F-35 Taahhüdünü Kazandı, Oracle Revenue Beats ve Daha Fazlası",
+     "title_original": "Turkey Wins F-35 Pledge From Trump, Oracle Revenue Beats, More",
      "summary": "",
-     "source": "A News",
-     "also_in": [
-      "Yeni Safak English"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGtzWDhaa2l0RmpfZ2MzcEJhT1lvVFFUNVZ5VEZkQnd6b2FPd2JKbXlGYzBlYktKUjFLQXNlQjBORlBhTzA3ZFlESHBUQ2F6TnBkeXdiNFUyNVhQNTJHeW82cU83WS1rYk9WeXZxZVZ4RkswYnVIQWhqNTN2bm05dFV1MDFYOWIwVnZDS1Z0OXpncWJLOE1F?oc=5",
-     "published": "2026-12-14T16:31:07+00:00"
-    },
-    {
-     "title": "Irak, iktidar için Türkiye'ye yönelmesine rağmen neden hala İran gazına ihtiyaç duyuyor?",
-     "title_original": "Why Iraq still needs Iranian gas despite turning to Turkey for power",
-     "summary": "",
-     "source": "Iran International",
+     "source": "Bloomberg",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00dUtSamF5NGNGNEt6X0NDZmgxNzE0RzFJN1R2R2ZsQTBBeWZmbDZlX2xYV005eG1nSloyV2M3MFhKdklFbms0Q1c0cVplYU5nb2c?oc=5",
-     "published": "2026-12-14T17:47:23+00:00"
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN1FjR1NsUzdHbDlfU3liSERfUy1NQ0tQVzJyaVp1dHA5UkUxb0N4Ry1XMDh4ajFzLTlyamYzd3FUTEhYSHBub3lOU0pNTFYxU19Db0p3TGRUMGEzWTlHM09kdGZxR3BUT3N1VEdMYVVhQW9tVjctX0FUM1BlZVRlSHIxazhGR0ZwS3NldkdrdGhtd09mbmV2b0I5VmNpb3BIUG50MjhRS2hwYWFV?oc=5",
+     "published": "2026-12-15T02:56:41+00:00"
     },
     {
-     "title": "Kazakistan ve Türkiye, ortak Türk mirasına ilişkin ortak film projeleri üzerinde çalışıyor",
-     "title_original": "Kazakhstan and Türkiye explore joint film projects on shared Turkic heritage",
+     "title": "Trump Türkiye'ye F-35 Satışının Sinyalini Verdi, Oracle Bulut Büyümesi Arttı, Daha Fazlası",
+     "title_original": "Trump Signals F-35 Sale to Turkey, Oracle Cloud Growth Surges, More",
      "summary": "",
-     "source": "Qazinform",
+     "source": "Bloomberg",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZHhXbkNSUDZUejZ6cGZrLXJYd01yQmZFelpTWnhBRVJUSGpJbHIwZk44R2N2V2tGWEVucjAtX1FoUGVrOEJFMkN2UWlzWm1YVlJFeXkwbWtyQ091RVhuWHN3M2cwNERwWFZ5dzBzOEpFSUVHWVdvUUZfc2FpenZyV0tyQnlUMVkyZ0dUVFJzam1vWkNlMHBBLVhFUkl3OUREemlmUXEycFdDRlQ0R1HSAa4BQVVfeXFMTXNObE53d3B1ZnFUYnVzVUE3YWxNaFZja2xIbVpxYk9pb2E5a1Q0Z29yRElrb3NnbXhlcE9xVk5kLWN0LV8ybUJrelNPcTFPUnlQYlp4TDlYS2dvWHhaWnlKeE9ZWW9MT1VqQTFTMFlrMi1wQmpoWlN3Rjc1Z2ZsUVR0UVpsdGJ4SW80UVNpV19kT1k0U3RSNDZCUnZyQ3BRaVBudmFyaGRZdmk2aTdB?oc=5",
-     "published": "2026-12-14T17:39:50+00:00"
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVAtU20tdVZZQ05SWTFHTXoybmItcUk4eEgzSl9vVDlCUEpCZFBMOTlvcmJFSW9rTmExcTRuTXc4V25aSnBpMmdNOFhpbV90QWxUbnlkRlUxQkN6S2YxbDEyWDBKX2hrQkc1WUluUVBCem8ydnF6azNLNDlEQllEUmtLUGlqVTZYdjZKMWRCOFBpLVdGTGFaby1Lb2N1ZHp3SzZjSjVUX190dmg3?oc=5",
+     "published": "2026-12-15T00:47:41+00:00"
     },
     {
-     "title": "Kasım ayında Türkiye'de 175 işçi öldü ve 2026'daki ölü sayısı 2025'in toplamını geçti",
-     "title_original": "175 workers die in Turkey in November, pushing 2026 death toll past 2025 total",
-     "summary": "",
-     "source": "Stockholm Center for Freedom",
+     "title": "Trump, Rusya'nın füze taahhüdünün ardından ABD'nin Türkiye'ye F-35 jetleri satma konusunda görüşmelerde bulunduğunu söyledi",
+     "title_original": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says",
+     "summary": "ABD Başkanı, G20 zirvesinde Recep Tayyip Erdoğan ile görüştükten sonra Ankara'nın S-400 füzelerinden vazgeçeceğini söyledi",
+     "source": "Financial Times",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWpBZkluaDRMbUtEYkRQdmZ2Z2NWdTQ1bUVrYkMzNk9rOFNkZ0xhR3hkdUx4NjF0OERxWlV5ZFVTaURURW54dy1McFE2WUNRZm1FZHY3T29SbkdtNmdIWTFmc2ZUWVQ4eENzZUEzbl9kaG9Nbi1rYTFvdkRmdW5HeTdoOVhhcldJTHp2TTNpQkhNT2ZwMEMxUDRReTNqMHMtckU1Nw?oc=5",
-     "published": "2026-12-14T17:29:47+00:00"
+     "link": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1",
+     "published": "2026-12-14T23:13:48+00:00"
     },
     {
-     "title": "FNSS PARS III 6×6 Nedir? Türkiye’nin Savaşta Kanıtlanmış PARS Sistemi Açıklandı",
-     "title_original": "What is the FNSS PARS III 6×6? Turkey’s Battle-Proven PARS System Explained",
+     "title": "Türkiye, Amerikan F-35'leri karşılığında Rus S-400'lerinden kurtulmayı kabul etti - Trump anlaşmaya varıldığını söyledi",
+     "title_original": "Turkey has agreed to get rid of Russian S-400s in exchange for American F-35s — Trump says a deal has been reached",
      "summary": "",
-     "source": "Envanter Medya",
+     "source": "Українські Національні Новини (УНН)",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN0ppQm5YSFNubndkQmFDWXNFS2xpbFJJU29jRUxlWnRZZ0FoMDVvZS1VYTk2V1MxQmtkXzYxeVRMcFJDeXQzdVcycGZRTF9OSExlWkhrTEI5ZUZmUVVZY1ZUU3RQdXVhUzFlTENWUTAwVUtFWG50NG15eVpwb1UtS0F2eWlHM0JGNW4zME02clhjRlN6SHZRd0tCX2Jnci1hdnAwb1Bn?oc=5",
-     "published": "2026-12-14T17:22:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObWFxZEh2OWo5SnBwM0FKMnlNZlBtQXpONHltMWFJZ3BSQnRTUVpMdDBhbUdwYmI2S0RxdXZEMUt2d2EwekF1RUhGVWxPQ243aU4xSkdnbVFtVUZNMEQ2Szl2dzlheXpKUWx3ckJHTDVRRzhDaURhZ2NnMFpqQ1Q5emZGT3VoSzhMYlZ2UWVmMFZqUnAzY3llbmJ4dXhTU0MxU1pUYlJ6aVMxYXFiTjhNUFo5Y0J2TWVQNC0xYl9YNFE1dnh0UjNVRV9Ld3d0MGRq0gHPAUFVX3lxTFB3c29OSmxxY2dqdWU5Mkx3MFBJR2l5QUFoUldobTB0WDhSMHJwNHBoakpnc04waW9rQlJxLW1tRDU1eUZ1SzZIdjE1S2ZicDdVQzd2T2VUTkh2QjY1LUVmMkRHVEUxQ1BhYW1GX2ZzVU9JVEtSZUo3VXI3QVNFdlVtNGlLZWdpUDRTSUhidzZNM2k2Zk44SlBQUFJ4R21IWGo1UXU5RVJac1RYOThBeWtOOWxXQkRmMmNQaEF0TXU3TEgza3BmMFdPNHhvMWpVOA?oc=5",
+     "published": "2026-12-15T05:47:50+00:00"
     },
     {
-     "title": "Trump G20'yi Sağında Xi ve Solunda Erdoğan ile Açıyor",
-     "title_original": "Trump Opens the G20 with Xi to his Right and Erdogan to his Left",
+     "title": "Trump, Rus füze sistemlerinden vazgeçmeyi kabul ettikten sonra Türkiye'nin F-35 alacağını söyledi",
+     "title_original": "Trump says Turkey to get F-35s after agreeing to ditch Russian missile systems",
      "summary": "",
-     "source": "tovima.com",
+     "source": "The National",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdTE0NF9OYUZwN1VvaXdrZGRaVngxclpheEZPa0RUa09JQkhPRDNOcXh4UHVsX28zTldnYWxYaTR4QkJaZmNvRWc4WXpUT3ctWllyR0piMkIwbWp4VUVpcDJQZ05HVFBqa2RlUjBOeU8zY1czRXhoWHNIRjJSZ3B2QlJtSWZjN3FBTkxfMTFFTkRvaW1wMzFwbW13?oc=5",
-     "published": "2026-12-14T17:01:19+00:00"
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObFB4NzNHM3ZmbzNENi0wdEU5TnFuN0w2WG9mbFNCbjI5OUplRHNvMmRDM3I4blFVZ0dpMXFqRFVVTlhoajd6cUFhVDVySUM3ZlVDNG1FZFcwNktGcm96UnBvR3VEc1FuNktybVZQTzJFaXZzdlljSGlTLTVBajVNOUtUcUstcGFTY1MtTHRVSWFtVl9aYUJmTm0wMG1FSFF5SHpFX25BOTExUEJablVYcVJJcnlhQWhSbE5hVTNyTGkyMnZqYnFmcVotczA?oc=5",
+     "published": "2026-12-15T05:37:30+00:00"
     },
     {
-     "title": "Apple'ın Türkiye'den ihracatı %6,5 artışla 143,3 milyon dolara yükseldi",
-     "title_original": "Apple exports from Türkiye rise 6.5% to US$143.3 million",
+     "title": "Kameraya Yakalandı: Erdoğan İzlerken Trump G20'ye Başını Saldı, İnternet Patladı",
+     "title_original": "Caught On Camera: Trump Nods Off At G20 As Erdogan Watches, Internet Explodes",
      "summary": "",
-     "source": "FreshPlaza",
+     "source": "NDTV",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYTVwS2FvTWF6a0d2V01JalA3WEJ4R1pPRlVtNlgxODdmeW5RT0p5Tm5kbVJTeUJweW5iVmxieVFWdFFCV0N3UmdVbFpYODlibWtvVUdrQ2xoQkRRMG81MVFpSnZJanVDX0YwbHRrb3Z0MUlRTkZNTjA1cFd6WnJ6WEZncnNZa1BURWRDa0FDUmNQbGJTRGhiM0Y5OTJ2RzA4RTF6aldodUJ5UQ?oc=5",
-     "published": "2026-12-14T16:52:30+00:00"
-    },
-    {
-     "title": "Türkiye Nancy",
-     "title_original": "Nancy the Turkey",
-     "summary": "",
-     "source": "Daily Courier",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQkw2cm1ld0JhT25qNWdhajBlQjBPRGJBWFRqVHNDc2R6eWRYQUFzeTJybjdwdWdXVmlMQ0lVdE44Q0tma0pDTjctb0FQZ1I2ZnhNdnhyYllOeXdIZTc2OElBdXRiaUpNNjFBeDZ2UzJlWVU1em5rRWdFMEtVTGhIeElZUUlVOHhYMGprcFdRN1lLbEFkSm9wUUphSGNGZGVIUXoxUlFR?oc=5",
-     "published": "2026-12-14T16:37:00+00:00"
-    },
-    {
-     "title": "Trump, Erdoğan ve Xi ile birlikte Florida'daki G20 dünya liderleri zirvesini başlattı",
-     "title_original": "Trump kicks off G20 summit of world leaders in Florida alongside Erdogan, Xi",
-     "summary": "",
-     "source": "The Times of Israel",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSmpiclJMYzZlWU9XNW9HMU1TWEFTVDB0YTMwLWdISnVzMHV1NkZ6bUNLdWRGN25rYWtrOEVDZzBTUUl6c2lzOFdpRlE0N3BFdkRhMElxNUFLTHplRHNpbWlGSm1EZGNaQWw2cDdPLV82dmFlUXVRdGZXdVgxTkFyaXVoa0lpYkxCUXJ1R1dBS19uYWFsakY1QllWZ255ejBfSGZXZGdlTTVsemZtQ3Z6dzRyY3M5LUxPeFlMQkV3?oc=5",
-     "published": "2026-12-14T16:35:41+00:00"
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLVpLUXpQQUlUZHA0aFBwOXJ6M1J5T2ctbHB0aXFWMWI0am5oanZDN0c1dWdsdWNyU3ZSZVhqYm5sWnI0M0c5amlLTFlONGU1UVdYT2Y4SEJqWFc0V2t6NHI5QjVHdDJSdHI3ZkY4Z1RHTHZ1c3l2MzRDZUFIQVY2a3dFYV8zcmZPQkVsU0x2ZHptVzdIQXBkblZxNTNkclJ3ZWlXdDJCTHg5QTVROGJtOU9xWE1wUGPSAb8BQVVfeXFMUFRiSlZsSFVRb0NteUFXNnlET1lrc2RZWlR1TWF1eFBQdG5NbGNEZFgxZDBaVDFMSkxycGk5b2x0YVBrdk1QVjBqSTJzbndYNHB5cFFsOEhyRGhWYzcwRWM5ZWlNZ2Rxd2o5cTktZmJIVU5ILVE1ZnVhOHF1RnhONmtEMWdaVnFMbEtfSVBfWklYc0Q5YUl2Z0ZrZGlZblNiQUppYXc5UzFUbnhSZHRHUkhOWVh1SnBTLXpLTjB5Y28?oc=5",
+     "published": "2026-12-15T05:07:29+00:00"
     }
    ]
   },
@@ -106,102 +112,94 @@
    "name": "Ekonomi",
    "items": [
     {
-     "title": "Rapora göre Nijerya, Ukrayna'dan sonra dünyanın en ölümcül ülkesi",
-     "title_original": "Nigeria Is World’s Deadliest Country After Ukraine, Report Finds",
-     "summary": "Yeni analize göre Nijerya, savaştan zarar gören Ukrayna'dan sonra dünyanın en ölümcül ülkesi. David Malingha, Ocak ayındaki seçimler öncesinde güvenliğin nasıl merkezi bir konu haline geldiğini açıklıyor. (Kaynak: Bloomberg)",
-     "source": "Bloomberg",
-     "also_in": [
-      "BBC"
-     ],
-     "link": "https://www.bloomberg.com/news/videos/2026-12-14/nigeria-is-deadliest-country-after-ukraine-report-finds-video",
-     "published": "2026-12-14T17:17:02+00:00"
-    },
-    {
-     "title": "Dünya Liderleri G20 Zirvesi İçin Florida'da",
-     "title_original": "World Leaders Are in Florida for the G20 Summit",
-     "summary": "Donald Trump, Xi Jinping, Sanae Takaichi ve Narendra Modi'nin de aralarında bulunduğu liderler G20 için Florida'da bir araya geldi. (Kaynak: Bloomberg)",
-     "source": "Bloomberg",
-     "also_in": [
-      "Al-Monitor"
-     ],
-     "link": "https://www.bloomberg.com/news/videos/2026-12-14/world-leaders-are-in-florida-for-the-g20-summit-video",
-     "published": "2026-12-14T17:09:00+00:00"
-    },
-    {
-     "title": "İran, Hürmüz Boğazı'nda mayınları suçlayarak beş tankerin yandığını açıkladı",
-     "title_original": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
-     "summary": "",
-     "source": "Reuters",
-     "also_in": [
-      "Al-Monitor"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
-     "published": "2026-12-14T16:30:59+00:00"
-    },
-    {
-     "title": "İsrailli Eisenkot 7 Ekim saldırısıyla ilgili soruşturma başlattı",
-     "title_original": "Israel’s Eisenkot sets up inquiry into October 7 attack",
-     "summary": "Yeni hükümet, Netanyahu'nun yıllarca süren direnişinin ardından Hamas'ın saldırısından önce yaşanan güvenlik aksaklıklarıyla ilgili soruşturmayı sürdürüyor",
-     "source": "Financial Times",
-     "also_in": [
-      "BBC"
-     ],
-     "link": "https://www.ft.com/content/685f636a-68dd-4207-8f8d-432f89b419d0?syn-25a6b1a6=1",
-     "published": "2026-12-14T10:44:53+00:00"
-    },
-    {
-     "title": "Yapay zekanın yeniden yüzeye çıkmasından korktuğu için Wall St kazanımları siliyor; cips slayt",
-     "title_original": "Wall St erases gains as AI fears resurface; chips slide",
-     "summary": "",
-     "source": "Reuters",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-     "published": "2026-12-14T17:51:35+00:00"
-    },
-    {
-     "title": "Massachusetts'in önde gelen mahkemeleri Kalshi'nin tahmin pazarında spor bahislerine izin vermesini yasakladı",
-     "title_original": "Top Massachusetts court bars Kalshi from allowing sports bets on prediction market",
-     "summary": "",
-     "source": "Reuters",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOU5laFREcldmTEk5Rng0Vk1mX1JXMy10cWRzWHVlVzZ1bzhyYlVnQy1tSTZEQVBaTEVJcG9GUXVtejExNkNSTEVoei0teVlmcUpqb2ZZb1ZLcldvLW1zZS1NSXdjNnlRd3pfTFZETk1hbWllSk5YV1dQWXdnLWtlZGtia2FwR3YzOXNCeHZwenFaUDFHMlAxdkNudHkza2Q2Y2lZdUtNNU9FbEtQcFpSUC1QMUlHbEE?oc=5",
-     "published": "2026-12-14T17:49:53+00:00"
-    },
-    {
-     "title": "IMF, Zimbabve'nin Program Kapsamındaki Performansının Güçlü Olduğunu Söyledi",
-     "title_original": "IMF Says Zimbabwe’s Performance Under Program Has Been Strong",
-     "summary": "Uluslararası Para Fonu, Zimbabwe ile güney Afrika ülkesinin personel izleme programının üçüncü gözden geçirmesi konusunda anlaşmaya vardığını belirterek, performansının \"güçlü\" olduğunu kaydetti.",
+     "title": "Dünya Liderleri ve Teknoloji CEO'ları Mar-a-Lago'da G20 Yemeğine Katıldı",
+     "title_original": "World Leaders, Tech CEOs Attend G20 Dinner at Mar-a-Lago",
+     "summary": "Dünya liderleri ve teknoloji CEO'ları, Başkan Donald Trump'ın ev sahipliği yaptığı G20 yemeği için Pazartesi günü Mar-a-Lago'da bir araya geldi. Toplantıya katılanlar arasında Çin Devlet Başkanı Xi Jinping ve SpaceX CEO'su Elon Musk da vardı. (Kaynak: Bloomberg)",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/articles/2026-12-14/imf-says-zimbabwe-s-performance-under-program-has-been-strong",
-     "published": "2026-12-14T17:45:58+00:00"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-15/world-leaders-tech-ceos-attend-g20-dinner-at-mar-a-lago-video",
+     "published": "2026-12-15T06:29:19+00:00"
     },
     {
-     "title": "ABD borsaları \"Noel Baba rallisi\"nin azalmasıyla düştü",
-     "title_original": "US stocks sink as ‘Santa rally’ fades",
-     "summary": "Wall Street, 2026'nın son tam işlem haftasının başında erken kazanımlarını tersine çevirdi",
+     "title": "Mancini: ABD-Avrupa Ayrılığı Rusya Politikası Konusunda Genişleyebilir",
+     "title_original": "US-Europe Divide May Widen Over Russia Policy: Mancini",
+     "summary": "Dow Jones Küresel Risk Analizleri Danışmanlığı Başkanı Angela Mancini, ABD Rusya'nın lehine görünen kararlar alırken ABD ile Avrupa arasındaki görünürdeki uçurumun daha da büyüyebileceğini söylüyor. Mancini, yakın zamanda Xi Jinping ve Vladimir'in katıldığı üçlü zirveye işaret etti…",
+     "source": "Bloomberg",
+     "also_in": [],
+     "link": "https://www.bloomberg.com/news/videos/2026-12-15/us-europe-divide-may-widen-over-russia-policy-mancini-video",
+     "published": "2026-12-15T06:18:33+00:00"
+    },
+    {
+     "title": "Ziemba: G20 Devam Eden Savaşları Çözmek İçin Fazla Bir Şey Yapmıyor",
+     "title_original": "Ziemba: G20 Not Doing Much to Solve Ongoing Wars",
+     "summary": "Dünya liderleri G20 zirvesi için Miami'de toplandı ancak Ukrayna-Rusya çatışmasını veya İran savaşını sona erdirmeye yönelik somut bir çaba göstermediler. Ziemba Insights'ın kurucusu Rachel Ziemba, Bloomberg'den Abeer Abu Omar ile Horizons Ortadoğu ve Afrika hakkında konuştu:",
+     "source": "Bloomberg",
+     "also_in": [],
+     "link": "https://www.bloomberg.com/news/videos/2026-12-15/ziemba-g20-not-doing-much-to-solve-ongoing-wars-video",
+     "published": "2026-12-15T06:16:04+00:00"
+    },
+    {
+     "title": "FirstFT: State Street, UBS işletmeleri için fırsatları araştırıyor",
+     "title_original": "FirstFT: State Street explores deals for UBS businesses",
+     "summary": "Bugünkü bültende ayrıca: Putin'in G20'deki görünümü ve Dubai yatırımcılarının sıkıntıları",
      "source": "Financial Times",
      "also_in": [],
-     "link": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
-     "published": "2026-12-14T17:40:17+00:00"
+     "link": "https://www.ft.com/content/19ee0877-5519-4e18-8754-fd62da70e088?syn-25a6b1a6=1",
+     "published": "2026-12-15T05:31:38+00:00"
     },
     {
-     "title": "Burnham, AB ve Birleşik Krallık elektrik piyasalarını birbirine bağlamayı hedefliyor",
-     "title_original": "Burnham targets linking of EU and UK electricity markets",
-     "summary": "Başbakan daha yakın işbirliği için bir sonraki önceliklerin sinyalini verdi, ancak Brüksel ilerlemenin öğrenim ücreti anlaşmasına bağlı olduğunu söyledi",
+     "title": "Sırbistan'daki patlama Avrupa'nın mühimmat sıkıntısını artırıyor",
+     "title_original": "Serbia blast intensifies Europe’s ammunition shortage",
+     "summary": "Barič'teki silah fabrikası, Avrupa'da top mermileri, mayınlar ve saldırı dronları için kimyasallar üretebilen iki büyük tesisten biriydi",
      "source": "Financial Times",
      "also_in": [],
-     "link": "https://www.ft.com/content/929aca67-5a53-4a4e-bc45-3dff216b0421?syn-25a6b1a6=1",
-     "published": "2026-12-14T17:35:47+00:00"
+     "link": "https://www.ft.com/content/95e9dc76-f8d5-45ae-92b4-8e3656eda078?syn-25a6b1a6=1",
+     "published": "2026-12-15T05:00:28+00:00"
     },
     {
-     "title": "Lisa Cook duruşmasında son dakika açıklaması: Ona karşı DOJ davası yok",
-     "title_original": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-     "summary": "Adalet Bakanlığı'nın Pazartesi günü Lisa Cook'un duruşmasında olması planlanıyor. Ama ona karşı bir dava açmıyor.",
+     "title": "Westminster'ın yenileme tartışması kutsal olmayan bir karmaşa",
+     "title_original": "Westminster’s renovation debate is an unholy mess",
+     "summary": "Aşırı nostalji ve finansal bilgisizliğin birleşimi kimseyi tatmin etmiyor",
+     "source": "Financial Times",
+     "also_in": [],
+     "link": "https://www.ft.com/content/6bdd1028-e80d-47cd-80bb-2c6d2d996441?syn-25a6b1a6=1",
+     "published": "2026-12-15T05:00:28+00:00"
+    },
+    {
+     "title": "ÖZEL: Kaynaklar, Endonezya'nın sübvansiyon faturasının ısırması nedeniyle yakıt fiyatında yüzde 30'a varan artışa ağırlık vereceğini söylüyor",
+     "title_original": "EXCLUSIVE: Indonesia weighs fuel price hike of up to 30% as subsidy bill bites, sources say",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNEloc0xLVjJaU2ZDamZaSGtWNmJyaUktaHBUbDB3ci1MYWdPWW9HNVNpd2pWUERfYldjZFNmSHRGT1ZMcGV2TUZlb0lEbHhWenFqNldSSmQ5dEt4N2xLNDdoN25hczFOSmczbVJrTFVqSVFudEdBRjd6djhxT0hncWN0UmZLZHhjb0prU3ZoR1FiVmhQaDBEaDUwZFpLa3UxOW1rdk9NSU82bXUwYjFEV29CSVo1MnVWNU9oaURR?oc=5",
+     "published": "2026-12-15T04:46:15+00:00"
+    },
+    {
+     "title": "Rupi, ABD-Hindistan ticaret anlaşması üzerine iki haftanın en yüksek seviyesine ulaştı, akışlar destekleniyor",
+     "title_original": "Rupee hits two-week high on US-India trade deal, boost for flows in focus",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTkFiX0dLZTAzYWFSaWllaFRsMHRfRUlWTGoxRS1SYVJvSTRNVURrTTdHR293UUdyQUJVNzIzeG9zSm5GRXgzdnRVejdYQ0RPQjR3V0Ezbm55NGs1RGtPQVpzZ0JiSHBqYVFwOUpseHhRaUtabHFZbm9WZHdocmhBZFBXTjAyLUQwdWhBMXVTTGI1dTM5eklXTjNtVVljZmpjSmc?oc=5",
+     "published": "2026-12-15T04:31:12+00:00"
+    },
+    {
+     "title": "Asya hisseleri 3 haftanın en düşük seviyesinde, Oracle yapay zeka endişelerini gideremedi",
+     "title_original": "Asia stocks hit 3-week low, Oracle fails to soothe AI worries",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+     "published": "2026-12-15T04:17:46+00:00"
+    },
+    {
+     "title": "Temel ekonomik göstergeler hayal kırıklığı yaratırken Çin ekonomisi Kasım ayında zayıflığın devam ettiğini gösteriyor",
+     "title_original": "China's economy shows continued weakness in November as key economic indicators disappoint",
+     "summary": "Dünyanın ikinci büyük ekonomisinde temel ekonomik göstergelerin beklenenden daha kötü gitmesiyle Çin'deki yatırımlardaki düşüş Kasım ayında da devam etti.",
      "source": "CNBC",
      "also_in": [],
-     "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-     "published": "2026-12-14T14:21:00+00:00"
+     "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+     "published": "2026-12-15T03:30:00+00:00"
     }
    ]
   },
@@ -210,38 +208,71 @@
    "name": "Siyaset",
    "items": [
     {
-     "title": "Yeni İsrail hükümeti 7 Ekim başarısızlıklarına ilişkin devlet soruşturmasını onayladı",
-     "title_original": "New Israel govt approves state inquiry into October 7 failures",
-     "summary": "Soruşturmanın 2023 saldırısından önceki yıllardaki karar alma süreçlerine odaklanması bekleniyor.",
-     "source": "Al-Monitor",
+     "title": "Yargıç, eski FBI patronu James Comey'e karşı gizli sızıntı davasını iptal etti",
+     "title_original": "Judge throws out classified leak case against former FBI boss James Comey",
+     "summary": "Ceza davası, Adalet Bakanlığı'nın Trump'ın önde gelen eleştirmenlerinden Comey'e karşı açtığı üçüncü dava oldu. Başkan yeniden doldurulacağını söylüyor.",
+     "source": "BBC",
      "also_in": [
-      "Al Jazeera",
-      "Euronews"
+      "AP News",
+      "Al Jazeera"
      ],
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORWpOZmFucm1sT3lPazF0aTVvQzVHbE9VaHpYQ0VzNXpLSFlNTm1lNGEwSEdCb0txMHpBaHlta1lUUi1OYzFBNHdtald5LVJRZTBKNHd4ZGdmM0FBUlJIZnh5R2pvd2FuWXVydmFOZWdmODhSeWNOU3ZhbmJFTGlGd0hkOFNvS1oxYThFMnhHb0ZWNWRHMUo1bm1UekFqM1RHbzB3ag?oc=5",
-     "published": "2026-12-14T09:11:27+00:00"
+     "link": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-15T02:06:56+00:00"
     },
     {
-     "title": "Sırp patlayıcı fabrikasındaki patlama, halihazırda sıkı olan Avrupa TNT arzını tehdit ediyor",
-     "title_original": "Serbian explosives plant blast threatens already tight European TNT supply",
-     "summary": "",
+     "title": "Genç New York'ta Çinli göçmeni öldürme suçunu kabul etmedi",
+     "title_original": "Teen pleads not guilty to murder of Chinese immigrant in New York",
+     "summary": "Naizaya Gaddist yetişkin olarak ceza mahkemesinde yargılanırken, 13 ve 15 yaşlarındaki diğer iki şüpheli ise aile mahkemesinde suçlanacak.",
      "source": "Reuters",
      "also_in": [
-      "Al-Monitor"
+      "BBC"
      ],
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUk5PVFJfZTd6OWlQcFZrUWg2Z1VvU1Y4WFotLUJHVThaNVBRY3hveTBDR0NkMUFhQTdJajV5bUw5azlvZlpEVlBMeVpUcldDQTVRdDAzTEV2dG9LektJcEprcFZYcEVQNkNuUTdmaTNNYU9PZ3pHT1VpazdlWm1HYjdCN3JOemY0UjFLekVyQnE4alZxZGdiRTlKTEJ3MVhfRzNCVWV1ckVyb1VqN21BUXZOVGowcll1b1lNMGRYMmZJZGxnTGJPcjFYN3ZvczN4U0ln?oc=5",
-     "published": "2026-12-14T17:11:20+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcUZWQzd1eWp0VXp6WU5kaGFEdjVIRW1tUkgydkpWNFBRTk1VREQwS1FERGVEcVBneDAyTDRGa0UySHhOLVRVc2JqVlduYVBELXVVNEJJbE9wUUM4dkh2bl9ZUGl5MnpvbVk5aWJjZWoxMlQ4Vk04VEZvbzFMS05FYUx4bXRiVkhUbWtYUlBfQXJiTnZKTWpPR2o1eHNxNG9RWkI0TUdRdnE5MmczZldRTkt6WmFVMjUtZHV6VnExU2NLNFQtNFhHdUhR?oc=5",
+     "published": "2026-12-15T05:22:23+00:00"
     },
     {
-     "title": "Trump, G20 Florida zirvesini ticaret hamleleri ve Ukrayna gerilimiyle açtı",
-     "title_original": "Trump opens G20 Florida summit with trade push, tensions over Ukraine",
+     "title": "Batılı liderler, Trump'ın G20 toplantısında Putin'i Ukrayna konusunda kınadı",
+     "title_original": "Western leaders denounce Putin over Ukraine at Trump's G20",
      "summary": "",
      "source": "Reuters",
      "also_in": [
       "Al-Monitor"
      ],
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
-     "published": "2026-12-14T16:53:09+00:00"
+     "published": "2026-12-15T03:17:32+00:00"
+    },
+    {
+     "title": "Kolombiya, cumhurbaşkanını öldürmeye yönelik komplo iddiasıyla ilgili şüphelileri ABD'ye iade etmeye çalışıyor",
+     "title_original": "Colombia seeks to extradite suspects to US over alleged plot to kill president",
+     "summary": "Yetkililer, şüphelilerin Washington'un 2021'de 'terör örgütü' olarak tanımladığı isyancı gruba ait olduğunu söylüyor.",
+     "source": "AP News",
+     "also_in": [
+      "Al Jazeera"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU19TTVlfSlAwOTRzd2E1ajQ5RjYtMXA0SldxS2dmSVR2UTNramR0UFhXbDFmb1ZhQkxUU09BZGZEa3lWMnVwWFlOZ3NJcW9tZkFCUmh0LVZ2OHZOVFcyZHlVcElOMnY3QjlEbzkwLWp3QXpqRF9UVmFHSnluUHEwajhzek9rUWZ0Q2h1dHhvckZIZmFXSGk1WDRfOVdtbHN0NlloWHNLVDhHMERFbGlFMUY0am9HZGpBajdqa3ZR?oc=5",
+     "published": "2026-12-15T02:35:00+00:00"
+    },
+    {
+     "title": "Milyarder Warren Buffett, uzun süredir çalışanlarına milyonlar bırakıyor",
+     "title_original": "Billionaire Warren Buffett leaves millions for longtime employees",
+     "summary": "Efsanevi hayırseverin karısı 100 milyon dolar alacak ve üç çocuğundan her biri 20 milyon dolar miras alacak; bu da onun tahmini servetinin %1'inden az.",
+     "source": "BBC",
+     "also_in": [
+      "AP News"
+     ],
+     "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-14T23:27:58+00:00"
+    },
+    {
+     "title": "Fas İsrail'e ilk büyükelçisini atadı, Eisenkot bu hamleyi memnuniyetle karşıladı",
+     "title_original": "Morocco names first ambassador to Israel, Eisenkot hails move",
+     "summary": "Kral Muhammed VI, Faslı Yahudi köklerine sahip yeni İsrail Başbakanı'nın Arap dünyasıyla bağlarını onaracağı yönündeki umudunu dile getiriyor.",
+     "source": "Reuters",
+     "also_in": [
+      "BBC"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2p5UzQzQ21mdk8ydHNzc1VlLTd2eGdJS2JvdTM1dTVaWmNBOHNmaGctYld6eGNCWHQ4SDlSUkRyT0xqMWRhb284V05WakxEOGZsdWdKb3RJMjBvSWk2QTdqWUtnREtUbEZqR2RXQ1RyMXljaHllbm43Yk1zcEVIbi1CdF85bkRTLUdHVlRRV01XSUU?oc=5",
+     "published": "2026-12-14T21:33:16+00:00"
     },
     {
      "title": "Rusya, Ukrayna'da Noel ve Yeni Yıl ateşkesini doğruladı",
@@ -255,17 +286,6 @@
      "published": "2026-12-14T16:23:19+00:00"
     },
     {
-     "title": "Diplomatlar, Fransa'nın Lübnan'ın barış gücü rolünün azaltılması konusunda bu hafta BM'den oy istediğini söylüyor",
-     "title_original": "France seeks UN vote this week on reduced Lebanon peacekeeper role, diplomats say",
-     "summary": "",
-     "source": "Reuters",
-     "also_in": [
-      "Al-Monitor"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTUFzSmllczV4QUs5ak1NOU9ieDFHWlBJdEJSZ2xseXo5U01jaGQxYWREOFJ4cTFaNk5SaW8xSXdKNndHQkwxSGRVTUdaVUhHUTF6S2g1WUVzVlY3TFJ5ci1idWh5NkN5WlBhcTRzYVFZQ0RYSWE0eUhzOTBfQ1NHS1FjN08zYTR1bnpMYVBfQ0pyR2x0MHZtYk1tQlVNUUlnYVdTc2gwRFkzbVkxRjkzLXgwSTBjeTl6aFpLZmFwQ0JDOTQ?oc=5",
-     "published": "2026-12-14T14:09:59+00:00"
-    },
-    {
      "title": "Kuzeybatı Çin'deki Deprem En Az 62 Öldü",
      "title_original": "Earthquake in Northwest China Kills at Least 62",
      "summary": "Kurtarma ekipleri, uzak Gansu Eyaletini vuran ve binlerce evin hasar görmesine neden olan 5,4 büyüklüğündeki depremin ardından buzlu koşullarda mücadele etti.",
@@ -277,42 +297,22 @@
      "published": "2026-12-14T13:28:09+00:00"
     },
     {
-     "title": "Eisenkot, İsrail'in 7 Ekim'deki güvenlik aksaklıklarıyla ilgili soruşturma başlatacağını duyurdu ve diğer Orta Doğu haberleri",
-     "title_original": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news",
-     "summary": "İsrail'in yeni başbakanı Gadi Eisenkot, 7 Ekim'de Hamas liderliğindeki saldırıların üzerinden üç yılı aşkın bir süre geçtikten sonra, ülkenin nasıl bu kadar hazırlıksız yakalandığı konusunda bağımsız bir soruşturma yapılmasını istiyor. Saldırılarda 1200'den fazla kişi öldü, 251 kişi de rehin alındı.",
-     "source": "AP News",
-     "also_in": [
-      "France 24"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45Q21TbHNjVTMxUzBXdEZ2cngwTzVsemRaNFVZWFN6LVBhX2lfM1JBSUR0ZzRnWW9qcGFMMHJNWFVkdUJFOTFNcjdzWm5PQlR1Q2VfUEx1T19tMnBxUkdOVTJKZVFBWUtrdTY1aGI4ZmNrRExNOTFrS0xvZlU?oc=5",
-     "published": "2026-12-13T20:58:00+00:00"
+     "title": "Mısırlı Gazeteciler Yargılanıyor",
+     "title_original": "Egypt’s Journalists on Trial",
+     "summary": "Arap Baharı'ndan on yıldan fazla bir süre sonra, web sitesi engellemeleri, devlet bağlantılı satın almalar ve terör suçlamaları, ülkenin geri kalan bağımsız haber merkezlerini uçurumun eşiğine getirdi.",
+     "source": "New York Times",
+     "also_in": [],
+     "link": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
+     "published": "2026-12-15T05:56:39+00:00"
     },
     {
-     "title": "Florida'da Trump yönetimindeki G20 zirvesi açılırken Çin Devlet Başkanı Xi, \"serbest ticaret\" çağrısında bulundu",
-     "title_original": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
-     "summary": "",
-     "source": "AP News",
+     "title": "Putin G20 Zirvesi'nde Konuşurken Ukrayna'da Savaş Konusundaki Bölünmeler Ortaya Çıkıyor",
+     "title_original": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
+     "summary": "Başkan Trump iki günlük toplantıyı Miami dışındaki golf tesisinde gerçekleştiriyor. Çin'in lideri Xi Jinping ile görüşmeye ve Vietnam ile bir ticaret anlaşması imzalamaya hazırlanıyor.",
+     "source": "New York Times",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
-     "published": "2026-12-14T18:07:00+00:00"
-    },
-    {
-     "title": "Cevapların olmayışı nedeniyle, Sırbistan'daki ölümcül patlamayla ilgili söylentiler dolaşıyor",
-     "title_original": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-     "summary": "İnsan hatası, mekanik arıza veya devlet destekli sabotaj; Prva Iskra'nın hikayesi ne olursa olsun, belirleyici bir hikaye.",
-     "source": "BBC",
-     "also_in": [],
-     "link": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-14T17:55:28+00:00"
-    },
-    {
-     "title": "Zambiya'nın başkanı demokratik sevgiliden 'acımasız otokrat'a mı dönüştü?",
-     "title_original": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-     "summary": "Muhalefet tutuklamaları ve Katolik Kilisesi ile yaşanan gerginlikler Zambiya'nın demokratik geleceğine ilişkin korkuları körüklüyor.",
-     "source": "BBC",
-     "also_in": [],
-     "link": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-14T17:53:53+00:00"
+     "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+     "published": "2026-12-15T05:29:03+00:00"
     }
    ]
   },
@@ -321,94 +321,98 @@
    "name": "Teknoloji",
    "items": [
     {
-     "title": "Doktorlar kendilerinin yapay zeka klonlarını yaratmaları için saatte 500 dolar alıyor",
-     "title_original": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-     "summary": "İlaç şirketleri, pazar araştırması için doktorlara her yıl milyarlarca dolar ödüyor, neden bu şekilde reçete yazdıklarını anlamaya çalışıyorlar, ancak yeni kurulan şirketler dalgası daha ucuz ve daha hızlı bir yaklaşım deneyeceklerine dair iddiaya giriyor: doktorların yapay zeka klonlarıyla röportaj yapmak yerine…",
+     "title": "Tahmin: Nvidia Hisse Senedi 2027'de Parabolik Olabilir, Ancak Bunun Yapay Zeka (AI) ile Hiçbir İlgisi Yok. (İpucu: Bunun yerine Bu Diğer Metriği İzleyin)",
+     "title_original": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead)",
+     "summary": "",
+     "source": "Nasdaq",
+     "also_in": [
+      "Yahoo Finance"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSk1UQ3pTZVdadFl4WjRZUXd6NENfXzZqZGZUMGpBV3N4UkNMc3FRa0h2am5zWTBscGg3VEZHMXRHdUd6Y1h6OUpiSHh5ZS1xNmtvTmR5Rjl6b215RDc5czYzTmJqSVEyZjNDd2JNaERyLVZKS19GcTluXzVVNWFxVW1aTDFRYWtMWWtVcUdWN1FtVFBLeG95WGNCQWhfcm41eEdTcFB2YmxaTjM4Zk9FdGZ0eFZXbGo2TnM4ZjNB?oc=5",
+     "published": "2026-12-15T04:20:00+00:00"
+    },
+    {
+     "title": "OpenAI, ChatGPT'nin Mac'i çalıştırmasının daha hızlı, gerçek zamanlı bir yolu olan Skydive'ı piyasaya sürüyor",
+     "title_original": "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac",
+     "summary": "",
+     "source": "SiliconANGLE",
+     "also_in": [
+      "MacRumors"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnRWMS16am5iRjdUdHd2NVhJNDBDLVRhcHVrdUNvWHZ6eTBsdWxka3ViYVc5YUhVSXpMXzZnc3lJdl94dTNYUEtYUXlrc21HTHZPNjBvWXoyODhzMF81RHdTU3lDSHZwS0hNeFJEOTAyaWMxOEk5c2M3bl9oNjBWVGNXdm5yMFhRS1pPYTlOb2pTcUQ3TUdLVlJrN3FPVnF4MXlqOThFSUNqdW52MlZiZERB?oc=5",
+     "published": "2026-12-14T22:27:00+00:00"
+    },
+    {
+     "title": "Yapay zeka klon ekonomisi",
+     "title_original": "The AI clone economy",
+     "summary": "Bu hikaye ilk olarak AI hakkındaki haftalık bültenimiz The Algorithm'de yayınlandı. Bunun gibi hikayelerin önce gelen kutunuza gelmesi için buradan kaydolun. Ekim ayında, yarı emekli bir nefrolog (böbrekler üzerinde çalışan bir doktor) olan Brian Michel ile hoş ama rahatsız edici bir telefon görüşmesi yaptım…",
      "source": "MIT Technology Review",
      "also_in": [],
-     "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-     "published": "2026-12-14T10:00:00+00:00"
+     "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+     "published": "2026-12-14T18:07:49+00:00"
     },
     {
-     "title": "2026'nın Başında Nvidia, Broadcom ve Micron'a 10.000 Dolar Yatırım Yapmış Olsaydınız Şimdi Sahip Olacağınız Şeyler",
-     "title_original": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now",
+     "title": "Çin'in DeepSeek'i Nvidia ve Huawei Çipleri Üzerinde Eğitimli Yapay Zeka Modeli Yükseltmesini Yayınladı",
+     "title_original": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
      "summary": "",
-     "source": "The Motley Fool",
+     "source": "WSJ",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWXJOVzNYUnBwZDJlUnF3czFXcUVQQVRDTGwzZ3d4SU0zMHNtT2traUF4Q0RiQlY1TFZfcDdFS0NjOU00UEMxbElqRVRyN0NCZ1I2V1pyTXRlWXU3aV9iU2pwTXN2VFNjYV94c0wtSURzWUJUTFdyUkFCZlZST2M4amI0MHJNS1hMbFRYUTZjVVc2a1AxendnV1FsQmMwVU9uWWZqenRYUHplYmhEYUJrRy1URFNZenVGUWdBQkh6bU5xX2I1U1RCc0NPLUNYblpFcGZnT1lRYUFXWVVhd2tRTDBn?oc=5",
-     "published": "2026-12-14T17:45:02+00:00"
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
+     "published": "2026-12-15T05:49:00+00:00"
     },
     {
-     "title": "Senatörler Lutnick'ten Nvidia lisanslarını iptal etmesini ve kaçakçılığı soruşturmasını talep ediyor",
-     "title_original": "Senators demand Lutnick revoke Nvidia licenses and investigate smuggling",
+     "title": "ÖZEL: Kaynaklar, Nvidia'nın ABD ihracat kurallarına uygun yapay zeka çiplerinin Çin'e sevkiyatını durdurduğunu söylüyor",
+     "title_original": "EXCLUSIVE: Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
      "summary": "",
-     "source": "The Washington Post",
+     "source": "Reuters",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYmhHWXB2T0RPc0NvWFczTE1vR1BfZGdXTkFDNUJCQzFOeWota29mUkY3bHZJaFlUcXpqQW1BSzdueEJQd1FKendiWkRTZGFVdzkwR04tRkVhTmcwTEdia1F2WVk4RmRadC0wR1g3RFJxelNsWXZHM0dLNVMtSDlhQUFmeElmN2xTS3hOa2hjSjAzTk9TMUZ2SkswTTQ1cnBpMDNiSHl6Qm40dE5oMWd6cFAyWURWQ19VaUJR?oc=5",
-     "published": "2026-12-14T17:32:28+00:00"
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+     "published": "2026-12-15T05:17:46+00:00"
     },
     {
-     "title": "Milyarder Charles Schwab'ın Schwab Yatırım Yönetimi, Nvidia, Apple ve Microsoft Liderliğinde %3,1 Artışla 774 Milyar Dolarlık 13F Portföy Bildirdi",
-     "title_original": "Billionaire Charles Schwab's Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft",
+     "title": "FT'nin raporuna göre Nvidia, Amazon'a yapay zeka çipleri için bir yıla kadar ödeme teklif ediyor",
+     "title_original": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
      "summary": "",
-     "source": "24/7 Wall St.",
+     "source": "Reuters",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTnNVMkdEcHdpb1NDcG1WdlVlMENVMVFuNzYydnlSM2dSbVRkZjRodHJ0WV9zWkR2MUc4VFYyWmxMZ3labjBZbGlsNmRzMzNtbUlsR25tUGFYU18zQmNBTnZMTGR4aXRuLTlENm9qWGhKTWtsUGJTZ2tRZjk2VVpJbE0ySDNPS2NqeWJZU2dORmV1a2czdXhWeHEzS04yUnhmUTZRbXRxdHY4RUNYZ21FOERQTTBXSnd0MDFVNE9iQnVkaVR3bUlfSkRhLVdrR3J0RW9VemJhNmFzYlZ0UzNGOVh1ZmlNcEJheEdHMVNnT1habkJJeDd3d3FFZnEyLV9RMEczbTBBc2w4QQ?oc=5",
-     "published": "2026-12-14T17:32:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZWFmMmVRSFFHQVhoWVdwenplb2xZZUN0ZHdOcXZXbkxEWEdValdnQzBIZW41M1IzcnlTejk4STRHQWFHX2daZ09rNGFnNmVTcnZXRE0xdVpxV014WnZCekg0S2s5dzVlS2F5NS1EdUVVNnAtVmNnakhZSjZaN1ZRUEFtemJIYS1ZLVlSdnVBMC00RmhYUWRtN1ZqNDBXX3ZnUVo2QVZfXzBoNTR3OEN3cG9UNA?oc=5",
+     "published": "2026-12-15T05:15:15+00:00"
     },
     {
-     "title": "OpenAI ve NORAD, “NORAD Tracks Santa”ya daha fazla tatil büyüsü getiriyor",
-     "title_original": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+     "title": "Nvidia hisseleri, Jensen Huang'ın CEO olarak geri dönmesinden bu yana tüm kazançlarını sildi",
+     "title_original": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+     "summary": "",
+     "source": "CNBC",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RNnpEMmd5RHpzNTFsRDVoZHg4ZEJDRjJ0MWhNX0cxSlBUQkVJOEJnYUNHNVFLRDB2WU13NVQ2bXZ1MlJjaGZCREZsMWRlTDVKUmZvektXNkFySkhoYWNYYmpPOWNaWm9hRHZQN1Z0MFVnNGxvMlhyTtIBfkFVX3lxTE5jQ2hGa0tvdFU0ek9oa1RIWUdKQ2RSbEVwUy1UTFlLRVRHNVpjSmtQaXgtSWdTQm9HWndwc0d1VDlNWXpxTEF0X3c0cVVlS3pkX0dNc3NKUmgxNWRrX05qSVFqaWEtdGRWMTRaRTN6YjFzUmJ3TFZQU1g0R3Fqdw?oc=5",
+     "published": "2026-12-15T04:29:00+00:00"
+    },
+    {
+     "title": "Oracle, OpenAI'ye bahis mi oynuyor?",
+     "title_original": "Is Oracle betting the house on OpenAI?",
+     "summary": "",
+     "source": "The Economist",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQzZ0WXJQUDY2OVhCNEYwdzVuQVlNbmxEUGJabGhxWXljak9TNVhNTm5xblRBb0NTQ2F3eHB6ZHd6blRtTEgwdXJMYmx5MXAtUkZLYXFiRm03SFZyVlVjZ1F4d0x3dllWY0RDMUdNRUFncEtvSi1vVWRxVzQtd2laX0NLTF93ekpOQ3kw?oc=5",
+     "published": "2026-12-15T04:23:32+00:00"
+    },
+    {
+     "title": "Anthropic, başka bir Avustralya veri merkezi için 15 yıllık kira sözleşmesi imzaladı",
+     "title_original": "Anthropic signs 15-year lease for another Australian data centre",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdldvVlo0WDlINFNmZWc1bzhXSmlNUndCNW9DNFEwTC1mU2phd2wtMkR4cE9Ba2JRYUZZWE43UmdCMGRDSGw0dmx1TEJCY1pfaUNrTThjVGpydDBHVGplemtqSmVITXNLTm0yMnp2anM3SVp5U19YTzBKdmpQa2tSc0R0TEtzWFNRa25fTFJnOFZkaXdabGpXQ2Y1ODRNa2VnMlJIWm85aXlBaFgtb2hiejgxNmpQSFdpQm9UUXE1YUp3Y21BRTBnRkF0NDk1UQ?oc=5",
+     "published": "2026-12-15T04:00:29+00:00"
+    },
+    {
+     "title": "ChatGPT ile dünya rekorları kırılıyor",
+     "title_original": "Breaking world records with ChatGPT",
      "summary": "",
      "source": "OpenAI",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcWJiTFFoYWd4ckN4NzI1c1huTng0eTFHdWthaE1abWZlcWk2NGJZekRmZldqQnJXX2lfSTlTUTdZb0l5djJ4WFk3bFlZMGROTlVXX3hVTXRWd3BO?oc=5",
-     "published": "2026-12-14T17:31:52+00:00"
-    },
-    {
-     "title": "Anthropic Kurucu Ortak Trump Hesaplarına 2,4 Milyar Dolar Bağışladı",
-     "title_original": "Anthropic Co-Founder Pledges $2.4B to Trump Accounts",
-     "summary": "",
-     "source": "401k Specialist",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdXhWQUQ2ZFRiUFA4YkZwS3N1TzVMOEstc1poN0NmbFBFVHlSYjNRaTZhQ3VjNnBWVUdJSGRkRFZHQU1vUEVDbHN1aUZSbE5ZWkpoYXk1dGN4Q19YaHFmaEhDdWlsS3gwZ3BaZFNNNEtIQS0xRG5aenA4LS1JMVRILTJWVko5cERxY1E?oc=5",
-     "published": "2026-12-14T17:30:21+00:00"
-    },
-    {
-     "title": "Nvidia Hisse Senedi Mayıs 2025'ten Bu Yana En Düşük Fiyatını Gördükten Sonra Alınır mı?",
-     "title_original": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025?",
-     "summary": "",
-     "source": "The Motley Fool",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXRRWERKLTA3elo0X2E1WFZ5a0poZGtrbE82WC0wcDktZnRadm5hUHR1MWVxVGo3YnRWQU1hZU9MZnVwYWw5VDhEUXVhTDV5MTlySGI3MzNrRkFIQVoxTnJvbzlIT3BvMnd6OUMzOHJ2Ny1vNkhJOUFYQ25UWG9JS3FJUDJZZkJsSnU0RGtFMzdPTlV3Z2t4TEJRNjVfQlZKMXNzbGhnbHE2Z01ZQ3Zn?oc=5",
-     "published": "2026-12-14T17:23:01+00:00"
-    },
-    {
-     "title": "Anthropic, GM ve Hilton hisseleri gelecek hafta Nasdaq-100'e katılmaya hazırlanırken CoreWeave de açılacak",
-     "title_original": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted",
-     "summary": "",
-     "source": "Yahoo Finance",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN3FUQmd5S3prTXd3ZjhXYzFsRmZTdDQ3TXlaXzJKVHp5ZzdrS3o2aW52Uzl4cEFUbVowdEZlRjN1MC0wLV9NZDRsNnB2R3JSQ1pxV1F5QXlOUUhFY29fYU9ObGRYTXFiZ0xUeDRXN293eXJhM2tEUTNIUEhmM1dSSUFYbXo5MTdldFlmcW80ZmJfeWFNR0g2VGljWXhGckNXbkJsbU9WZDN5VEZUNExJa1hSdm5NLWVJakRBMm9qcWR0WmlZR3FMVWdxZmhMOUV1cHZnV0pidllhQlZmYWUyMzN3c1V2R1hiVDRzYw?oc=5",
-     "published": "2026-12-14T17:07:24+00:00"
-    },
-    {
-     "title": "NVIDIA TensorRT LLM, NVIDIA Vera Rubin'de En Hızlı MLPerf v6.1 RL Eğitimini Sunuyor",
-     "title_original": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-     "summary": "",
-     "source": "NVIDIA Developer",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdzJwazEySHI4azgtTGstV1oybi16QWt5a3pDaGJrbjNYc1lxSDZsMDNMZXVyVl94bkZZdW42TlNNeGZpbUtFNFhlREtkVXBNQVJ1eHlrNkxCSEY0Mzh3T0wtSDdGS1FWdmJtT0VLRzRySnJsWEpkd3JEcGZadEU0bDVCcjVORy1LTDY1SFpqYjFleXY2VDNKSXNLOVlhcjMzOFJka2hfaVJiaHJkNWFwZUlyR2pqSWM?oc=5",
-     "published": "2026-12-14T17:03:48+00:00"
-    },
-    {
-     "title": "Kodlama Aracıları ve NVIDIA cuOpt ile Yeniden Kullanılabilir MIP Algoritmalarını Keşfedin",
-     "title_original": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
-     "summary": "",
-     "source": "NVIDIA Developer",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPREhjS3NYYXhsT01qaV9vUkdKOXk2cUFUUDVzN09lTHlCbkpYLVRRcmRwTm5BMG9SSTZsVkFXQ1Zidm1uaTZaeDRGYmF6bUtjRUJHZVFJTURZc1VWQk9senhaTjNISjNXWTV6dDY5QTM4OVItZ01UOVRNMS1IbmNHTXNxMVJ0Qlc2bjZhQzlFZEI0eVpCV2J0OWdyQWNZOUc2cE5sSTJ3?oc=5",
-     "published": "2026-12-14T17:03:48+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iZlItNWR2U0pWOUhDTzRvTUtvWFA1Vzg2SGdtdy0wQl82c2p4clBXZ2wzcmJ0ejk2VHU3c0F6clV6Y1JFRlFpYkUxU1J0Y0N5UDNQZlBRRlNUTlduV1pVaHBSbTM5dw?oc=5",
+     "published": "2026-12-15T03:03:08+00:00"
     }
    ]
   }
