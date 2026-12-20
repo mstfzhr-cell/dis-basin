@@ -1,107 +1,101 @@
 {
- "updated": "2026-12-20T05:31:05.836687+00:00",
+ "updated": "2026-12-20T17:47:25.399182+00:00",
  "sections": [
   {
    "id": "turkiye",
    "name": "Türkiye",
    "items": [
     {
-     "title": "Türkiye'nin doğusu 5,7 büyüklüğünde depremle sarsıldı",
-     "title_original": "5.7-magnitude earthquake hits eastern Türkiye",
-     "summary": "Pazar sabahı Van'da meydana gelen 5,7 büyüklüğündeki deprem anı güvenlik kameralarına yansıdı.",
+     "title": "Türkiye'nin doğusunda 5.7 büyüklüğündeki depremde 5 kişi yaralandı",
+     "title_original": "Magnitude 5.7 earthquake injures 5 in eastern Türkiye",
+     "summary": "",
+     "source": "Türkiye Today",
+     "also_in": [
+      "Tasnim"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdnp1VzlXaGkzMEF1VXFrcWFWRW9sdDRZM3d3Rms4ZG5JVi1vWG1DNEtNOGlPUnVmdFVtZTN3QVc4SHk1eXpEZFRCSTViRlE4Z29iaTZONEVlUmNZaGx0M2FVQjRiVjFTcTlqSFpzWHpWTDA3cUpZVjJRTF9TYjJTZ2JnNHBoNTlqOG9DVWdFYXlkYWZ4WXVOdzBIcmE?oc=5",
+     "published": "2026-12-20T07:09:18+00:00"
+    },
+    {
+     "title": "Kadınlar Türkiye parlamentosunda seçme ve görev yapma hakkını ne zaman kazandılar?",
+     "title_original": "When did women gain the right to vote and serve in Turkey’s parliament?",
+     "summary": "",
+     "source": "Britannica",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSk5DOEczdk80YTJTOUZ1WWE5NmtQN3NXcWNBOEZwMEZuQUx4RVBocUJGc2k0Zml4NUxickxTWThUVmxfYlk1YzVFTE1uMGdfX25BVy1laGFUSDZ0TGY0bFJoUklzMDBaZTZ3azE5UkhSYlJ4VVRxbDNVeEhYRVJwWFkyRE1ZR3o5c3NzbUxOX3RZZ1FWeXI3TFVtZzN5aUVNbjBUanNCZXE2dw?oc=5",
+     "published": "2026-12-20T15:07:32+00:00"
+    },
+    {
+     "title": "Türkiye'de geliştirilen ayakkabı, kayıp çocukların ebeveynlerine ulaşmasını sağlıyor",
+     "title_original": "Shoe developed in Türkiye helps lost children reach their parents",
+     "summary": "",
+     "source": "Türkiye Today",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGNzWURSRGxEZUQ2Q3otdzd6c0FVR19xVGx4bHhVTVplc2ZuVWNSVXJVMHV1eTZxWkRNOWhsZjJzNlZ5bUdIYy1XVmM4MXRiM3Z6UF9DM0tmUEhlMWxYN2RzZlVWaGZkdmpDX0g5bmVNSWt0Z2RCaTRiUlFvLTBzR2c3VXVyU2FkcExVYnFhMU1mUzZaYnVxX0U1a3paejJ3cnY5UW80eW81VERyR1RKSTBn?oc=5",
+     "published": "2026-12-20T14:53:56+00:00"
+    },
+    {
+     "title": "Van depremi Türkiye'nin 2026'nın şu ana kadarki en güçlü depremi oldu",
+     "title_original": "Van earthquake becomes Türkiye's strongest of 2026 so far",
+     "summary": "",
+     "source": "Türkiye Today",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUxIcVYwX0tyRkgxaWR5SmhuQWlPM1VNR0N2QWV4RVlIa25mTVhmaWloazhSdU9RV09aQU01UzA5aUFQcld4UEExdWJmbDF2cVVLSUoyWXFGTzU0a0J1T2VCakJFS1hWeGVVN19pQkt4OTdVZHRzVFptcWVKdXRhMmlFWFV4ck53UFVLY04wb0s1QzZyNXBrQXhVRUZsT25TakE?oc=5",
+     "published": "2026-12-20T14:47:25+00:00"
+    },
+    {
+     "title": "Hamas terör çabalarını hızlandırırken Shin Bet Türkçe konuşanları işe alıyor",
+     "title_original": "Shin Bet recruits Turkish speakers as Hamas steps up terror efforts",
+     "summary": "",
+     "source": "The Jerusalem Post",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56djVvSUpwVEw2RVF0RGdIUVdWS3hIZGNKdVhpT2pYWDV6NzU0THhlQ3l4d0ljTjdieEl0YTBRNm1QNDhoX0N6UVctdkFqT2lld3RmQ2lGekQtOTFx?oc=5",
+     "published": "2026-12-20T14:03:58+00:00"
+    },
+    {
+     "title": "HZPC, HZPC Tohumculuk ile Türkiye'deki Ortaklığını Güçlendiriyor",
+     "title_original": "HZPC Strengthens Partnership in Türkiye Through HZPC Tohumculuk",
+     "summary": "",
+     "source": "PotatoPro",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU3diSHdwYm1DVkQzNGlnNW1ZSzVHb3JxU0ViMWFtUVFlNWM4dXFoUE5GSlc3LUMxWnExN3o2X3FnSG96MEo5bWtVZTRXckM0YmJPXy04bVYwQzJjNXZmRWlZWE5PVmVQem16Ukw2cXJkdUN3a3NUaXZjclhxemNaUlNDenBkTGh6Q0pTaklxUnhIVTlzdnJKbDB5aHdrZ1Q2bjN1V3V4dw?oc=5",
+     "published": "2026-12-20T13:50:36+00:00"
+    },
+    {
+     "title": "Türkiye, Hibrit Roket Motorlu F1 Balistik Füzesinin Uçuş Testlerine Başlıyor",
+     "title_original": "Turkey Begins Flight Tests of F1 Ballistic Missile With Hybrid Rocket Engine",
+     "summary": "",
+     "source": "Мілітарний",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc2lUTVRDRlktX1FtMnZTc0lkWGdPSnZQaU9OSGMwOVdodkZOaWtlR1JxaGd2WU5zVUR4TnZVbnJzc1hZcUs3akdFVlBlMFZmSGpkLU1CWTBSNmw3eXJpWGJKM3R6cVJaQUpDSk80cU01bG43ODVuS2hELXRmMGIyejZULUpkTzc3T3FlRTJ5Z2hnZWdyVzI2WGdWTlhrN2VsMlZIbkNiSEtkUXdC?oc=5",
+     "published": "2026-12-20T12:41:24+00:00"
+    },
+    {
+     "title": "Türkiye’nin F-35’leri: Uzun ve Fırtınalı Bir Geçiş",
+     "title_original": "Turkey’s F-35s: A Long and Stormy Passage",
+     "summary": "",
+     "source": "tovima.com",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsM2lNMHRxVVZxQkhhU19fc0lqS09QeERzOVlzeHkxbXNScE5OQ0Vhcl93NzBZdnB3QnpjMHEyb1dhVUFUTUVoQW1MUWhMREVKc052Rm9lRWhZT1RyTDRYZ2UxNDVDa2NobWpkaWcxVEJTVDdwSEpVcEl6SEQ?oc=5",
+     "published": "2026-12-20T12:36:46+00:00"
+    },
+    {
+     "title": "TBMM rezervasyon platformlarına ilişkin yasa tasarısı için toplandı, terörden arınmış Türkiye | Günlük Sabah",
+     "title_original": "Parliament convenes for bill on booking platforms, terror-free Türkiye | Daily Sabah",
+     "summary": "",
+     "source": "Daily Sabah",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQkZlb0dYbnZnNmV1ZklZcl9YREN4SGxLRjNFa3R1NEpRMFc4ZW1OWjlLSU1VeTV6ckE2azE1b0tZSXA5aEdTdEdfWGJZRjIyY1ktQlJveWdickR2YVRxZWN1T2NhZmU3empBdUtOREVWSGlOdlpxX01WWUx0YnY1VkJWTGx5cWxwUmt4VHRzZ3RqMlpURXhha1pLQUVfQTg4UV9rc2EzTU5NZjlHUFRiU01VS0J1eG1z0gG-AUFVX3lxTFBjWEdWRGFvVlhWLXRNV1h2TDVMOTA5RnpnUDc1U1IwRTc2Q1FtWG5yV1dIV2kyeW9nWXBEQlRIdzhJdGFpTk1ObnpiN3ZWYUdya01IcS1KQ2RZWE5hVHhIQ2YzRklVcGJRQW9tamhnZEVWbTZvNzJRTTEyd0pON0JvckpiODRpaDRhcDJNdi1ScE0zX0FsZ1dGSDFTZWs5ZDFTUmM0NXVQaDk1c3NjdDAtX3piSU5tVU1pRk8tRVE?oc=5",
+     "published": "2026-12-20T11:54:00+00:00"
+    },
+    {
+     "title": "Fidan: Türkiye, savunma iş birliğiyle bölgesel güvenliği güçlendirmeyi hedefliyor",
+     "title_original": "Türkiye seeks to strengthen regional security through defence cooperation: Fidan",
+     "summary": "",
      "source": "TRT World",
-     "also_in": [
-      "Al Jazeera",
-      "Anadolu Ajansı",
-      "Arab News",
-      "Egyptian Gazette"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56b2Y1aVJPMEhfRllaYXRQQ1JaZC1iUUlTelJNVzcwNk10V2JQTUVvcmVOTTFvOGxUaFJFOHkteTZBSE4tN1dsdTR5U01DaWMtQkZ3dEpzeGY?oc=5",
-     "published": "2026-12-20T01:36:56+00:00"
-    },
-    {
-     "title": "APTOPIX Türkiye Günlük Yaşam",
-     "title_original": "APTOPIX Turkey Daily Life",
-     "summary": "",
-     "source": "TelegraphHerald.com",
-     "also_in": [
-      "The Herald Journal",
-      "WV News"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQUk2Tm1RY21VbHpEc0RIcUwxRDMwTTAxajFHdjdmN3FoZFp0TzNjeU9WN0daTTF5djNMMXJWdEN2OE16czRWdTlFY25aT1ZhaXE0dWZhSnUwWmFFTzR6SDhKSzZDM2xodWcybU9zUkxCbEUzV1FRSXlibHZjZVpBZjJxc2VaMzNhNTBXa0RMWWVaS3pGOWdXMg?oc=5",
-     "published": "2026-12-20T02:15:39+00:00"
-    },
-    {
-     "title": "Van'da meydana gelen 5,7 büyüklüğündeki depremde 5 kişi yaralandı",
-     "title_original": "Five injured as 5.7-magnitude earthquake strikes Turkey’s Van",
-     "summary": "",
-     "source": "Rudaw",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIQ0JWbTNLUnEtUmhydFBnbTcyU0lTRkFGNVVxaWxRWExqZlNDTzVxTEJyQ1JJYzlLSmNoQUhSMHZlcW93UnpSS3RnbjdmU0p1Wm9LZWlEVVIyazZEbDNnMUhvbFVBZw?oc=5",
-     "published": "2026-12-20T04:59:50+00:00"
-    },
-    {
-     "title": "Türkiye Parlamentoya Rusya'nın S-400 Sistemlerinden Kurtulmak İstediğini Söyledi",
-     "title_original": "Turkey Tells Parliament It Wants to Get Rid of Russian S-400 Systems",
-     "summary": "",
-     "source": "The Defense Post",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnF0OWRYQ2Jrd1NrenBVM1VUeHJOQXlkempNRG9LUXItQXVOZ2szYVBZSEQxNHpFc1k3R3FDZm1NLTBzV3VnbWdWWVd2bnhhRk80UU4zd0xMQ1lERXZrZXBjREZTeF9XaXB1eEkxZ3QwNHZCa3ZHNEtEaGR0OTFwdUNWTUpJLXB3N3AyR09DZ2xxeXVWNGRCRjBhS1RUdDVhV1BtMVVUcVhxd1k?oc=5",
-     "published": "2026-12-20T04:40:02+00:00"
-    },
-    {
-     "title": "Türkiye sigorta sektörü 2027 yılı için 40 milyar doların üzerinde prim hedefliyor",
-     "title_original": "Türkiye's insurance sector targets over $40B in premiums for 2027",
-     "summary": "",
-     "source": "Türkiye Today",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHVPQWUzSGVhSnd1UVV6eXF6NWI5WDBkM2ZDWmRNSUI5NWQ1ekdRVHlGYmZVQ3pVdURTazZxbkI4TENodUJzSDFsUkdTRzdoeFBVR2xiWnRKRmFQUDdzWnR6TTBtYWJDT1FZWHAwWjNqM3pGYkZmYjVYU2ZzbkhvOWpzVm5ENENMOVM3NDdWOW5FNU83Q21QZ2hKbWt6dm1OdS1BU0JOX21fX0JIc1E?oc=5",
-     "published": "2026-12-20T04:14:07+00:00"
-    },
-    {
-     "title": "Güçlü deprem Türkiye'nin doğusunu sarstı",
-     "title_original": "Powerful earthquake rocks eastern Turkey",
-     "summary": "",
-     "source": "Mehr News Agency",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPalBFOEtQUzJFWkFlM1l1Z2p6TjJJQ001MHVOVXpEcDI1S0dEYmxFSWZoUVpHRzltYTVUWGRDQWl2dnhhMy1COG80b2tpWTZUS3hHNFRTNlBRNmJOS3BmRkNRbHA4a0k4U3RjcFJEX2k2WGNqNTV0T2kxS2wta1lKaXJ3?oc=5",
-     "published": "2026-12-20T03:43:00+00:00"
-    },
-    {
-     "title": "Xinhua Haberleri | Van'da 5,7 büyüklüğünde deprem meydana geldi",
-     "title_original": "Xinhua News | Magnitude-5.7 earthquake strikes eastern Türkiye's Van province",
-     "summary": "",
-     "source": "Xinhua",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DMC1DSDVrN0k4cXBkcGRoWlJWRXFRMGd1NkxyNXlLVTJXM3JCUHRHUkgyMEQ1bU9xaDRQRHc2dmNmU284QjFES3hLVjlaU3dsbUlVRnc2UkZYb2lxOFRFQWNxQU5CSzhINGtKUU44UUgybjRDTVFuOFQwUEk?oc=5",
-     "published": "2026-12-20T03:23:16+00:00"
-    },
-    {
-     "title": "Türkiye'nin çevre harcamaları 5 yılda dokuz kat artarak 11,5 milyar dolara yükseldi",
-     "title_original": "Türkiye's environmental spending surges ninefold to $11.5B over 5 years",
-     "summary": "",
-     "source": "Türkiye Today",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT2RmQlVkdi15UldyZ2tERGpTd3VCWExlZVc1T09RSnFEVFc0bm1yUkpIcmhNWUJzc2RfRi02SHhfamNrcnpwUEdSMUYyV1JaVFpOWUJWR1JnaEFZdUpIS2UwYmV2ZUVnSHdHZjlLMklSbXFsT1pES0NnTnZPYmZ5ZGFOY1ZfWi1kS1FtU0s3YnFWNHBlNnVIRHJCYzJCT2U0aHFzM1NOaG9Fcy1uTzlXU3pfYnVZQQ?oc=5",
-     "published": "2026-12-20T03:00:37+00:00"
-    },
-    {
-     "title": "Türkiye GP Sıralamaları Hakkında Gerçekler ve İstatistikler: Schumacher ikinci çeyrekte ikinci kez sahneye çıkarken, Türkiye'de Mercedes'in ilk sıradaki yeri oldu",
-     "title_original": "Turkish GP Qualifying Facts & Stats: A first ever Mercedes front row slot in Turkey, as Schumacher makes second Q2 appearance",
-     "summary": "",
-     "source": "Formula 1",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQWmN1WHpLZnVXUGlPOTc2VFZ5Ti1uM3BCbERTcGswTFR2V3NHTUpsbzdUNk5QaXRvaUtUeF9YTDgwNUhWbkktRzNqOVl5bDdFSkFyUDd5dDMyYm90MEsyUHJGNU5LQ3l3YlcyamozTXE4ODBmQ2J1NXBhblRNRnRUdTRIVW9ERlllNjNEYzFsekZiS2NGQUxWZUdhemN6ckhOZjZRZ1pCZzU2R2t4d0ZWSmN6RUZwU01xWnotUkJhQkY1VzV6Vk1iMHZCNFdiU01Od2RTM0NBbUxPODRaRnRpVUVmVGNTQzlxNEJYQmFWZXhEVElWbG1GNHhLSlZ0UjAwNW9yTlloZjBsMGswSDNkQmJMWEVpSmNJWjZKUVNHc3ZSbkdSQ0JkcTFoa09yNFNRTTJSandfWQ?oc=5",
-     "published": "2026-12-20T02:41:35+00:00"
-    },
-    {
-     "title": "HRW: Türkiye, LGBTQ karşıtı baskınlarda tutuklu bulunan aktivistleri ve gazetecileri serbest bırakmalı",
-     "title_original": "Turkey must free activists, journalist held in anti-LGBTQ raids: HRW",
-     "summary": "",
-     "source": "AFP.com",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXX1FEalpBR243a3BZQW9BUTJscjlPTmVPZXZXMDBCZkRMZnY3OVZmUzZQT3gtQnZMSUIydl9rc2ZLdDdxMnpkQXZPUQ?oc=5",
-     "published": "2026-12-20T01:56:08+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYbGlGLUY0M2VUdEUydWR4LXlPRzV2Ylp2SnQ5VjVIT1BtYUNoZXhVZlBjYVE1NktKOTYzcG9IaWc3UmtJZ3JJek5VaUkwM0VlWVBTcEItUVA?oc=5",
+     "published": "2026-12-20T11:53:16+00:00"
     }
    ]
   },
@@ -110,60 +104,104 @@
    "name": "Ekonomi",
    "items": [
     {
-     "title": "Luigi Mangione 35 Yıl Hapse Mahkûm Edildi",
-     "title_original": "Luigi Mangione Sentenced to 35 Years in Prison",
-     "summary": "Bloomberg News Kıdemli Muhabiri Miles Miller, Luigi Mangione'nin 35 yılı aşkın federal hapis cezasını, UnitedHealthcare CEO'su Brian Thompson'ın ailesinin duygusal ifadesini ve yaklaşmakta olan eyalet cinayet davasını tartışmak üzere Bu Hafta Sonu Bloomberg'e katılıyor. Ev sahipleriyle konuşuyoruz…",
-     "source": "Bloomberg",
+     "title": "Vance, önemli muhafazakar etkinlikte heckler'a sesleniyor",
+     "title_original": "Vance calls out hecklers at key conservative event",
+     "summary": "Başkan yardımcısı, daha önce 2025 yılında vurularak öldürülen yakın arkadaşı Charlie Kirk'ün yönettiği Turning Point USA organizasyonunun düzenlediği AmericaFest'te konuşuyordu.",
+     "source": "Reuters",
      "also_in": [
-      "France 24"
+      "BBC"
      ],
-     "link": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
-     "published": "2026-12-19T13:28:53+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+     "published": "2026-12-20T12:29:36+00:00"
     },
     {
-     "title": "Essar Ports, 867 Milyon Dolarlık Hindistan Lojistik Merkezi Teklifini Kazandı",
-     "title_original": "Essar Ports Wins Bid for $867-Million India Logistics Hub",
-     "summary": "Essar Ports Ltd., yaklaşık 80 milyar rupi (867 milyon $) yatırımla kuzey Hindistan'daki Dadri'de entegre bir altyapı merkezi inşa etme sözleşmesini kazandı ve operasyonlarını limanların ötesinde iç nakliye ve lojistiğe genişletti.",
+     "title": "OpenAI, geleceğine dair şüpheler arttıkça kredi verenlerden daha sert taleplerle karşı karşıya",
+     "title_original": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+     "summary": "Artan kayıplar ve harcamalar nedeniyle ChatGPT yapımcısına daha katı şartlar teklif ediliyor",
+     "source": "Financial Times",
+     "also_in": [
+      "Reuters"
+     ],
+     "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+     "published": "2026-12-20T11:00:01+00:00"
+    },
+    {
+     "title": "İsrail'de hükümet karşıtı protestoların şiddete dönüşmesi sonucu onlarca kişi yaralandı",
+     "title_original": "Dozens injured in Israel as anti-government protests turn violent",
+     "summary": "Binyamin Netanyahu'nun destekçileri polisle çatıştı, büyük otoyolu kapattı ve yangın çıkardı",
+     "source": "Financial Times",
+     "also_in": [
+      "Euronews"
+     ],
+     "link": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+     "published": "2026-12-20T08:41:59+00:00"
+    },
+    {
+     "title": "Devlet televizyonu, Ürdün'de ölümcül kilise saldırısının faillerinin idam edildiğini bildirdi",
+     "title_original": "Jordan executes perpetrators of deadly church attack, state TV says",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [
+      "Al-Monitor"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaS1NNVhuV1BydDdYMjl3OHlwUHFoYy10RHA3YU9YSkNlNF9FMVZ2X2pVTzhhRDgyT3J5VGFYNEp3Y1dOcW52QkExc29oYm9NQVNHUkJiZmM4Q0V1RjVad1JYUHdjeE9jSFkzclZzaktNMHFFc1U2TUJoaGVRd1gyVWlIRW5ia0t2TURmYm5xSWJ6QllDbnZqRldScnIwbldNbXlKX2Y2bk5xSFZyTkN2ZExDdU4xaDdK?oc=5",
+     "published": "2026-12-20T03:06:51+00:00"
+    },
+    {
+     "title": "Avustralya İçişleri Bakanlığı çevrimiçi hizmetlere yönelik siber saldırıya uğradı",
+     "title_original": "Australia’s Home Affairs hit by cyber attack on online services",
+     "summary": "İçişleri Bakanı Tony Burke, bu ayın başlarında, bilgisayar korsanlarının Avustralya süpermarket zinciri Woolworths'ü hedef almasının ardından yapay zekanın siber saldırılarda istismar edilme potansiyelinin arttığı konusunda sert bir uyarıda bulundu.",
+     "source": "Reuters",
+     "also_in": [
+      "Euronews"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5",
+     "published": "2026-12-20T01:39:44+00:00"
+    },
+    {
+     "title": "Favorilere Eklendi: Okuma Listemizdeki Haberler",
+     "title_original": "Bookmarked: News Stories On Our Reading List",
+     "summary": "Birleşik Krallık'ta ökse otu satışlarının azalması, L'Oréal'in kozmetik enjekte edilebilir ürünlere doğru genişlemesi, American Airlines'ın yeni giriş seviyesi sadakat kademesi planları ve restoran rezervasyon platformu Resy'de yakın zamanda yaşanan bir kesinti. Bloomberg'deki sunucular David Gura, Christina Ruffini ve Lisa Mateo'ya katılın Bu…",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
-     "published": "2026-12-20T05:20:28+00:00"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
+     "published": "2026-12-20T17:01:56+00:00"
     },
     {
-     "title": "Hong Kong'un Halka Arz Patlaması Bekleyen 600 Anlaşmayla Hızını Kaybetti",
-     "title_original": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
-     "summary": "Hong Kong'un son yıllardaki en büyük bağış toplama patlamasının ivme kaybetmesi, yapay zeka ticaretinin zayıflaması ve düzenleyici incelemelerin yoğunlaşması nedeniyle şehrin küresel bir listeleme merkezi olarak yeniden canlanışını sürdürüp sürdüremeyeceği konusunda soruları gündeme getiriyor.",
+     "title": "Temsilci Ivey, Hazine'nin Daha İyi Liderliğe İhtiyacı Var, Lutnick'in 'Gitmesi Gerekiyor' diyor",
+     "title_original": "Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey",
+     "summary": "Temsilci Glenn Ivey (D-MD), Nvidia tartışmasının ortasında Ticaret Bakanı Howard Lutnick'in ayrılması, daha güçlü AI çip ihracat kontrolleri ve daha fazla kurumsal sorumluluk çağrısında bulunmak üzere Bu Hafta Sonu Bloomberg'e katıldı. Sunucular David Gura ve Christina Ruffini ile konuşan Ivey ayrıca şunları da arıyor:",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-     "published": "2026-12-20T01:00:00+00:00"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video",
+     "published": "2026-12-20T16:41:45+00:00"
     },
     {
-     "title": "2028 gölge kampanyası kızışırken Vance Cumhuriyetçi aktivistler tarafından yuhalandı",
-     "title_original": "Vance booed by Republican activists as 2028 shadow campaign heats up",
-     "summary": "Turning Point konferansındaki sert karşılama, başkanlık yarışını düşünen ABD başkan yardımcısı ve Marco Rubio'nun karşılaştığı zorluklara dikkat çekiyor",
-     "source": "Financial Times",
+     "title": "ABD'li İşverenler Eşlerin Sağlık Faydalarını Yeniden Düşünüyor",
+     "title_original": "US Employers Rethink Spousal Health Benefits",
+     "summary": "Bloomberg'den Taylor Nicole Rogers, artan sağlık bakım maliyetlerinin ABD'deki büyük işverenlerin neredeyse üçte birini kendi işleri aracılığıyla sigortaya erişimi olan eşleri için ek ücretler uygulamaya veya sigorta kapsamını kısıtlamaya nasıl sevk ettiğini tartışmak üzere Bu Hafta Sonu Bloomberg'e katılıyor. Ev sahipleriyle konuşuyoruz…",
+     "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-     "published": "2026-12-19T22:08:57+00:00"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
+     "published": "2026-12-20T16:20:42+00:00"
     },
     {
-     "title": "Maduro'nun yakalanmasına bahse giren ABD askeri Polymarket ticaret davasında hüküm giydi",
-     "title_original": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-     "summary": "Özel kuvvetler görevlisi, Venezuela baskınındaki tahmin piyasası ticaretinden 400.000 dolardan fazla para kazandı",
+     "title": "İki uygun fiyat krizi var",
+     "title_original": "There are two affordability crises",
+     "summary": "Hanelerin günlük yaşamı karşılayamıyor ve hükümetlerin onları korumaya gücü yetmiyor",
      "source": "Financial Times",
      "also_in": [],
-     "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-     "published": "2026-12-19T14:25:15+00:00"
+     "link": "https://www.ft.com/content/a0e40c1a-fa00-434d-83e6-30b7b6156499?syn-25a6b1a6=1",
+     "published": "2026-12-20T16:00:01+00:00"
     },
     {
-     "title": "Çin, 'Dune: Part Three'nin ilk gösterimlerini çekiyor",
-     "title_original": "China pulls first screenings of ‘Dune: Part Three’",
-     "summary": "İptaller, filmdeki kıyafetlerin Dalai Lama'nın elbiselerinden ilham aldığını söyleyen kostüm tasarımcısıyla yapılan röportajla bağlantılı",
-     "source": "Financial Times",
+     "title": "2026'da en iyi performansı hangi ekonomi gösterdi?",
+     "title_original": "Which economy did best in 2026?",
+     "summary": "Beğenilen gong'umuz GSYİH'yi, borsa getirilerini, enflasyonu ve işleri dikkate alıyor",
+     "source": "The Economist",
      "also_in": [],
-     "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
-     "published": "2026-12-19T11:39:02+00:00"
+     "link": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+     "published": "2026-12-20T15:56:00+00:00"
     }
    ]
   },
@@ -171,6 +209,39 @@
    "id": "siyaset",
    "name": "Siyaset",
    "items": [
+    {
+     "title": "Hizbullah Destekçileri Beyrut'ta Lübnan Hükümetini Protesto Etti",
+     "title_original": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+     "summary": "Başkent Beyrut, İran destekli milislerin destekçilerinin haftalardır süren protestolarının en büyük gösterilerinden birine ev sahipliği yaptı.",
+     "source": "New York Times",
+     "also_in": [
+      "Al-Monitor"
+     ],
+     "link": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+     "published": "2026-12-20T17:38:55+00:00"
+    },
+    {
+     "title": "Hizbullah destekçileri Lübnan hükümetiyle yaşanan gerginlik nedeniyle Beyrut'ta protesto düzenledi",
+     "title_original": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+     "summary": "AFP haber ajansının isimsiz bir güvenlik kaynağına dayandırdığı haberine göre protestoya 150.000'den fazla Hizbullah destekçisi katıldı.",
+     "source": "BBC",
+     "also_in": [
+      "France 24"
+     ],
+     "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T16:23:27+00:00"
+    },
+    {
+     "title": "Senato, Cumhuriyetçi çoğunluğun son kararlarından birinde 100'den fazla Trump adayını onayladı",
+     "title_original": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+     "summary": "Pazar günü ABD Senatosu, Başkan Donald Trump'ın yürütme organı adaylarının 100'den fazlasını onayladı; Cumhuriyetçiler gelecek yılın Ocak ayında meclisin kontrolünü Demokratlara kaptırmadan önce mevkileri doldurmak için acele ediyor. Demokratlar şu ana kadar stratejileri konusunda büyük ölçüde sessiz kaldılar…",
+     "source": "AP News",
+     "also_in": [
+      "France 24"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5",
+     "published": "2026-12-20T08:26:00+00:00"
+    },
     {
      "title": "Sırbistan fabrika patlamasını soruşturmak için uluslararası yardım istiyor",
      "title_original": "Serbia seeks international help to investigate factory explosion",
@@ -183,95 +254,62 @@
      "published": "2026-12-20T02:00:53+00:00"
     },
     {
-     "title": "Fransa'da küçük kalabalıklar, 70.000 polisin görevlendirilmesiyle yaşam pahalılığı protestolarına yönelik yasaklara meydan okuyor",
-     "title_original": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
-     "summary": "Cumartesi günü Fransa genelinde yaklaşık 70.000 polis görevlendirildi ve yetkililerin birçok şehirde gösterileri yasaklaması nedeniyle küçük protestocu kalabalığını dağıtmak için göz yaşartıcı gaz kullandı. Ülkede artan hayat pahalılığı nedeniyle haftalardır kitlesel sokak protestoları yaşanıyor…",
-     "source": "AP News",
+     "title": "Ürdün 'terörist' suçlardan hüküm giymiş dokuz kişiyi idam etti",
+     "title_original": "Jordan executes nine convicted of ‘terrorist’ crimes",
+     "summary": "Ürdün terörle bağlantılı suçlardan hüküm giymiş dokuz kişiyi idam etti.",
+     "source": "Al Jazeera",
      "also_in": [
-      "France 24"
+      "Euronews"
      ],
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5",
-     "published": "2026-12-19T20:06:00+00:00"
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+     "published": "2026-12-20T16:39:47+00:00"
     },
     {
-     "title": "Romanya cumhurbaşkanı Karadeniz'de 3 gemiye düzenlenen insansız hava aracı saldırılarından Rusya'yı sorumlu tuttu",
-     "title_original": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-     "summary": "",
-     "source": "AP News",
-     "also_in": [
-      "Al-Monitor"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
-     "published": "2026-12-19T16:55:00+00:00"
-    },
-    {
-     "title": "Yetkililer, Trump yönetiminin İsrail'e yaklaşık 7 milyar dolarlık silah göndermek için harekete geçtiğini söylüyor",
-     "title_original": "Trump administration moves to send Israel nearly $7 billion in arms, officials say",
-     "summary": "",
-     "source": "Reuters",
-     "also_in": [
-      "Al-Monitor"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
-     "published": "2026-12-19T15:53:20+00:00"
-    },
-    {
-     "title": "Devlet medyası, Ürdün'de ölümcül kilise saldırısı nedeniyle üç kişiyi idam ettiğini bildirdi",
-     "title_original": "Jordan executes three men over deadly church attack, state media says",
-     "summary": "Ürdünlü iki kardeş ve kayınbiraderlerinden oluşan bu adamlar, Kasım ayında ölüm cezasına çarptırıldı.",
-     "source": "Al-Monitor",
-     "also_in": [
-      "Al Jazeera"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcjZaNU1sX3N2cnpVMGpyOFNSeEU1UlVxRHQ2QjlNQmY2ckliVDhNUGNuaE9lRFI5b0lON2hxeXk5UHp1aTRpeGhEZkxSVGRQUXhnNDVWbzh2V29raGwzOXQxSWVfc2lMUXUyVDlNNzFZM0tsOUh6RXRLMnZuQkpXb2txaks2a2Y2dXU2b1hfdWg5N0EtcWc1eWk3eUkzWF9YZ09jZnhZMk54cGZZNDZtZ0NuRQ?oc=5",
-     "published": "2026-12-20T04:41:15+00:00"
-    },
-    {
-     "title": "Avustralya İçişleri Bakanlığı son siber saldırı dalgasında vuruldu",
-     "title_original": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-     "summary": "Son haftalarda ülke çapında bir dizi siber saldırıdan çok sayıda kuruluş etkilendi.",
-     "source": "BBC",
-     "also_in": [],
-     "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-20T05:26:43+00:00"
-    },
-    {
-     "title": "Güney Afrika'da Örnek Bir Göçmen mi, Yoksa Bozuk Sistemdeki Dolandırıcılığın Kanıtı mı?",
-     "title_original": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
-     "summary": "Nijerya doğumlu bir adamın Güney Afrika'da kalma mücadelesi, bazılarının göçe karşı tepkiyi körükleyen gizli, verimsiz sistem olarak adlandırdığı şeye ışık tutuyor.",
+     "title": "Birleşik Krallık Mahkemesi, Eşinin İngiliz Kaşif Ranulph Fiennes Üzerindeki Vekaletini Askıya Aldı",
+     "title_original": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
+     "summary": "Parkinson teşhisi konulan ulusal bir figür olan 82 yaşındaki Sir Ranulph Fiennes'in arkadaşları ve akrabaları, karısını nerede olduğunu gizlemekle suçlamıştı.",
      "source": "New York Times",
      "also_in": [],
-     "link": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
-     "published": "2026-12-20T05:01:06+00:00"
+     "link": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
+     "published": "2026-12-20T17:24:19+00:00"
     },
     {
-     "title": "NCAA Kolej Basketbol Sıralaması: AP En İyi 25 Basketbol Anketi",
-     "title_original": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll",
+     "title": "ABD'nin casusluk yetkileri, Kongre'nin nihai onayı vermesiyle birlikte geçici olarak uzatılacak",
+     "title_original": "US spy powers are set for a temporary extension as Congress gives final approval",
      "summary": "",
      "source": "AP News",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiclRXTGdGRmhNSVBZOEhVMjdaWTFWdXIwOFA4UTd6T0plQTJ0UmZlSUE2WEMwQmYzQ0NJam1KcWhVLVZXY1cwYWNKTU9GRjY4MXJacTlKX3BUdnlCYW1TdnVVX3pHcTQ?oc=5",
-     "published": "2026-12-20T04:42:04+00:00"
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObmZEQUZSUmxKNThTNHVKR25oelgzV1c4dUg1b2g2bGlHLWhxaUZnS3g2UXY1SXF2Vnl3NzlyQWtPN2tiUWZNQzNITEVVV1pvazVTbEdMQmdib01vNnhzY0ZZeVJZLXE3Y205YlNWVHNDaGlEZnhrMDQzTlBVZUhtRGRCRU1zV09Yc1dlMXpaLS1nRF95VzFIbXFfbzhxS1lrUHRKWkdB?oc=5",
+     "published": "2026-12-20T17:13:00+00:00"
     },
     {
-     "title": "Netanyahu protestoculara yeni İsrail hükümetiyle 'her yerde' savaşmalarını söyledi",
-     "title_original": "Netanyahu tells protesters to fight new Israeli govt 'everywhere'",
-     "summary": "Tel Aviv'de binlerce hükümet karşıtı protestocu Cumartesi günü yeni İsrail Başbakanı Gadi Eisenkot'un bu ayın başlarında göreve başlamasından bu yana en büyük mitingini yapmak için bir araya gelirken, hükümet Arap vatandaşlarını hedef alan protesto şiddetine karşı uyarıda bulundu. Eski başbakan…",
+     "title": "First Lady Melania Trump, Cumhuriyetçilerin Epstein iddialarını 'yalan' olarak nitelendirdi",
+     "title_original": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+     "summary": "Thomas Massie Pazar günü geri adım atmadı ve First Lady'nin yorumlarını siyasi \"dikkat dağıtma\" olarak nitelendirdi.",
+     "source": "BBC",
+     "also_in": [],
+     "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T17:12:28+00:00"
+    },
+    {
+     "title": "Ukrayna, Kırım Köprüsü'ne Yeni Saldırılar Başlattı",
+     "title_original": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+     "summary": "Rusya'yı işgal altındaki Kırım Yarımadası'na bağlayan tek yapıyı yok etmek uzun zamandır Ukrayna'nın ana hedeflerinden biri oldu.",
+     "source": "New York Times",
+     "also_in": [],
+     "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+     "published": "2026-12-20T16:54:43+00:00"
+    },
+    {
+     "title": "İsrail Başbakanı, şiddetli hükümet karşıtı protestoların ardından 'teslim olmayacağına' söz verdi",
+     "title_original": "Israel PM vows no 'surrender' after violent anti-government protests",
+     "summary": "İsrail Başbakanı Gadi Eisenkot, önceki gece hükümetine karşı düzenlenen protestoların kaotik şiddete dönüşmesinin ardından Pazar günü \"teslim olmayacağına\" söz verdi.",
      "source": "Al-Monitor",
      "also_in": [
       "France 24"
      ],
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbWhaYjhTTnhOYmdPT0ZsbFVEbnEtdEZFbkh0WWdYaGZZTjZZaXhtVXFGVnFjRGlqQncwcGEtazR2LUtLbkVUSlFzd3lvT1NnRFg1a2xWdE5JSXI2OENNQ3NJVFBpaVU2Z2ZlS21VWWVLOFR0Q09UZ1UxMFhvZGtYSVdBM09MV09yZk1kbFBVTWZvVVctT1RCLWR1MG9jQ2JlU2N0MkR1TE0?oc=5",
-     "published": "2026-12-19T20:15:20+00:00"
-    },
-    {
-     "title": "Vance muhafazakar konferansta yuhalanırken heckler'a sesleniyor",
-     "title_original": "Vance calls out hecklers as he's booed at conservative conference",
-     "summary": "Başkan yardımcısı, daha önce 2025 yılında vurularak öldürülen yakın arkadaşı Charlie Kirk'ün yönettiği Turning Point USA organizasyonunun düzenlediği AmericaFest'te konuşuyordu.",
-     "source": "BBC",
-     "also_in": [],
-     "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-20T04:15:07+00:00"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPelhQN2FDVVZ0b0wtQ1R6RXBtNk8teHdxb3YzLXBFVjdQN1cyUUpRaHNxeDFCUTNpUzZWOUJHS2dwOTU4cEdYcXl1QWxtdndVZ0Z0ZXNJR1N1MVc5VWtpTnU4bTltNmVzSVZMUEZwWGtKSU1FWWFreFoxamtjVWUtcmFIbURLSDhsWWdySll2ZERHSURmR1NvMUNVcmQ2dGRQdUI2MFFtZ1lBeHluaUZkOA?oc=5",
+     "published": "2026-12-20T08:34:12+00:00"
     }
    ]
   },
@@ -280,85 +318,98 @@
    "name": "Teknoloji",
    "items": [
     {
-     "title": "FAA ihbarcısı, yapay zekanın kullanıma sunulmasının hava trafik kontrolörlerini 'kafasını karıştırdığını ve hayal kırıklığına uğrattığını' söyledi",
-     "title_original": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-     "summary": "Federal Havacılık İdaresi'ndeki bir hava trafik kontrolörü, SMART sistemi adı verilen bir yapay zeka aracının \"aceleci entegrasyonunun\" meslektaşlarının \"kafasının karıştığını ve hayal kırıklığına uğradığını\" söyledi.",
+     "title": "Amazon ve Google Artık Yaklaşık 575 Milyar Dolarlık Antropik Hisse Senedinin Sahibi",
+     "title_original": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+     "summary": "",
+     "source": "Yahoo Finance",
+     "also_in": [
+      "24/7 Wall St."
+     ],
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbndSS1hlcGc2a3hxQzc3cy1HQzRiQzFQODhJanltNkJRVlJnYjAtT3dDVkFnT0NfdWtVQ2tZZm1yZER6aFMySnV2dWtPOVNpRXlJemJzbjYzTHpiamhfRG5vdDdHQnBoRU5rRk9jT0dfQjR6d2FCNk1pSEIwNXdKVGpIS3hIZjVzM1d5MXZYMFYwaEd3?oc=5",
+     "published": "2026-12-20T15:38:30+00:00"
+    },
+    {
+     "title": "OpenAI'nin Skydive'ının iPhone'umda Serbest Kalmasına İzin Verdim ve Zar zor Ayak uydurabildim",
+     "title_original": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+     "summary": "OpenAI'nin masaüstü temsilcisi Candy Crush oynadı, TikTok DM'lerime yanıt verdi ve bir çift Doc Martens için pazarlık yaptı. Korkunç hızlı ve bana 20$ indirim kazandırdı.",
+     "source": "WIRED",
+     "also_in": [
+      "Wired"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3NuX1pkSmpFYVhhdkh4NGpqOFFiSXhVTmhYU0Z3cVNVTm1XUk1Rc2VQaGphS2QzNVU3Zy1TLWEzdG4zTjZUb3JYeEVqTXd5MVF4WG9VNGxtbXNIdUh2YXUtWVh1eFhUQXJVb05MQ3NfN0xCMlN1TlowTjlpNEpmeXBWa2FXVHdLUmp4NmlNMUlsbGNwcms2d1FYaw?oc=5",
+     "published": "2026-12-20T10:30:00+00:00"
+    },
+    {
+     "title": "Senato, Nvidia skandalının ardından çip ihracatı kontrol yasa tasarısını onayladı ve Meclis'e gönderdi",
+     "title_original": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+     "summary": "",
+     "source": "CNBC",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+     "published": "2026-12-20T17:39:54+00:00"
+    },
+    {
+     "title": "Sonraki Opus Modelinde Antropik 5 Yapay Zeka Eğitim Alanını Engelliyor",
+     "title_original": "Anthropic Blocks 5 AI-Training Areas in Next Opus Model",
+     "summary": "",
+     "source": "shattered.io",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdDBxbFpwYVlQVXpZOThNM3dZZWR6RTZzQ0lfYVM0c0FOTWpyS0hFbTc5cTk0V0dBakVYNi1MOUpkZjFVYWo1WU9XSFI4S0N5SXh0ZnlmOU1xM002OFNFLWdUQ3pCVDBQREt2Y3NPeWhIRkhMVGFOSmNraXNBY0dKbDNaUHJ2NENGMHhDLQ?oc=5",
+     "published": "2026-12-20T17:32:37+00:00"
+    },
+    {
+     "title": "Nvidia ve Süper Mikro Bilgisayar: Hangi Yapay Zeka (AI) Hissesi Daha İyi Satın Alınır?",
+     "title_original": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
+     "summary": "",
+     "source": "The Motley Fool",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTGJyV1UwV3RlYzZlZUpidFZ0b2NULTlFMUQxWlVjOTEwQUhMZHJ2eVRWUGtsM1pUWkViMGdpcHhMNk5OOTZQb09vWHNkb3RiMzJaVHRhbGowT2VFOXpDLXh6cFNTaWRFb3R0V1B4LWRVRDNBakxGVkRUWHlUMkNKbWZGSVZqaV9TVEVXWXB3ZVlJMXlKZFVBT3F4S0FpZC11enMtYVFKbjhXT3lLRmJUenFiWkM2OWtUYk5wV3ZYUGdyb3VRSElhNQ?oc=5",
+     "published": "2026-12-20T17:30:01+00:00"
+    },
+    {
+     "title": "Timothée Chalamet, yapay zeka korkulukları talebiyle SNL'yi kapattı",
+     "title_original": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+     "summary": "Timothée Chalamet, \"Saturday Night Live\"a ev sahipliği yaptığı dördüncü görevini bir F-bombası ve yapay zeka endüstrisine bir çağrıyla tamamladı.",
      "source": "TechCrunch",
      "also_in": [],
-     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-     "published": "2026-12-19T20:43:28+00:00"
+     "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+     "published": "2026-12-20T17:26:34+00:00"
     },
     {
-     "title": "Anthropic yapay zeka araştırmalarını güvenlik nedeniyle mi kısıtlıyor yoksa rakiplerine 'diz çökmesi' için mi?",
-     "title_original": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-     "summary": "Anthropic, \"Bu yaklaşımın popüler olmayacağını düşünüyoruz\" dedi.",
-     "source": "TechCrunch",
+     "title": "Senato, Nvidia tartışmasının ardından çip ihracatı kontrol yasasını kabul etti",
+     "title_original": "Senate passes chip export control bill in wake of Nvidia controversy",
+     "summary": "",
+     "source": "The Washington Post",
      "also_in": [],
-     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-     "published": "2026-12-19T20:05:57+00:00"
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5",
+     "published": "2026-12-20T17:06:30+00:00"
     },
     {
-     "title": "Yapay zekanın iyileştiği ve tepkilerin kötüleştiği yıl",
-     "title_original": "The year AI got better, and the backlash got worse",
-     "summary": "Bugün, Verge kıdemli AI muhabiri Hayden Field, yıl sonu AI incelememiz için geri döndü; burada AI ve onu nasıl ele aldığımızla ilgili sorularınızı ele alacağız. Ve ele almamız gereken çok şey vardı. Bu, yapay zekanın sohbet robotlarından ajanlara dönüştüğü, modellerin şaşırtıcı derecede daha yetenekli hale geldiği yıldı ve…",
-     "source": "The Verge",
+     "title": "OpenAI, artan mali kaygılar nedeniyle daha zorlu kredi koşullarıyla karşı karşıya: Rapor",
+     "title_original": "OpenAI faces tougher lending terms amid growing financial concerns: Report",
+     "summary": "",
+     "source": "Anadolu Ajansı",
      "also_in": [],
-     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-     "published": "2026-12-19T15:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkpTQ0FHT0dob3RQYkhFT0Y4VVlndkh6b1RIWlFiaXd1ZWFUclYwN2p6WDhZSmtnOXg0QkdfeUJCRmtFTGlMU2xqaTdPOERVVW91Ym5jeGFqeUJqV0xWdk5WS1lkMzFWMXlDcWhaTk53NGpPaTg4bXpTeUxMME1FaFBYNi1kelpJb0VlSzFvMllwdVozYTc1dmZpeE1Cd3ZuaDJjVjdUUURPMWJVbXprSWJXS1VGdkdETHQyaWVtOEVWYlVJ?oc=5",
+     "published": "2026-12-20T17:05:32+00:00"
     },
     {
-     "title": "Elbette yapay zeka GTA VI'yı yapamaz",
-     "title_original": "Of course AI can’t make GTA VI",
-     "summary": "Bu yılki en büyük ve en etkili kültür parçası, büyük ölçüde insanlar tarafından yapıldığı için dikkate değer. ABD'de şimdiye kadarki tüm video oyunları arasında en büyük lansmanı gerçekleştiren Grand Theft Auto VI, büyük bir teknik başarıdır, ancak aynı zamanda özenle hazırlanmış bir başarıdır.",
-     "source": "The Verge",
+     "title": "Senato, Nvidia'yı hedef alan çip kısıtlamalarını 11. saatte kabul etti",
+     "title_original": "Senate passes chip curbs targeting Nvidia at 11th hour",
+     "summary": "",
+     "source": "Politico",
      "also_in": [],
-     "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-     "published": "2026-12-19T14:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0JwRFlHekFiV1ZBVjMxbnlrV1FhbmFhenN1YUN4LTFBTl8xSVk2ekRWVm9ZOVVid2tFdWFBSnVEOGhJNmVBS05YT2pPalVnSzlkeU1iMVNtanJfdnk3MnNsYjVwY1VTQThXN3NsYlA4b0R1dVdVZkR6MzZ0NDBjUmFOUmk0c1NLQ2pUVnc5VDFxaHhiVklGZDBtUHVZeGQzeGl0Zk05Zw?oc=5",
+     "published": "2026-12-20T16:42:00+00:00"
     },
     {
-     "title": "2026'nın en sevdiğimiz Kurulumcu şeyleri",
-     "title_original": "Our favorite Installer things of 2026",
-     "summary": "Merhaba arkadaşlar! Dünyanın en iyi ve en Verge içeriklerine yönelik rehberiniz olan 156 No'lu Kurulum Programına hoş geldiniz. (Eğer burada yeniyseniz hoş geldiniz, sıcak kalın ve ayrıca tüm eski basımları Installer ana sayfasında okuyabilirsiniz.) Bu hafta Mira Murati ve yapay zeka bilgisayarları hakkında okudum…",
-     "source": "The Verge",
+     "title": "ABD, çip kaçakçılığı nedeniyle Nvidia destekli üç Japon yapay zeka firmasını kara listeye aldı ve onları Varlık Listesine ekledi; bu hareket, Nvidia Ticaret Sec.'nin incelemesi sırasında geldi. Lutnick'e çip kaçakçılığı suçlaması",
+     "title_original": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling",
+     "summary": "",
+     "source": "Tom's Hardware",
      "also_in": [],
-     "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-     "published": "2026-12-19T13:00:00+00:00"
-    },
-    {
-     "title": "'Dune' Evreni Yapay Zeka Silahlarından Nefret Ediyor. Hepimiz Yapmalıyız",
-     "title_original": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-     "summary": "Frank Herbert'in Dune romanları \"düşünen makinelerin\" yasaklandığı bir evrende geçiyor. Belki 21. yüzyıl insanı buna dikkat etmeli.",
-     "source": "Wired",
-     "also_in": [],
-     "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-     "published": "2026-12-19T11:00:00+00:00"
-    },
-    {
-     "title": "Sınır Kontrolü Verilerinin Açığa Çıkmasının En Kötü Kısmı Ünlüler Değil",
-     "title_original": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-     "summary": "WIRED, seyahat verilerinin yaygın şekilde açığa çıktığını ortaya çıkardığından beri, birçok ülke kusurlarla ilgili soruşturma başlattı. Ancak etkilenen bireyler olası gizlilik riskleri konusunda bilgilendirilmedi.",
-     "source": "Wired",
-     "also_in": [],
-     "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-     "published": "2026-12-19T13:00:00+00:00"
-    },
-    {
-     "title": "İnceleme: Dune Bölüm III ile çağlar boyunca sürecek bir bilim kurgu üçlememiz var",
-     "title_original": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-     "summary": "Titreşimler harika. Paul Atreides'in hikayesindeki göze çarpan tutarsızlıklar hakkında çok fazla düşünmeyin.",
-     "source": "Ars Technica",
-     "also_in": [],
-     "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-     "published": "2026-12-19T21:46:30+00:00"
-    },
-    {
-     "title": "Trump, petrol ve gaz için gevşek metan kurallarını sağlamlaştırmayı hedefliyor",
-     "title_original": "Trump aims to cement lax methane rules for oil and gas",
-     "summary": "Yönetim, petrol sahası altyapısından kaynaklanan emisyonlarla ilgili uzun süredir devam eden mücadeleyi sona erdirmeyi umuyor.",
-     "source": "Ars Technica",
-     "also_in": [],
-     "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-     "published": "2026-12-19T12:15:32+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORUFNMHRaaGZQeXM3YmFfY3ZJQWJ5U2F0ZWJDUUQ4dGJLVHIxUFhISF9KS191YXJXUGF6Tm4tdjJkZUlBOEh2eldsXzhtdlRYM09QT1Z6Y0FLWEtpSlhJT19uVERPRkZrb0Exci1sckM5Ukl5ZDUxTTZ3VUpvZVhzaG1DdXdWMk1PWHg4V3VOOVR5U2pMT2U0MXJ0WDhFSHVaUjIwSGJLU0lpNVktcVVXT2piYzRJb3VOUnhqNHFPSklXdmxEQUhGSm8xdU9PZmhuelUyY0QtWWZfXzYtTmNzZzJxcXJhaVpOUGhDalYxQnIyR1FOdEdvXzluemU5TDhlcDBKcVpwbmZpcUJJeWUxVlA0QmY1ZjNGYnNaNjRjdUJkVVlKcFN1dGQyWW5fMFhrQlNsdHlnSzh5MTgyMV9pYURB?oc=5",
+     "published": "2026-12-20T16:31:45+00:00"
     }
    ]
   }
