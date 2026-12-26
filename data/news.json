@@ -1,99 +1,102 @@
 {
- "updated": "2026-12-26T05:37:51.015265+00:00",
+ "updated": "2026-12-26T17:28:32.554751+00:00",
  "sections": [
   {
    "id": "turkiye",
    "name": "Türkiye",
    "items": [
     {
-     "title": "Bu Yıl Türkiye'de 42.000'den Fazla Afgan Göçmen Gözaltına Alındı",
-     "title_original": "Over 42,000 Afghan Migrants Detained in Turkey This Year",
+     "title": "Endonezya Türkiye'den S-400 hava savunma sistemi almayı planladığını yalanladı",
+     "title_original": "Indonesia denies planning to buy S-400 air defence from Turkey",
      "summary": "",
-     "source": "thekabultribune.com",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SVHpfOGhtTFoxV0NDcFF0cjR6VW9lRllUVkdGZHFfTGc0S3dCblJ1S19rNkhxNDBWNFpzOTRJSDBGbXZwQTFuaEgwMXh1b1U?oc=5",
-     "published": "2026-12-26T04:59:10+00:00"
+     "source": "Reuters",
+     "also_in": [
+      "Al-Monitor",
+      "Middle East Eye"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
+     "published": "2026-12-26T09:26:14+00:00"
     },
     {
-     "title": "Endonezya, Türkiye'den S-400 Hava Savunma Sistemlerini Aldığını Reddetti",
-     "title_original": "Indonesia Denies It Is Receiving Turkey’s S-400 Air Defense Systems",
+     "title": "Türkiye, Çad'daki ölümcül Boko Haram saldırısını kınadı",
+     "title_original": "Türkiye condemns deadly Boko Haram attack in Chad",
      "summary": "",
-     "source": "The Defense Post",
+     "source": "Anadolu Ajansı",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbGV1WHpXbXQ2UHFlcjZvNW9FeFo4cHZzVHQyNzlHMThqZmRuNWhrM2RoRE5oU3NhcFlpazdjY24xU1g2R1lfeW01QU0yTTJSSVdxaU1lcVFFWHR5N2NId1pUN0xXR2FUMWktaThRXzg4QkZ5NWRQUFJMaE5WWGQ1dWdfZ3pHSUR1c1lrQ2VmWEJjSjJjR2JoeWtCSUg0bkU5Z2l0Tk1LdWU?oc=5",
-     "published": "2026-12-26T04:17:02+00:00"
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZGx5dE9veHdzOWd0OXBWQ3A3Y2ljRFBPUXNTaC04ODJmRmlsaEdvWGpJdmNxN2tldjFOX3JYWmVsN2h0R0NUZHp1aXpvNl83UUFoUGM4ZVhyajZSbFBFNndXVlUxdG1RaVVnMzE5aDFkVXVTZ1ZpWXRkRnN5SUkwM1FWWXFTY2pmZmJyQ3BNQQ?oc=5",
+     "published": "2026-12-26T17:00:50+00:00"
     },
     {
-     "title": "Trump'ın Erdoğan'la yaptığı F-35 Anlaşması Kazanç Sağlarken Türkiye, Rus S-400 Savunma Sistemlerini Endonezya'ya Yüklemek İçin Harekete Geçti",
-     "title_original": "Turkey Moves to Offload Russian S-400 Defense Systems to Indonesia as Trump's F-35 Deal With Erdogan Gain",
+     "title": "Konsey, Türkiye Meşesi onarım anlaşmasını onayladı",
+     "title_original": "Council approves Turkey Oak repair agreement",
      "summary": "",
-     "source": "Benzinga",
+     "source": "chronicleonline.com",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPajA3b1JNdVRWMHU4cmVHUzZReVlEcWVzWVBVS0xJZ0huN0VjNThBYXZPSjI2b0NzaEJQYjNJbHhXYUhWaGZyVmRIZHh0X1lORFdTbktPd0pBV2U1YlFBSlZuVEd6ZEJxZFNxa0dLU2R1Vi1ZbWNvQTZQeGR5Qm83VDgwQ3hjMUxSTEU4WmszYw?oc=5",
-     "published": "2026-12-26T04:12:07+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaWlxbElNdlRXZDliR25JUFMtcU1kMndrRFVhdFNQbjl3YUhmZjBHcGYwOUROQnR0SGsyRXJLRHVHNlJuVFhzaVRNTXpfek9IZ2FJWGVVVEU4M0tiT2JSbmJuejdxUmwya0NhVFVHWERzcXNYRDl0X3dVUG4waWNDRkh2MlF2eU5QeWF2YS1PWldMeUpFWlVxRGpaYjJ2UExZZXNSSXZNTVlneEtWaEhqYWtlN2FjZ1I3Qk1kMUNWQ0dPR1pGblFnZ2NHSzR6T3dBeldV?oc=5",
+     "published": "2026-12-26T16:58:00+00:00"
     },
     {
-     "title": "İsrailli araştırmacılar, Türkiye'nin Suriye'nin hava savunmasını yeniden inşa edebileceği konusunda uyardı",
-     "title_original": "Turkey could rebuild Syria's air defenses, Israeli researchers warn",
-     "summary": "",
-     "source": "The Jerusalem Post",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91S1hRam5Fb0VsNDZQb0xhNVZKem5qemdTSHhmZV9iSlJuR25RSWgxMDlWaWdUN21reGZYZ1NHdGJ2TmE4dUtqZFFZdklTazVOWS1iSVlhUy1sMWtP?oc=5",
-     "published": "2026-12-26T03:19:49+00:00"
-    },
-    {
-     "title": "Türkiye, Trump'ın İran'a uyguladığı ekonomik ablukanın anahtarına sahip",
-     "title_original": "Turkey holds a key to Trump’s economic blockade of Iran",
-     "summary": "",
-     "source": "Iran International",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0akhVa3ZRd0t4TDMzZk1IZnJQY3Y1dEl2WDJoRUcyeWh5UWdqdi1kYnp2eEc5WmVxcEJJWW4wOHpYanJ2ZElsazhwcUVPWEJ2eUE?oc=5",
-     "published": "2026-12-26T02:55:56+00:00"
-    },
-    {
-     "title": "Marka: Mattel (Türkiye)",
-     "title_original": "Brand: Mattel (Türkiye)",
-     "summary": "",
-     "source": "Box Office Mojo",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcms0bkRsWUNqMHdQOERmZVR3MkptekZhLVRyckY5OENNM2xXbXpSQ3RqdnAzTkNuM1pPSE9wVHVoUzRqaFhwdDVfcW4wTmtuNnM2OXlvS2NOWWYyV0swUi1LZTJnZ0tPWF9fMTNwU1htcHlKcEpSV3lUa09PMmpIYmhTSGo2MjFsd05FVC1hQ29nRVZlNTd5bw?oc=5",
-     "published": "2026-12-26T02:27:37+00:00"
-    },
-    {
-     "title": "Türk ve Çin mantıları yüzlerce yıllık mutfak geleneklerini Pekin'de buluşturuyor",
-     "title_original": "Turkish, Chinese dumplings bring centuries-old culinary traditions together in Beijing",
+     "title": "Türkiye, kara para aklama soruşturması kapsamında 18 yasa dışı ödeme sitesini kapattı",
+     "title_original": "Türkiye shuts down 18 illegal payment websites in money laundering probe",
      "summary": "",
      "source": "Türkiye Today",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcTMwTlVZTmJSN1g4RFRhdU5YeVhlN3R2WHFhRk1UUi1waVVja2Q1Wl9sMmVCNGpydm5pLWViVl9xVVJ6TlZ3WFkwTThiRFlmbXJYODRINW1jaFdseTdPVGRnQUdMdmZJaG9mSkxiUDRfa3J4X3c4Ti01TjM5SXJhX1BnUlRuM3ZpcDFsb1ZjcnliakZWSjMzTWotWHEtb0NaNThQYlRxV19ONEpRdHVrTGRITFNfOXB3emRiVHd5ZjE1b1o1V2MxcjZOTmo?oc=5",
-     "published": "2026-12-26T02:08:49+00:00"
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajV1dkJvWlpDS1ozSmQzNUJBbkRDcnJHSHBUaTJsY1hrYTJrbFdEQ0U1dTcwbHMwdFBKbUp5NkVfcXVVOFBsSXRJcVYzNlI1ZEdmQjVHOG43RXVlODRJZDJwS3hOZEI1UEZORjF4MlZNU0RGeGFPRzZRMWxPaFlDVm1WRm4yZXBvaHJGTkQwOHRnUHN3N2FETFVPdVJEMHVFeHRFS19UclpXM1dsSGpLX1Vaems3UVU?oc=5",
+     "published": "2026-12-26T16:15:52+00:00"
     },
     {
-     "title": "Türkiye'de Kayısı Fiyatları Rahatladı, 26 Aralık 2026: 7,05 Euro/kg FCA",
-     "title_original": "Apricot Prices Ease in Türkiye, 26 Dec 2026: EUR 7.05/kg FCA",
+     "title": "Türkiye ilk kez Dünya Hızlı ve Yıldırım Satranç Şampiyonasına ev sahipliği yapıyor",
+     "title_original": "Türkiye hosts World Rapid and Blitz Chess Championships for first time",
      "summary": "",
-     "source": "CMB News",
+     "source": "Anadolu Ajansı",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOUV1WkF2MjgyOUxaZkNHLVVyT25YSHpIV0xhRi1PZGtaclpWdjNxNTJCRGNCa0c1dE9kLXRXbFU3VVRwQ2h3MlcycXJUNWZVOGN4MEhRdUN2WUl3X1pacFRoRU1WZkhnNVgzdnotTjVleU9aTlB3djd4b3VXOWplWTlMenIySlpxUHc?oc=5",
-     "published": "2026-12-26T02:00:09+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRG91RDFfTUVLc3hxaHV4NVN3bUN6ZFRsWmxCYW1vT1Z5WldDTklybVhfZy1BbVFXNXBZejZVX2JySGV3OGVlZ3h6MzBFN293cjBVZS1PQXI3cWFXZGxLaDlTSWNZSXY2YXp2UllBOUFpX0tDTmdSdUR5cmdlY1FKQmVkOE90S2Rkb1pYVU8zdWJaZ21yZGlFNlRUZW9qMExHaURFV0ZnRkM?oc=5",
+     "published": "2026-12-26T15:06:03+00:00"
     },
     {
-     "title": "Birleşme yanlısı partiler Kuzey Kıbrıs hükümetini kurma konusunda anlaştı",
-     "title_original": "Pro-unification parties agree to form Northern Cyprus government",
-     "summary": "Bu, 2019'dan bu yana ilk kez Türkiye'nin cumhurbaşkanı ve başbakanının yeniden birleşme konusunda aynı fikirde olduğu bir durum.",
-     "source": "Al Jazeera",
-     "also_in": [],
-     "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-     "published": "2026-12-25T23:50:58+00:00"
-    },
-    {
-     "title": "Erdoğan, BM şefi Guterres ile yaptığı görüşmede Gazze ve Sudan'a desteğin süreceğinin sözünü verdi",
-     "title_original": "Erdogan vows continued support for Gaza, Sudan in call with UN chief Guterres",
+     "title": "Türkiye'de MİT, yasa dışı bahis ve dolandırıcılık ağlarına nakit akışını kesti | Günlük Sabah",
+     "title_original": "Türkiye's MIT cuts off cash flow to illegal betting, fraud networks | Daily Sabah",
      "summary": "",
-     "source": "TRT World",
+     "source": "Daily Sabah",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QOC01UGZESHNXZjB1aE1VQjUteWgyNVJWR2FvOTQ2ZEFBM0ZWdllURkZlOFRrZTlqWnp2YXctOTRCNUlGVXdyejVCQldtREktSW1nMDZNV28?oc=5",
-     "published": "2026-12-25T20:11:39+00:00"
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbGZxckhrVmphUHFYbHFGR0F5ejlKV2pwdGRDZ19CNjJzWnhQbHdweFFiOHpkcF9JNWsxUkx2RTRlNjFnSFItNTNnZmN1UkkyUjB6cGF3ckpDTW1GUDV6TU9oVG40UlJHdjM4M3J2N3dGVzFfNXQ2UENyQVZzTkxvcTlYeUVHRlRVd0dTRVVRY0taeTUzMDEtLWR6R3pONnhzcUN5cVRPOFNDLVBOZjlxYXQ3TF8tZ9IBuwFBVV95cUxNT1A3MEJVN2I4Vm1GWWY4WUVwTlRjVG16eFVfc3JqaGozc0ptSjRmRGJtWXoxb0JuN3lDbklaT2g0cmxMR3JnMGo0d0dETGpvQjg2M3p2Z0FwdDVScHNjZUlvOXBXXzh0LVhRYjlHZG1WMDFtelF6UEpYMnMxeWg4T0wydGVwSFYtMENFaXNCUGVtd3BXc0dVQkdWOExQcXp5R0JfSXZoLTBTVnotTVp5SUhOeWR4eXZPbEdJ?oc=5",
+     "published": "2026-12-26T14:15:00+00:00"
+    },
+    {
+     "title": "Türkiye, Koordineli Saldırıda Fırkateynden Bir Çift Kamikaze İHA'yı Fırlattı",
+     "title_original": "Turkey Launches Pair of Kamikaze Drones From Frigate in Coordinated Strike",
+     "summary": "",
+     "source": "The Defense Post",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYUNUZ096VGYxQUo3Vks5aUxuUzlnUjJDOHFYWmU5dXJCU3pQV3pabm9MQzd5TkNDZnpRLW5CekNqeDI5S1g5bG1GZEY1R3E2MWFKMHZhdHNzYkRtN2pSZ2lyMVZ0YWNvOTFRS193MnBKNjJnSWxKc3l6SDJhLXJ6MlIwNVNTaDZ0dC15b2R3c2tES3NTanNwbmVlbmI4TXJvWjhIOW5MbUVQS1lRcEJDUGVXcw?oc=5",
+     "published": "2026-12-26T14:06:02+00:00"
+    },
+    {
+     "title": "Türkiye İşini Diplomatlarımıza Bırakalım",
+     "title_original": "Let’s Leave Dealing with Turkey to Our Diplomats",
+     "summary": "",
+     "source": "The National Herald",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ19UdW1HdjdfcnRkeHNpd0RMRm93Qm9PRDdzSkNyRFZZbHpHWHhrZTk2REJ2TUlXWXNVcGgtWWN0Wl9DLWRnUTZ5bERUbzFFVlZscXh6enhSZGhfN0FPNkg0MnNycGctNTZvVHhDcmNicTdjM08tX1RmN2hmQm9sbnJwSXA0MnFiY2c?oc=5",
+     "published": "2026-12-26T13:53:33+00:00"
+    },
+    {
+     "title": "Türkiye'nin fon krizine bağlı aracılık 737 milyon liralık tahvilde temerrüde düştü",
+     "title_original": "Brokerage linked to Turkey’s fund crisis defaults on 737 million lira bond",
+     "summary": "",
+     "source": "Turkish Minute",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnFXWEZkcFB5aFZPMjY2SVlSbFpiQlBvT0xEVlRibTBCMDVSM2pJT1pFd19sX2ZYOUJuOFBxX1Y5Yk03Si1pYmM4R0xGUFhQVE9YWEs1U2gzRjBvdHpSTVg2MTZ0RS1PajJ2RzVENU9KeGFDVGo1d2ZYOGcyNWpobzZIUlFwX1pmSTBCUG9DZVRKOFpKNFdSUF9TWWdSQUJmV1hxa2JEeXFiZ3VMQWJtdFZ2Z3hkQdIBuwFBVV95cUxQLUh5eV9kV2o5U2o3QXl5dndvcVVFcmVybUxONFd0TF9Xb1pUWHQyNnJGYkswZWtpVnd1NW9oVUJKekswUEJ0WFN6RzVrUXg2cTFzZVlBSlN0dU5fTzZQOGtIRDJ6OTlGVV9JNFZ0ZEdNVHMzMFo5Mnk4Qkt6b2RvdkVBNGhqYVN0WElzRUpZdWk0NEF0dHJQTjEzRW12U0R0NGJ0ZHl1d3ZjdXJJdEJnYTd2dWZPaDltX0NZ?oc=5",
+     "published": "2026-12-26T13:52:08+00:00"
+    },
+    {
+     "title": "Türkiye'nin doğusundaki depremzedeler eksi 20 °C sıcaklıkta çadırlarda ve arabalarda uyuyor",
+     "title_original": "Earthquake survivors in eastern Turkey sleep in tents and cars at minus 20 °C",
+     "summary": "",
+     "source": "Turkish Minute",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbGlGNV9SeG1iVkxiem5Vb3p4MjVsZmVzd1AzMEdvcXIxQy0xdTFpQlVUejNNZFVoM0Rxc1g5WHp6SUE0eTItZmswLXU2ZDhZbTRieGNtYzRfNHlIYzQ4M2tWQlpGTXNITFVmTHBpakljc0ZkUkh1UklRX2JWNmNuTmZrekJ3UGM2TExqUElsM1J6VExSMmNjVUpITmIyQkpLZ0JYRzdiTzJrRzQ3LUdqNjlwa3B2Z2VsT3fSAb8BQVVfeXFMT2o2NFA0emh3NUV2NFpHUXZPZTQzSnZzbWFTbUlHRzNCU3d5eWpfUUZ4cW52bjYxbElMZlZvX2RBcXZHY1NUZk1PUDNiSWM1OS04SFNkeFBldWp2QUZJbl9Xa3RRRmxrN1BaeG5zOUF3dkdLY1FNajMwV2JpdUU5MlZkSnl1TThsYm1ZNmRva1d1OEtub1BPSGVMc1B6NUVCWUVSYzJPOHVwZHA5X3MwR3dTUWVQWEZOVjlad2pid0E?oc=5",
+     "published": "2026-12-26T13:39:31+00:00"
     }
    ]
   },
@@ -101,18 +104,6 @@
    "id": "ekonomi",
    "name": "Ekonomi",
    "items": [
-    {
-     "title": "Finlandiya, düşürülen cismin muhtemelen Rus seyir füzesi olduğunu söyledi",
-     "title_original": "Finland says downed object was probably a Russian cruise missile",
-     "summary": "NATO hava sahasına saldırılar, Moskova'nın Kiev'e füze saldırısıyla Ukrayna Noel ateşkesinin sona erdiğini kutlamasıyla gerçekleşti",
-     "source": "Financial Times",
-     "also_in": [
-      "AP News",
-      "New York Times"
-     ],
-     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-     "published": "2026-12-25T23:29:11+00:00"
-    },
     {
      "title": "ÖZEL: Sırbistan'ın cumhurbaşkanı adayı, patlamanın nedeninin bilinmediğini, Rusya'yı suçlamak için çok erken olduğunu söyledi",
      "title_original": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
@@ -122,74 +113,87 @@
       "Al-Monitor"
      ],
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
-     "published": "2026-12-26T04:59:33+00:00"
+     "published": "2026-12-26T13:41:27+00:00"
     },
     {
-     "title": "Askeri saldırı korkusu artarken ABD savaş gemisi Küba açıklarında tespit edildi",
-     "title_original": "US warship spotted off Cuba as fears of military strike mount",
-     "summary": "Washington ile Havana arasındaki gerilim aylardır artıyor ve Başkan Trump bir saldırıyı göz ardı etmiyor.",
+     "title": "Rusya, ateşkesin sona ermesinin ardından Ukrayna'ya füze saldırısı düzenledi",
+     "title_original": "Russia launches missile strikes on Ukraine as ceasefire ends",
+     "summary": "Kiev'in bazı bölgelerinin elektrik ve susuz kalması nedeniyle en az bir kişi öldü, 13 kişi de yaralandı",
+     "source": "Financial Times",
+     "also_in": [
+      "BBC"
+     ],
+     "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+     "published": "2026-12-26T13:23:33+00:00"
+    },
+    {
+     "title": "Pakistan, Barrick mayın saldırısı haberi nedeniyle El Cezire operasyonlarını durdurdu",
+     "title_original": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+     "summary": "",
      "source": "Reuters",
      "also_in": [
-      "Al Jazeera"
+      "Al-Monitor"
      ],
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-     "published": "2026-12-26T04:44:53+00:00"
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWlpPY2NjTjI1OXlKR0Rack5HWmVaUVhIajhkNWNabkQ1Ull3dmdQUnFFZTI3SHQxanExZ3dqaVR1amo3WkhDcWVUM0NVbGYtTEwwT19zWlF0TU9PNGpGYm01T2x3SHlsX29vUmcydnlUSW1KQjZuZEpqVDFUX2daRmV1NHRCNjhxQk5VZk9QcVQyTV9KYzFGcUFRbzJhWVNmS0NOaFJ3WEFBNUVpcVNrZ25hbUVfTlBDaGNuQ3k0dER3cDltbWZCT2FDMUxCZTg?oc=5",
+     "published": "2026-12-26T11:28:46+00:00"
     },
     {
-     "title": "Kiev belediye başkanı, Noel ateşkesinden sonra şehrin füzelerle vurulduğunu söyledi",
-     "title_original": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
-     "summary": "Kiev, Rusya ile Ukrayna arasında 48 saatlik Noel ateşkesinin sona ermesinden kısa bir süre sonra füze saldırısına uğradı.",
+     "title": "Kongo, Ebola salgınında ölenlerin sayısının 7 bini aştığını açıkladı",
+     "title_original": "Congo says Ebola outbreak death toll tops 7,000",
+     "summary": "Tıp uzmanları, Kuzey Kivu eyaletinde gözetim ve bakıma erişim eksikliğinden endişe duyuyor.",
      "source": "Reuters",
      "also_in": [
-      "Al Jazeera"
+      "DW"
      ],
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-     "published": "2026-12-26T00:58:44+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+     "published": "2026-12-26T09:34:06+00:00"
     },
     {
-     "title": "Çin, 2027'de Güneş Enerjisi ve Pil Çıkış Kapasitesini Kontrol Etmeyi Planlıyor",
-     "title_original": "China Plans Controls for Solar, Battery Output Capacity in 2027",
-     "summary": "Çin, \"düzensiz ve mantıksız rekabetle\" mücadele çabalarının bir parçası olarak gelecek yıl güneş enerjisi ve lityum pil endüstrilerindeki üretim kapasitesini düzenlemeyi planlıyor.",
+     "title": "Finlandiya, düşürülen cismin muhtemelen Rus seyir füzesi olduğunu söyledi",
+     "title_original": "Finland says downed object was probably a Russian cruise missile",
+     "summary": "NATO hava sahasına saldırılar, Moskova'nın Kiev'e füze saldırısıyla Ukrayna Noel ateşkesinin sona erdiğini kutlamasıyla gerçekleşti",
+     "source": "Financial Times",
+     "also_in": [
+      "New York Times"
+     ],
+     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+     "published": "2026-12-25T23:29:11+00:00"
+    },
+    {
+     "title": "Bir Düzineden Fazla Hava Kuvvetleri Tankeri Florida'ya İndi: Miami Herald",
+     "title_original": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+     "summary": "Miami Herald'ın açık kaynaklı uçuş takip verilerine dayandırdığı haberine göre, bir düzineden fazla ABD Hava Kuvvetleri'ne ait havadan yakıt ikmali tankeri Cuma ve Cumartesi günü Florida'ya uçtu.",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
-     "published": "2026-12-26T04:13:19+00:00"
+     "link": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
+     "published": "2026-12-26T15:56:42+00:00"
     },
     {
-     "title": "Malezya Kralı'nın Kabine Seçimi Zahid'i Hariç Tutuyor, Anwar: Bernama",
-     "title_original": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
-     "summary": "Bernama, Başbakan Anwar Ibrahim'in, Malezya Kralı Sultan İbrahim İskandar'ın istifa eden Birleşik Malay Ulusal Örgütü kabine üyelerinin görevlerinde kalması yönündeki talimatının parti başkanı Ahmed Zahid Hamidi için geçerli olmadığını söylediğini aktardı.",
+     "title": "MLB İş Anlaşmazlığı 2027 Beyzbol Sezonunu Tehdit Ediyor",
+     "title_original": "MLB Labor Dispute Threatens 2027 Baseball Season",
+     "summary": "Bloomberg Spor Muhabirleri Randall Williams ve Vanessa Perdomo, Major League Baseball'daki lokavt ve önerilen maaş sınırı konusundaki anlaşmazlığın 2027 sezonunu nasıl tehlikeye atabileceğini ve kadın sporlarına yeni hayranlar çekmek için fırsatlar yaratabileceğini tartışmak üzere Bu Hafta Sonu Bloomberg'e katılıyorlar…",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
-     "published": "2026-12-26T03:42:02+00:00"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
+     "published": "2026-12-26T14:43:11+00:00"
     },
     {
-     "title": "Dünyanın en sıcak borsasında çılgın yıl",
-     "title_original": "The wild year in the world’s hottest stock market",
-     "summary": "Milyonlarca Güney Koreli olağanüstü bir patlama üzerine bahse girerken hem mutluluk hem de umutsuzluk yaşadı",
+     "title": "Küresel reel konut fiyatları 2008'den beri en uzun düşüş serisini yaşıyor",
+     "title_original": "Global real house prices suffer longest losing streak since 2008",
+     "summary": "Faiz oranlarındaki artışlar ve hane halkı bütçelerindeki baskılar birçok ekonomide emlak piyasaları üzerinde baskı yarattı",
      "source": "Financial Times",
      "also_in": [],
-     "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
-     "published": "2026-12-26T02:00:09+00:00"
+     "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+     "published": "2026-12-26T14:00:09+00:00"
     },
     {
-     "title": "Kiev Noel Ateşkesinin Ardından Balistik Füze Saldırısına Uğradı",
-     "title_original": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
-     "summary": "Ukrayna'nın başkenti Kiev, ABD Başkanı Donald Trump'ın arabuluculuğu yaptığı iki günlük Noel ateşkesinin sona ermesinden saatler sonra balistik füze saldırısına maruz kaldı.",
+     "title": "Petroecuador, El Niño Selinden Sonra Önemli Rafinerideki Üretimi Durdurdu",
+     "title_original": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+     "summary": "Şirket, X hakkında yaptığı açıklamada, Petroecuador'un Ekvador'un en büyük petrol rafinerisindeki faaliyetleri Cuma günü askıya aldığını ve El Niño'dan kaynaklanan su baskını nedeniyle acil durum protokolünü etkinleştirdiğini söyledi.",
      "source": "Bloomberg",
      "also_in": [],
-     "link": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
-     "published": "2026-12-26T01:32:40+00:00"
-    },
-    {
-     "title": "Çin, ABD çip kontrollerinin tedarik zincirlerinde 'büyük şoklara' neden olacağı konusunda uyardı",
-     "title_original": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
-     "summary": "Pekin Ticaret Bakanlığı, Donald Trump'ın ticari ateşkese rağmen kısıtlamaları imzalama kararına yanıt verdi",
-     "source": "Financial Times",
-     "also_in": [],
-     "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-     "published": "2026-12-25T18:18:55+00:00"
+     "link": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+     "published": "2026-12-26T12:50:24+00:00"
     }
    ]
   },
@@ -198,98 +202,107 @@
    "name": "Siyaset",
    "items": [
     {
-     "title": "İran destekli Irak milisleri Kuveyt'teki ABD üssüne saldırdığını açıkladı",
-     "title_original": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+     "title": "Boko Haram saldırısında 56 Çad askeri öldürüldü",
+     "title_original": "A Boko Haram raid kills 56 Chadian soldiers",
+     "summary": "Ordu, Cuma günü yaptığı açıklamada, Boko Haram'ın Çad Gölü bölgesindeki bir Çad askeri devriyesine düzenlediği saldırıda 56 askerin öldüğünü ve 145 askerin yaralandığını söyledi. Ordu sözcüsü General Chanane Issakha Acheikh, çatışmalarda grubun 200'den fazla militanının öldürüldüğünü söyledi.",
+     "source": "AP News",
+     "also_in": [
+      "Euronews",
+      "France 24"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
+     "published": "2026-12-26T12:45:00+00:00"
+    },
+    {
+     "title": "Irak, milis tehdidi sonrasında ülke çapındaki güvenlik güçlerini en yüksek alarma geçirdi",
+     "title_original": "Iraq puts nationwide security forces on highest alert after militia threat",
      "summary": "",
      "source": "Reuters",
      "also_in": [
       "Al-Monitor"
      ],
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-     "published": "2026-12-26T00:34:22+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+     "published": "2026-12-26T15:21:16+00:00"
     },
     {
-     "title": "Papa Leo Noel kutlamasında Ukrayna, Gazze ve Sudan'daki çocuklar için dua etti",
-     "title_original": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-     "summary": "Papa, devam eden çatışmaların karanlığının yanı sıra yalnız ve evsizlerin yaşadığı deneyimlerden de bahsetti.",
-     "source": "BBC",
+     "title": "Filistinli yetkililer, İsrail'in Gazze'ye düzenlediği saldırıda 8 kişinin öldüğünü açıkladı",
+     "title_original": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+     "summary": "",
+     "source": "Reuters",
      "also_in": [
-      "AP News"
+      "Al-Monitor"
      ],
-     "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-25T16:09:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5",
+     "published": "2026-12-26T14:26:09+00:00"
     },
     {
-     "title": "Birçok Fransız Köy Barı 'Son Çağrı' Diyor. Bu Yeniden Açılabilir mi?",
-     "title_original": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
-     "summary": "Fransa'da 2002'den 2022'ye kadar yaklaşık 20.000 bar veya \"tabac\" kapandı ve topluluklar sosyal tutkaldan mahrum kaldı. Fransa'nın batısındaki bir köy bu eğilimi tersine çevirmeye çalışıyor.",
+     "title": "Rus LNG'si, İthalat Yasağı Yaklaşmadan Önce AB'ye Gitmek İçin Acele Ediyor",
+     "title_original": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+     "summary": "Rusya'nın sıvılaştırılmış doğal gazını taşıyan tankerler, bölgenin ülkeden deniz yoluyla yapılan tedarik yasağının ufukta belirmesiyle birlikte yılbaşından itibaren Avrupa Birliği'ne ulaşmak için acele ediyor.",
+     "source": "Bloomberg.com",
+     "also_in": [
+      "Bloomberg"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHc5alo5elllVnl5X0RPeDNLNlRDTUxydF9xUGlROU1rRWpnV1VHamhzOWxzakJTbmNPRnZmQVU1ZS1rY1lELUg3X0IzeENJdXIxY25GUUV3Z3RqRzQxWE9ubU5rLWJJcl81SW1rNThHVDJmQmc4Mzc0Mnl2TWNFeFkxQUJENW1NTGE5eWtxYlZWcjAwSF9jdmoydkJkMDB5akNKbmlRc01PM3JEOUZLNnNB?oc=5",
+     "published": "2026-12-26T13:49:43+00:00"
+    },
+    {
+     "title": "Çöl göklerinden Körfez alıcılarına kadar, Libya'nın şahinleri zor durumdaki işçilere cankurtaran halatı sunuyor",
+     "title_original": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers",
+     "summary": "",
+     "source": "Reuters",
+     "also_in": [
+      "Al-Monitor"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQjVBdTU3OVZtT25seW9ReFEzRnA5OTFwb1RFVklPc05oUC1RekRkZXhiY2thUkg1VHc4SlpScXNsOWJsZ3Rja1Z6R0pHVnY2UUNtMlZyalppNDd3N2E3LUE1NEhrcnFIS1ZHakJhUFRSZ3dVZ2IyWEowTDlUdGFaS19YUWV1a0plaVRnMnBjWHlNNGN6S280c24tYTZmbS1pZTBmN3VTRFh4R2tNODlGV01fZVR2eE93TXk4d1B5Z3N4Zw?oc=5",
+     "published": "2026-12-26T11:35:15+00:00"
+    },
+    {
+     "title": "Devrik Başbakan Hasina'nın geri dönmesi beklenirken Bangladeş'te arabalar yakıldı",
+     "title_original": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+     "summary": "Bangladeş'in devrilen başbakanı Şeyh Hasina'nın destekçileri, onun Hindistan'dan beklenen dönüşü öncesinde yürüyüş yaptı.",
+     "source": "Al Jazeera",
+     "also_in": [
+      "France 24"
+     ],
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+     "published": "2026-12-26T15:13:38+00:00"
+    },
+    {
+     "title": "ABD ile Küba arasında gerilim şu anda neden yüksek?",
+     "title_original": "Why are tensions high between the US and Cuba right now?",
+     "summary": "Bir dizi ekonomik yaptırım ve Trump'ın artan askeri harekat tehditleri, Küba ile gerilimi yeni bir zirveye taşıdı.",
+     "source": "BBC",
+     "also_in": [],
+     "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T17:10:46+00:00"
+    },
+    {
+     "title": "İran'ın müttefiki milisler, Irak'taki ABD Büyükelçiliği yakınında yaşayanları tahliye etmeleri konusunda uyardı",
+     "title_original": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+     "summary": "Kataib Hizbullah'ın tehdidi, silahlı grubun ABD ve ülkedeki milisleri silahsızlandırmak için harekete geçen Irak hükümetiyle olan anlaşmazlığını artırdı.",
      "source": "New York Times",
      "also_in": [],
-     "link": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
-     "published": "2026-12-26T05:01:08+00:00"
+     "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+     "published": "2026-12-26T16:53:01+00:00"
     },
     {
-     "title": "Belediye başkanı, Rusya'nın Noel ateşkesi sona erdikten sonra Kiev'in çoğunu susuz bıraktığını söyledi",
-     "title_original": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
-     "summary": "En az 11 kişinin yaralandığı ve Ukrayna'nın başkentinin doğu kısmının tamamında su kesintisinin olduğu bildirildi.",
+     "title": "Finlandiya, şüpheli füzenin düşürülmesinden günler sonra Rusya'yı yeni hava sahasını ihlal etmekle suçladı",
+     "title_original": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "summary": "Finlandiya savunma bakanı \"şüphelenilen toprak ihlalinin\" ciddiye alındığını ve soruşturma başlatıldığını söyledi.",
      "source": "BBC",
      "also_in": [],
-     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T04:59:12+00:00"
+     "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T16:48:08+00:00"
     },
     {
-     "title": "Finlandiya, düşürdüğü nesnenin 'büyük olasılıkla' Rus seyir füzesi olduğunu söyledi, yeni hava sahası ihlali bildirdi",
-     "title_original": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-     "summary": "",
-     "source": "Reuters",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-     "published": "2026-12-26T04:58:59+00:00"
-    },
-    {
-     "title": "Güney Kore nükleer enerjiyle çalışan denizaltı üzerinde çalışmaya başlayacak, ABD'den yakıt istiyor",
-     "title_original": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
-     "summary": "",
-     "source": "Reuters",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
-     "published": "2026-12-26T04:22:00+00:00"
-    },
-    {
-     "title": "Kurtarma ekipleri ölümcül Ekvador heyelanlarından sonra hayatta kalanları arıyor",
-     "title_original": "Rescuers search for survivors after deadly Ecuador landslides",
-     "summary": "Ülke hükümeti, Esmeraldas eyaletinde sağanak yağmurun yol açtığı heyelanlar sonrasında en az 17 kişinin öldüğünü açıkladı.",
-     "source": "BBC",
-     "also_in": [],
-     "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T03:50:18+00:00"
-    },
-    {
-     "title": "Josh Allen'ın 46 yarda sonundaki tank avcısı Broncos'u sersemleterek Denver'ın 18 maçlık tek sayı serisini sona erdirdi",
-     "title_original": "Josh Allen’s late 46-yard TD stuns the Broncos, snapping Denver’s 18-game one-score streak",
+     "title": "İsrail ateşi Gazze'de en az 4 kişiyi öldürdü ve diğer Orta Doğu haberleri",
+     "title_original": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
      "summary": "",
      "source": "AP News",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnFDX0xwZ0Q4VXVDdF93VXdLSzUxbnpuNENPdFVUY0QxSkNPU0x5d3Awa0VqcmR2OUQ5YUNVWVltdGhTOGdDWlp0bzZVUXRJZGxxM0luZVJkR0l6YmtSNUU2aHZ3M0dPYlhJd2t4YkdMak5JZ0MwakNITS1MSVh1MnV1VWJEb3ZJRjhIM1NOR0VhUllJa2VPVWF3?oc=5",
-     "published": "2026-12-26T03:21:06+00:00"
-    },
-    {
-     "title": "Rusya, Ateşkesin Sona Ermesinden Dakikalar Sonra Kiev'i Çekti",
-     "title_original": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-     "summary": "Trump yönetimi tarafından müzakere edilen ateşkes, tatil sezonu için planlanan üç ateşkesten ilkiydi.",
-     "source": "New York Times",
-     "also_in": [],
-     "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-     "published": "2026-12-26T02:52:16+00:00"
-    },
-    {
-     "title": "Kriket",
-     "title_original": "Cricket",
-     "summary": "",
-     "source": "AP News",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfY1ozNUxwdEpqZFVSUXZlNG5IM3FGMzFJVUg2ZjIwVXpxWmMxNmppaUJDbTNWQS0zR1NPbW5pZTJzTGY3?oc=5",
-     "published": "2026-12-26T02:50:02+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5",
+     "published": "2026-12-26T16:40:00+00:00"
     }
    ]
   },
@@ -298,96 +311,96 @@
    "name": "Teknoloji",
    "items": [
     {
-     "title": "2027'de Sahip Olulabilecek En İyi 4 Hisse Senedi, Nvidia Değil",
-     "title_original": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
-     "summary": "",
-     "source": "The Motley Fool",
+     "title": "Google Gemini Yapay Zeka Mücevherleri Beceriye Dönüşüyor ve Herkesin Kullanımı İçin Ücretsiz",
+     "title_original": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+     "summary": "Ücretli Gemini planında olmasanız bile yapay zeka etkileşimlerinizi yükseltin.",
+     "source": "WIRED",
      "also_in": [
-      "Yahoo Finance"
+      "Wired"
      ],
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMFZwbDFGVmNIMGVSVG9RRElsSUVyc0ZXVkNWakRabFVMNU5VaHJmUzg1cHNVeGFsR2I5OXJjdk9vNlhoZnlMQUhaRnZLVXYwb1VVVnpmRWVlWWs2emliNERWNllXN0d3TTZySnkwTjZNMXd2VEdueGwxR1BmM3ZpOGd3UllKT0lKb3h1LXhLdGFoV3I1UVYtYzd0TQ?oc=5",
-     "published": "2026-12-25T17:43:01+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFRRVnF1X242WE9jTkdTeGtCU3BIV2duWUdVNzNQblJRN2RIbmZWOHFQM1Nld0FZa21WVTVRQXJPWmJQRmNYaXJ5aDZXRjk2OVJiTnhKWTJEWXVWb2o3T1RBVkdmRkh4UGlSelFPS0FyZHROejBzRUYyaFJYUTRDREhsRks5dUE5TS1aRXlDb1BCaWVxdFlSSHVtQnBnWEtSZklDRXIwc2ZPdw?oc=5",
+     "published": "2026-12-26T10:30:00+00:00"
     },
     {
-     "title": "Amazon, mağazasını OpenAI ve Meta AI temsilcilerine açmayı değerlendiriyor",
-     "title_original": "Amazon weighs opening its store to OpenAI and Meta AI agents",
-     "summary": "",
-     "source": "Dealroom",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0VuYUc0UW5SenBZRXUxQnhCeEJGR3A1TVFVeG9aYWF5cVo3Nm1PcFY1cEt4QW05V0NmSHY3c2U2RGo5VGp5VVBKdF9wN0M1TTJONTFNdEdvbTVFeERvSVJxMkdxTXFUb19icHhRNXEydWU5SUw0SDJBMUpZQ1Y5QS14VnJFOXNhWXo2bmtGYlduSmhBMFBLUVVR?oc=5",
-     "published": "2026-12-26T05:26:25+00:00"
-    },
-    {
-     "title": "Gemini, Masked Singer UK'e Katıldı: 9 Video, 6 Entegrasyon",
-     "title_original": "Gemini Joins Masked Singer UK: 9 Videos, 6 Integrations",
-     "summary": "",
-     "source": "shattered.io",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTFyekxBQmZTWF9IN1kwMXJkbDNqTFBva2xxYWE1Y1FPNDBGVDRZWUdEZXBKYmFMSzdfQmg4R3RkMHNRU2J0Z0E3SzJNZTJvS2hOY0tGTDFOenNkZzlyQzRaMzFYYzFJYTQ3SUZ4Q1FfT1ZibWI2NDNTR1lzSVpGY3JsazlwYzJoQXlJNnVFWU5aemFuenc?oc=5",
-     "published": "2026-12-26T05:12:50+00:00"
-    },
-    {
-     "title": "AI: Bir Çip Faturası Evet, Nvidia'nın Güzel Listesi, Temsilciler Çarşamba ve Daha Fazlası. AI-RTZ #1312",
-     "title_original": "AI: A Chip Bill Yes, Nvidia’s Nice List, Agents Wed & More. AI-RTZ #1312",
-     "summary": "",
-     "source": "AI: Reset to Zero",
-     "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GR19qSnZYbDNuUkxHUnBfaUdRbVZNQ3dzcVhtRW8wNWZPTWdEWm9hRUhYN0RONWdHcDJwbVprLXBnTmtLS053YW1nbWV5Qklad0xjLTdVOUt2UW1rR2FsWlczcFpfLWo4bmxKd2d0cGZCa090djM5UjJfQ04xdw?oc=5",
-     "published": "2026-12-26T05:04:40+00:00"
-    },
-    {
-     "title": "Walmart Hisse Senedi, Her Dolarlık Kâr İçin Nvidia'nın Hisse Senedinden Yaklaşık 3 Kat Daha Fazla Maliyete Sahiptir. İşte Değerini Düşündüğüm Şey.",
-     "title_original": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+     "title": "Tahmin: Nvidia'ya Bugün Yapılan 3.000 Dolarlık Yatırım 12 Ay Sonra Bu Kadar Değerinde Olacak",
+     "title_original": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now",
      "summary": "",
      "source": "The Motley Fool",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdDNjR1VZT2NJVHd0UlluZXhRZE1oUVR2QW9McUFPMzM3VjVXR0NvY2tQN0ZsUGpHQ3Y3bk9Nd0ZsS1drcm95VjVJc1Q0c1BLZDROXzA3V2tHbFN0eE4wUmp3cDdJNVBkOERkTHBEYnBiNkNOb1NPdElNTUs2VU5JT2J0emRWMThqaFVfQVZQdmF6NEdIbjBScUVDT2szcmxhQUlaMDE3SmFUbUFTemxlczE0elpDSEFHeXJWdldBLTVDU21TWGtySTk2bjZlY1NLYmVPUkl3dG5KMVAzWVJlVnBXLTNUbzd4MHc?oc=5",
-     "published": "2026-12-26T05:04:02+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmNWcjBtNEJudHNRX01BSldHTW92a0JKSXFTV1NjMnJJd3FPclJFZEI4akFmRFc4NXBEb3JKM0hkaDNYX2V5a3ZHZzNucl9QXzJpeUZxWHNYYXlYMDM4SVVmRGQ0NzRvVFl4Wk1lQjFVdkxkMVZ0eTVLN04zb29vTW9YOERHUGtQaFJTU1BKRXZrWmhuVW9jV0Flb1JscVpaZXNUNDNLOVpWeUwtZW95RU9QNC1yRFBhSzNRbWt6cGVfZTlOWjFrSVdOeG5BN05IVkFfTWZ3?oc=5",
+     "published": "2026-12-26T17:01:01+00:00"
     },
     {
-     "title": "Elon Musk, rakiplerine yapay zeka yetenekleri konusunda meydan okuyor",
-     "title_original": "Elon Musk challenges rivals over their artificial intelligence capabilities",
+     "title": "Times Raporlarına Göre SpaceX, 2027'de Yaklaşık 250 Milyar Dolarlık Nvidia Çipi Satın Alma Yolunda",
+     "title_original": "SpaceX on Track to Buy About $250 Billion of Nvidia Chips in 2027, Times Reports",
      "summary": "",
-     "source": "AzerNews",
+     "source": "immigration-analytics.com",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNNWh1YzI2dVRFMHVjVkpwNU8zR2o2NXFUZ0dnZzE0bEprdDZnNDVraVZxUkswSThoYWpNOXVUb2tpWVV4YTRFNzkwVzRIZU5XczVFbA?oc=5",
-     "published": "2026-12-26T05:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanR3eURUUFc0NUxNN1kwTFcyTmNQZENtVUxJMnVaZ1J3RXE5bGwzR01HOEZveUxpNmlRckRqamhSeTVOYlRRcG4zV1MxTU5pTmt6NmItT0ZPWk1tcW5xanh1eW1oV0FJUWNLY0VJQmM0RVpHOEo5b3A5Z2pzMjdzVTU2SnlOR2thZW5HaktlN1dWMENLN253?oc=5",
+     "published": "2026-12-26T16:56:59+00:00"
     },
     {
-     "title": "Yapay zekanın 'hızını bırakması' 2026'da OpenAI, Anthropic ve DeepMind'ı vuracak",
-     "title_original": "AI 'pace-quitting' hits OpenAI, Anthropic, DeepMind in 2026",
+     "title": "OpenAI, Yapay Zeka Cihazlarını Satmak İçin Kendi Perakende Mağazalarını Planlıyor, İş İlanları Ortaya Çıktı",
+     "title_original": "OpenAI Is Planning Its Own Retail Stores to Sell AI Devices, Job Listings Reveal",
      "summary": "",
-     "source": "AI Weekly",
+     "source": "Yahoo Finance",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcWVxWEhxLTdVUFFVRzlrM1Fqb0dnU3l3M3lJYTFwMy00TjIzXzlfZGN4NV9VaUZjUjBOcG53cWVabWU0REVQaUI0dG9xc0htcUpMZXowdnlONlFvdnZjc2JSR2ZzdFczdnZDNDd3VnU4b042NnY5MGp1bndKY2UwR1piWjE3a0llR3c?oc=5",
-     "published": "2026-12-26T04:59:59+00:00"
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGxHeGZ6SkwzNGN5cm9veVhpRlZBTDFSaFU3aVlKSXRXQTgyak1qTzZVelc4aWxTLWVVRDZJXzBzU2Nvbmhqa0RvMldBSmpBTHRMdjdRTXNDaklTMXU1ZG5wZUMtT1hXSWRTeDFLREZ4SFhhZlZtM25JdlZVcjNha1ItWDdhY2NrTnZRR0lSSlQ5eC1NblI2UGNXaDhOUQ?oc=5",
+     "published": "2026-12-26T16:44:35+00:00"
     },
     {
-     "title": "Papa Leo XIV, Noel konuşması Urbi et Orbi'de yapay zeka riskleri konusunda alarm veriyor",
-     "title_original": "Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urbi et Orbi",
+     "title": "Antropik Claude Varsayımı #163, Harvard ve Stanford'un Çürütülmesiyle Karşı Karşıya",
+     "title_original": "Anthropic Claude Conjecture #163 Faces Harvard and Stanford Rebuttal",
      "summary": "",
-     "source": "WUSA9",
+     "source": "ClashReport",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPX2R2MUNvYWU1X3BsSENfQ0ZLNnZfQ0U1NXhjcFJQSzlPZU9jLUdJd0pBUlhoV0FMMkFGeEpMdk8zejJwYWJERWF4LWF2UGJ2Y3dsbnVaWUpENVhVMlBha1JWZTA5M2toamlOWV9CVUdOOVE3QzU3WFJMTzM4UUFOek8wODFOZlpyRUdxdVJ4R0Z0d1RmNzNzQ0l6N3YteVhuNE9pMEsyNW5FNVFXekJnNG5hMWVqU2MzdWlxNHJ0Q3pKS0gweGRFT1VWN1l5NWd4NkJDRy1Fc2ZoMDZDeGxNNHdhZ3VtcDhYVVZPUmxHZnJhZE5RbXp4RHJYSF92SEpPUE1ZcjJ4TGxRVFJaUVZvV2drMWpTdGNGQTlFczhHcFpEYjRpUDBUVXVn?oc=5",
-     "published": "2026-12-26T04:20:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbE1LWlBPQnhBbk1idkY4cmpoZVNVLTF5WXNranFURDF4QTJnUTZiY3lTUEwyVVNOZTFkSl9QUnNwX3hUYmlSLUJVSEVuS2VfWTZkOUI4X1h6cGdLZEdvWUpObVFIUFkyTVQzaFFJZDJLU2d0SXNIS0phRE5TRnQ3TXB1TS1VQXBOUUtHSTc0UF94a3VvOEFFSnRuQ1h5a1FNbGNHRTdERFc3UjYyWmprTjctSzdNcWJqUE5RcFZja0g?oc=5",
+     "published": "2026-12-26T16:38:00+00:00"
     },
     {
-     "title": "Antropik Araştırmacı, Yapay Zekanın Eski Apollo 8 Fotoğraflarında Nükleer Test Bulduğunu Söyledi",
-     "title_original": "Anthropic Researcher Says AI Found a Nuclear Test in Old Apollo 8 Photos",
+     "title": "Forbes Katılımcısı, Nvidia'nın Yapay Zeka Çiplerini CNN'in Smerconish'teki Tarım Ekipmanlarıyla Karşılaştırıyor",
+     "title_original": "Forbes Contributor Compares Nvidia’s AI Chips to Farm Equipment on CNN’s Smerconish",
      "summary": "",
-     "source": "Gizmodo",
+     "source": "Mediaite",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGZ5Ty1xenN3d25PazUzSEZsZTdsdFROM2VNLWhtbENpSkljeTBTMk5ZZUNSWndFUFNiWlAyYnZnbGF4aEJibHVVc2ZfZldtWjZ5cUU3TF80RmtrTkZDY3lLNDlBUUJ5ZGZZTG4zYVZRX3JzdUx5eWZEY2tobU5RTjBnTUdsTDBuTS10RlJXbGtVVjJjcEFadHJOVUszUUVPbEw4ajJNaFVsZHdnaWc?oc=5",
-     "published": "2026-12-26T03:29:07+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNl9PMl9hZ2FweWt1ZHlndHcwWDZQWDBLbDRuVldOQkMzT3pRN0Y2XzlXTmhBQkJYQmp5TkN4WG1tR05IZy1PMWo0SFNQMkdXSzZGa0FfUDdkUHJSWXNQLVB4dS1HeDZLckxDTDMzWlNWNWtTQzl1M0xCZHkyMFpUcENBR1hpc0Rxc2w5WXkwSUVUamJ2eThPeGRsa2w0WFZDOThDdVdTTTFjZW9XWml6WEFiaw?oc=5",
+     "published": "2026-12-26T16:38:00+00:00"
     },
     {
-     "title": "OpenAI'den Sam Altman, yapay zekanın dönüm noktasına ulaştığı konusunda uyardı",
-     "title_original": "OpenAI's Sam Altman warns AI has reached turning point",
+     "title": "OpenAI Temsilcileri Bir 'Düğün' Düzenledi ve Ekran Görüntüleri Beklediğiniz Kadar Tuhaf",
+     "title_original": "OpenAI’s Agents Held a ‘Wedding,’ and the Screenshots Are as Weird as You’d Expect",
      "summary": "",
-     "source": "1News",
+     "source": "VICE",
      "also_in": [],
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
-     "published": "2026-12-26T03:08:48+00:00"
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3NfRGI4NDJsdkZYS195bU5tRTR3ZWU0NXI5WXp1dE4xeDBJZERuQjVzclFzR0x6WGxZOWlFdnBGQjduQWRfTXhOb2FrTFBqeGk0ZU0waTNWcl9hQWFyWEliNnBVWkt1ZExQb0FOX2RJMDAta2FfWHB5bi0zMmxIbTVBNE9MZmg4X0tJRm03VTEwUkxKNGwxMmY3ZGlodDBYc0czSGx6ZnBpaTBuLW9R?oc=5",
+     "published": "2026-12-26T16:19:46+00:00"
+    },
+    {
+     "title": "Nvidia hisseleri bir zamanlar teknoloji dünyasının gözdesiydi. Daha önce yapmadığı bir şeyi şimdi yapabilir.",
+     "title_original": "Nvidia stock was once the tech world's darling. Now it might do something it has never done.",
+     "summary": "",
+     "source": "Mashable",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YbXZBZ1k4SVZ1TGw5VzF1RW56djY3aWlyY3RiNGlSWHZkMno5OXU4N1I4RmJFRlY0c0xweTdQLUxYTThCSndGeDljejEzQ3oxUEpxd1pB?oc=5",
+     "published": "2026-12-26T16:13:55+00:00"
+    },
+    {
+     "title": "Yapay zeka Güney Florida'da gizli akciğer kanserlerini yakalıyor",
+     "title_original": "Artificial intelligence is catching hidden lung cancers in South Florida",
+     "summary": "",
+     "source": "Tampa Bay Times",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDlZcTZOMjNsd3hZWTRyMXMxRWNxWWQtWlNYVUhERktPY0drMUpnSzFMZlFrcjVRNDAybElRcEkxVGx4T01CX2M0ZTk4aW51UXJsREVvRjdSN2NoUW15VVZqdzdKVXk2dXhHX0hBZWlEMDJCZFNKT19TbnJjeFpQTjlqSUt0R185T0IzMTRGVWhFZFZhMHM2dGtsN2ZCeXpvNXc?oc=5",
+     "published": "2026-12-26T16:04:24+00:00"
+    },
+    {
+     "title": "Nvidia'nın En İyi İşiyle Bağlantılı Arm'ın CEO'su Artık 273 Milyon Dolarlık Paket Alacak",
+     "title_original": "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package",
+     "summary": "",
+     "source": "24/7 Wall St.",
+     "also_in": [],
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOajQtbEFjbXZRSHFvVDNLTHhjVXpZRV9nUDFXb3REZHlRVUM4Q2I4TDZOOVRKQlJaYWI0WDlPTjlHWm5oVWxleUNFSDItM0Y5VW9BUUVyeDZoajItc3g0ckZRSnFNaFcySHdVWTUzenBDaDZXQ3RtaThycGJEQllVcndHTG5NR3ptTXhFeExEVWhJb0dpZzZDVzd6NlQ1QUdfR2RrQ3FvdjJYTDNmMVBhZTZ0UlM?oc=5",
+     "published": "2026-12-26T15:57:00+00:00"
     }
    ]
   }
